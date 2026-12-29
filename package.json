@@ -68,9 +68,16 @@
           "arch": [
             "x64"
           ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
         }
       ]
     },
+    "artifactName": "Skillport-${version}-win-${arch}.${ext}",
     "nsis": {
       "oneClick": false,
       "perMachine": false,

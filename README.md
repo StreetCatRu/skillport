@@ -4,6 +4,17 @@
 OpenCode, Claude Code, Codex, Cursor, Copilot, Cline, Gemini, Qwen и Antigravity.
 Помогает найти нужное расширение и установить его в выбранного агента в пару кликов.
 
+## Установка
+
+1. Откройте страницу [Releases](https://github.com/StreetCatRu/skillport/releases/latest).
+2. Скачайте `Skillport-Launcher.exe` — это единственный файл, который нужно скачать вручную.
+3. Запустите его: лаунчер сам скачает архив с приложением, установит Skillport в
+   `%LocalAppData%\Programs\Skillport`, создаст ярлыки на рабочем столе и в меню «Пуск»
+   и запустит приложение.
+
+При следующих запусках лаунчер проверяет обновления на GitHub и сам обновляет приложение.
+Права администратора не нужны, нужен только доступ в интернет.
+
 ## Состав проекта
 
 | Папка | Назначение |
@@ -28,7 +39,7 @@ npm start       # сборка и запуск приложения
 ## Сборка установщика
 
 ```powershell
-npm run dist    # NSIS-установщик и portable-версия в release/
+npm run dist    # NSIS-установщик, portable-версия и zip-архив для лаунчера в release/
 ```
 
 Лаунчер собирается встроенным компилятором .NET Framework:
@@ -36,6 +47,10 @@ npm run dist    # NSIS-установщик и portable-версия в release/
 ```powershell
 powershell -ExecutionPolicy Bypass -File launcher\build.ps1
 ```
+
+Чтобы опубликовать релиз, загрузите в него два ассета: `Skillport-Launcher.exe`
+(из `launcher\bin`) и `Skillport-<версия>-win-x64.zip` (из `release`). Лаунчер ищет
+последний релиз через GitHub API и скачивает из него zip-архив для Windows x64.
 
 ## CLI
 
