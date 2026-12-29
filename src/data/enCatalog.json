@@ -1,0 +1,5056 @@
+{
+ "anthropic-frontend-design": {
+  "name": "Frontend Design",
+  "tagline": "Sets a bold visual style for new interfaces: palette, typography, and composition without boilerplate solutions.",
+  "description": "Official Anthropic skill (frontend-design). Helps the agent design expressive interfaces: choose an intentional visual direction, work with typography and color, and avoid recognizable template clichés.",
+  "whatYouGet": [
+   "An intentional visual direction instead of a templated one",
+   "Typography, palette, and composition matched to the product's character",
+   "Bringing an existing interface to a cohesive style"
+  ],
+  "tags": [
+   "frontend-design",
+   "design",
+   "UI",
+   "layout",
+   "typography"
+  ]
+ },
+ "anthropic-canvas-design": {
+  "name": "Graphic Design",
+  "tagline": "Original posters and static graphics in PNG and PDF, grounded in a thoughtful design philosophy.",
+  "description": "Official Anthropic skill (canvas-design). First formulates a design concept, then brings it to life in a static piece: a poster, illustration, or other visual artifact in PNG or PDF.",
+  "whatYouGet": [
+   "Posters, flyers, and illustrations in PNG and PDF",
+   "Design concept first, then visual execution",
+   "Work with grid, typography, and color"
+  ],
+  "tags": [
+   "canvas-design",
+   "design",
+   "graphics",
+   "posters",
+   "PDF"
+  ]
+ },
+ "anthropic-algorithmic-art": {
+  "name": "Generative Art",
+  "tagline": "Generative graphics in p5.js: code-driven art with a reproducible seed and interactive parameters.",
+  "description": "Official Anthropic skill (algorithmic-art). Creates algorithmic art pieces in p5.js: sets a seed for reproducibility, exposes parameters in an interactive panel, and helps explore variations.",
+  "whatYouGet": [
+   "Code-driven p5.js art with a reproducible seed",
+   "Interactive parameters for exploring variations",
+   "A finished result that opens in the browser"
+  ],
+  "tags": [
+   "algorithmic-art",
+   "p5.js",
+   "generative art",
+   "creativity",
+   "code"
+  ]
+ },
+ "anthropic-theme-factory": {
+  "name": "Theme Factory",
+  "tagline": "Ten ready-made themes (colors, fonts, accents) applied to slides, documents, reports, and HTML pages.",
+  "description": "Official Anthropic skill (theme-factory). A set of ten curated design themes: the agent picks the one that fits the task and applies a consistent style to presentations, documents, reports, and landing pages.",
+  "whatYouGet": [
+   "10 ready-made color schemes and font pairings",
+   "A consistent style for slides, documents, and HTML",
+   "A quick way to make an artifact polished and cohesive"
+  ],
+  "tags": [
+   "theme-factory",
+   "themes",
+   "styling",
+   "fonts",
+   "colors"
+  ]
+ },
+ "anthropic-web-artifacts-builder": {
+  "name": "Web Artifacts",
+  "tagline": "Complex interactive HTML artifacts with React, Tailwind, and shadcn/ui — from idea to finished page.",
+  "description": "Official Anthropic skill (web-artifacts-builder). Builds multi-part interactive web artifacts with React, Tailwind CSS, and shadcn/ui, and helps with project setup and bundling into a single HTML file.",
+  "whatYouGet": [
+   "Multi-screen interactive prototypes",
+   "React + Tailwind + shadcn/ui without manual setup",
+   "Bundling the artifact into one self-contained HTML file"
+  ],
+  "tags": [
+   "web-artifacts-builder",
+   "React",
+   "Tailwind",
+   "prototypes",
+   "HTML"
+  ]
+ },
+ "anthropic-docx": {
+  "name": "Word Documents",
+  "tagline": "Create, read, and edit .docx and .dotx files: reports, letters, and templates with tables of contents and tables.",
+  "description": "Official Anthropic skill (docx) for working with Word documents: creating files with docx-js, editing existing documents, extracting content, and handling images, tracked changes, and comments.",
+  "whatYouGet": [
+   "Creating and editing .docx and .dotx",
+   "Tables, images, tables of contents, and headers/footers",
+   "Reading comments and revisions and extracting text"
+  ],
+  "tags": [
+   "docx",
+   "Word",
+   "documents",
+   "office"
+  ],
+  "dependencies": [
+   "Python 3 (skill scripts)"
+  ]
+ },
+ "anthropic-pdf": {
+  "name": "PDF Documents",
+  "tagline": "Extract text and tables, merge and split PDFs, fill forms, add watermarks, and run OCR.",
+  "description": "Official Anthropic skill (pdf) for any PDF operation: reading and extracting data, assembling and splitting files, rotating pages, watermarks, encryption, working with forms, and OCR on scans.",
+  "whatYouGet": [
+   "Extracting text and tables from PDFs",
+   "Merging, splitting, rotating, and watermarking",
+   "Filling forms, encrypting, and running OCR on scans"
+  ],
+  "tags": [
+   "pdf",
+   "documents",
+   "OCR",
+   "forms"
+  ],
+  "dependencies": [
+   "Python 3 (skill scripts)"
+  ]
+ },
+ "anthropic-pptx": {
+  "name": "PowerPoint Presentations",
+  "tagline": "Create and edit .pptx presentations: slide decks, templates, speaker notes, and a consistent style.",
+  "description": "Official Anthropic skill (pptx) for working with presentations: building new decks with pptxgenjs, editing existing files and templates, and reading slide text, notes, and comments.",
+  "whatYouGet": [
+   "Building slide decks with pptxgenjs",
+   "Editing existing presentations and templates",
+   "Slide text, speaker notes, and comments"
+  ],
+  "tags": [
+   "pptx",
+   "PowerPoint",
+   "presentations",
+   "office"
+  ],
+  "dependencies": [
+   "Python 3 (skill scripts)"
+  ]
+ },
+ "anthropic-xlsx": {
+  "name": "Excel Spreadsheets",
+  "tagline": "Work with .xlsx and .csv: formulas, formatting, charts, and cleaning and restructuring tabular data.",
+  "description": "Official Anthropic skill (xlsx) for spreadsheets: reading and editing .xlsx, .xlsm, and .csv, formulas and formatting via openpyxl, and bulk data operations via pandas.",
+  "whatYouGet": [
+   "Reading and editing .xlsx, .xlsm, and .csv",
+   "Formulas, formatting, and charts via openpyxl",
+   "Bulk data operations via pandas"
+  ],
+  "tags": [
+   "xlsx",
+   "Excel",
+   "spreadsheets",
+   "CSV",
+   "office"
+  ],
+  "dependencies": [
+   "Python 3 (skill scripts)"
+  ]
+ },
+ "anthropic-doc-coauthoring": {
+  "name": "Document Co-Authoring",
+  "tagline": "A step-by-step process for writing documentation, specs, and RFCs: context, structure, and a reader check.",
+  "description": "Official Anthropic skill (doc-coauthoring). Guides you through three stages of collaborative document work: gathering context, refining structure, and testing the text on a fresh reader.",
+  "whatYouGet": [
+   "Gathering context and document requirements",
+   "Refining structure and wording",
+   "Testing the text on a fresh reader"
+  ],
+  "tags": [
+   "doc-coauthoring",
+   "documentation",
+   "specs",
+   "RFC",
+   "writing"
+  ]
+ },
+ "anthropic-internal-comms": {
+  "name": "Internal Communications",
+  "tagline": "Helps write status updates, newsletters, announcements, and digests in a consistent corporate voice.",
+  "description": "Official Anthropic skill (internal-comms). Provides templates and guidance for internal communications: status updates, news digests, announcements, and team emails.",
+  "whatYouGet": [
+   "Templates for status updates and digests",
+   "A consistent tone and structure for newsletters",
+   "Quick announcements and team emails"
+  ],
+  "tags": [
+   "internal-comms",
+   "communications",
+   "newsletters",
+   "status updates",
+   "writing"
+  ]
+ },
+ "anthropic-slack-gif-creator": {
+  "name": "Slack GIFs",
+  "tagline": "Animated GIFs optimized for Slack's size and style constraints.",
+  "description": "Official Anthropic skill (slack-gif-creator). Helps ideate and build animated GIFs for Slack: accounts for size and resolution limits, suggests animation ideas, and provides validation utilities.",
+  "whatYouGet": [
+   "Animations designed around Slack's limits",
+   "Checking GIF size and parameters",
+   "Ideas and templates for emoji GIFs"
+  ],
+  "tags": [
+   "slack-gif-creator",
+   "GIF",
+   "Slack",
+   "animation",
+   "emoji"
+  ]
+ },
+ "anthropic-skill-creator": {
+  "name": "Skill Creator",
+  "tagline": "Create a new skill from scratch, improve an existing one, and measure how reliably it triggers.",
+  "description": "Official Anthropic skill (skill-creator). Helps design new skills, edit and optimize existing ones, run evaluations and compare results, and refine descriptions for reliable triggering.",
+  "whatYouGet": [
+   "Designing a new skill from scratch",
+   "Improving the description and structure of SKILL.md",
+   "Evaluating and comparing skill results"
+  ],
+  "tags": [
+   "skill-creator",
+   "skills",
+   "SKILL.md",
+   "meta"
+  ]
+ },
+ "anthropic-mcp-builder": {
+  "name": "MCP Server Development",
+  "tagline": "Design and build high-quality MCP servers in Python (FastMCP) or TypeScript.",
+  "description": "Official Anthropic skill (mcp-builder). A step-by-step guide to building MCP servers that give LLMs convenient tools for working with external APIs and services.",
+  "whatYouGet": [
+   "Designing MCP server tools",
+   "Implementation in Python (FastMCP) or TypeScript",
+   "Guidance on descriptions, schemas, and tests"
+  ],
+  "tags": [
+   "mcp-builder",
+   "MCP",
+   "API",
+   "Python",
+   "TypeScript"
+  ]
+ },
+ "anthropic-webapp-testing": {
+  "name": "Web App Testing",
+  "tagline": "Testing local web apps with Playwright: scenarios, screenshots, UI debugging, and browser logs.",
+  "description": "Official Anthropic skill (webapp-testing) for interacting with local web apps: verifying frontend functionality, debugging UI behavior, taking screenshots, and viewing browser logs.",
+  "whatYouGet": [
+   "Test scenarios for local web apps",
+   "Screenshots and UI behavior debugging",
+   "Viewing browser logs via Playwright"
+  ],
+  "tags": [
+   "webapp-testing",
+   "Playwright",
+   "testing",
+   "browser"
+  ]
+ },
+ "anthropic-claude-api": {
+  "name": "Claude API Reference",
+  "tagline": "Up-to-date Claude API reference: models, tool use, prompt caching, and agentic patterns.",
+  "description": "Official Anthropic skill (claude-api). Gives the agent verified knowledge of the Claude API: model selection, tool use, prompt caching, streaming, batch processing, and other platform capabilities.",
+  "whatYouGet": [
+   "Current model names and call parameters",
+   "Tool use, prompt caching, and streaming",
+   "Patterns for agentic applications on Claude"
+  ],
+  "tags": [
+   "claude-api",
+   "Claude",
+   "API",
+   "Anthropic",
+   "SDK"
+  ]
+ },
+ "vercel-web-design-guidelines": {
+  "name": "UI Audit",
+  "tagline": "UI code review against the Web Interface Guidelines: accessibility, UX, responsiveness, and best practices.",
+  "description": "Vercel skill (web-design-guidelines) for checking interfaces against the Web Interface Guidelines: helps find accessibility, usability, and visual hierarchy issues before release.",
+  "whatYouGet": [
+   "Accessibility and keyboard navigation checks",
+   "UX, responsiveness, and visual hierarchy audit",
+   "Specific, actionable UI code feedback"
+  ],
+  "tags": [
+   "web-design-guidelines",
+   "UI",
+   "accessibility",
+   "UX",
+   "review"
+  ]
+ },
+ "vercel-react-best-practices": {
+  "name": "React and Next.js Performance",
+  "tagline": "70 Vercel Engineering rules for optimizing React and Next.js apps, ranked by impact.",
+  "description": "Vercel skill (vercel-react-best-practices) with 70 performance rules for React and Next.js across 8 categories. The agent applies them when writing, reviewing, and refactoring components, loading data, and working with bundles.",
+  "whatYouGet": [
+   "70 rules in 8 categories ranked by speed impact",
+   "Optimizing rendering, data fetching, and bundles",
+   "Applied while writing, reviewing, and refactoring"
+  ],
+  "tags": [
+   "vercel-react-best-practices",
+   "React",
+   "Next.js",
+   "performance",
+   "frontend"
+  ]
+ },
+ "vercel-composition-patterns": {
+  "name": "React Component Composition",
+  "tagline": "Patterns for scalable React component composition: explicit variants and slots instead of boolean flags.",
+  "description": "Vercel skill (vercel-composition-patterns). Helps refactor bloated components: replace boolean props and conditional logic with composition, slots, and explicit variants.",
+  "whatYouGet": [
+   "Refactoring components with boolean flags",
+   "Explicit variants, slots, and compound components",
+   "Less coupling and easier maintenance"
+  ],
+  "tags": [
+   "vercel-composition-patterns",
+   "React",
+   "composition",
+   "refactoring",
+   "patterns"
+  ]
+ },
+ "vercel-react-view-transitions": {
+  "name": "Smooth Transitions in React",
+  "tagline": "Navigation and list animations with the View Transition API: ViewTransition, addTransitionType, and CSS pseudo-elements.",
+  "description": "Vercel skill (vercel-react-view-transitions). Teaches how to use React View Transitions and the CSS View Transitions API for native-feeling transition animations between pages, states, and lists.",
+  "whatYouGet": [
+   "The ViewTransition component and addTransitionType",
+   "Transition animations between pages and states",
+   "Handling prefers-reduced-motion"
+  ],
+  "tags": [
+   "vercel-react-view-transitions",
+   "React",
+   "animations",
+   "View Transitions",
+   "CSS"
+  ]
+ },
+ "vercel-react-native-skills": {
+  "name": "React Native and Expo",
+  "tagline": "React Native and Expo best practices for fast, stable mobile apps.",
+  "description": "Vercel skill (vercel-react-native-skills). Collects guidance on architecture, navigation, lists, animations, and performance for mobile apps built with React Native and Expo.",
+  "whatYouGet": [
+   "List and rendering performance practices",
+   "Navigation, animations, and platform integration",
+   "Expo project structure"
+  ],
+  "tags": [
+   "vercel-react-native-skills",
+   "React Native",
+   "Expo",
+   "mobile",
+   "performance"
+  ]
+ },
+ "vercel-deploy-to-vercel": {
+  "name": "Deploy to Vercel",
+  "tagline": "Deploy apps and sites to Vercel: previews, production, links, and result verification.",
+  "description": "Vercel skill (deploy-to-vercel). Walks the agent through deploying a project to Vercel: choosing a method (CLI, Git, API), creating preview and production deployments, checking status, and getting links.",
+  "whatYouGet": [
+   "Preview and production deploys right from chat",
+   "Status and link verification after deployment",
+   "Project configuration tips"
+  ],
+  "tags": [
+   "deploy-to-vercel",
+   "Vercel",
+   "deploy",
+   "preview",
+   "CI/CD"
+  ]
+ },
+ "vercel-cli-with-tokens": {
+  "name": "Vercel CLI with Tokens",
+  "tagline": "Managing Vercel projects via CLI with an access token — no interactive login required.",
+  "description": "Vercel skill (vercel-cli-with-tokens). Helps work with the Vercel CLI when authentication uses a token instead of interactive login: deploys, environment variables, domains, logs.",
+  "whatYouGet": [
+   "Deploying and managing projects without interactive login",
+   "Working with tokens, environment variables, and domains",
+   "Safe workflows for CI and automation"
+  ],
+  "tags": [
+   "vercel-cli-with-tokens",
+   "Vercel",
+   "CLI",
+   "tokens",
+   "automation"
+  ]
+ },
+ "vercel-optimize": {
+  "name": "Vercel Optimization",
+  "tagline": "Cut costs and speed up Vercel projects: metrics, configuration, and targeted improvements.",
+  "description": "Vercel skill (vercel-optimize). Collects usage and performance metrics for a Vercel project, finds expensive and slow spots, and suggests configuration and code changes.",
+  "whatYouGet": [
+   "Analysis of project costs and metrics",
+   "Caching and infrastructure recommendations",
+   "Optimization for Next.js, SvelteKit, Nuxt, and Astro"
+  ],
+  "tags": [
+   "vercel-optimize",
+   "Vercel",
+   "optimization",
+   "costs",
+   "performance"
+  ]
+ },
+ "vercel-writing-guidelines": {
+  "name": "Writing and Docs Editing",
+  "tagline": "Reviewing documentation and prose against the Writing Guidelines: clarity, tone, and structure.",
+  "description": "Vercel skill (writing-guidelines). Helps review documentation, articles, and UI copy: finds bureaucratic phrasing, filler words, and inconsistent tone, and suggests edits.",
+  "whatYouGet": [
+   "Text reviews against a single set of rules",
+   "Edits for tone, clarity, and structure",
+   "Checks for documentation and interface copy"
+  ],
+  "tags": [
+   "writing-guidelines",
+   "editing",
+   "documentation",
+   "writing",
+   "style"
+  ]
+ },
+ "vercel-find-skills": {
+  "name": "Find Skills",
+  "tagline": "Helps the agent find and install the right skills from the open Agent Skills ecosystem.",
+  "description": "Vercel skill (find-skills). Teaches the agent to search for relevant skills in the open ecosystem and install them when the user asks whether there is a suitable capability for a task.",
+  "whatYouGet": [
+   "Searching for skills in the open ecosystem",
+   "Tips on how to install a skill you find",
+   "An answer to \"is there a skill for this task?\""
+  ],
+  "tags": [
+   "find-skills",
+   "search",
+   "installation",
+   "skills"
+  ]
+ },
+ "superpowers-brainstorming": {
+  "name": "Brainstorming",
+  "tagline": "Turns a raw idea into an agreed-upon solution: questions, alternatives, and a spec before work begins.",
+  "description": "Skill from the Superpowers methodology (brainstorming). Helps the agent figure out what the user actually wants before writing code: explores the problem with questions and records the agreements.",
+  "whatYouGet": [
+   "Questions that clarify the real goal",
+   "Comparing alternatives before starting work",
+   "Recorded agreements and a specification"
+  ],
+  "tags": [
+   "brainstorming",
+   "planning",
+   "requirements",
+   "superpowers"
+  ]
+ },
+ "superpowers-writing-plans": {
+  "name": "Implementation Planning",
+  "tagline": "Turns requirements into a step-by-step work plan before the agent touches any code.",
+  "description": "Skill from the Superpowers methodology (writing-plans). Teaches the agent to break a specification into clear steps with checks, files, and completion criteria.",
+  "whatYouGet": [
+   "A work plan with steps and completion criteria",
+   "Explicit dependencies and checkpoints",
+   "A foundation for subsequent execution"
+  ],
+  "tags": [
+   "writing-plans",
+   "planning",
+   "plan",
+   "superpowers"
+  ]
+ },
+ "superpowers-executing-plans": {
+  "name": "Executing Plans",
+  "tagline": "Disciplined execution of a plan in the current session: step by step, with checks and review pauses.",
+  "description": "Superpowers skill (executing-plans). Sets the order for executing a ready plan: sequential steps, verifying the result after each one, and recording deviations.",
+  "whatYouGet": [
+   "Sequential execution of plan steps",
+   "Verification after each stage",
+   "Tracking deviations from the plan"
+  ],
+  "tags": [
+   "executing-plans",
+   "planning",
+   "execution",
+   "superpowers"
+  ]
+ },
+ "superpowers-subagent-driven-development": {
+  "name": "Subagent-Driven Development",
+  "tagline": "Orchestrating plan implementation with subagents: task isolation, review, and result integration.",
+  "description": "Superpowers skill (subagent-driven-development). Assigns independent plan tasks to subagents, gives them context, then verifies and integrates the results.",
+  "whatYouGet": [
+   "Distributing tasks across subagents",
+   "Isolated context and clear criteria",
+   "Reviewing and integrating results"
+  ],
+  "tags": [
+   "subagent-driven-development",
+   "subagents",
+   "planning",
+   "superpowers"
+  ]
+ },
+ "superpowers-dispatching-parallel-agents": {
+  "name": "Parallel Agents",
+  "tagline": "When there are two or more independent tasks, run them in parallel instead of one after another.",
+  "description": "Superpowers skill (dispatching-parallel-agents). Helps identify independent subtasks and launch them simultaneously without mixing context and state.",
+  "whatYouGet": [
+   "Identifying independent subtasks",
+   "Launching tasks concurrently without shared files",
+   "Collecting and verifying results"
+  ],
+  "tags": [
+   "dispatching-parallel-agents",
+   "subagents",
+   "parallelism",
+   "superpowers"
+  ]
+ },
+ "superpowers-systematic-debugging": {
+  "name": "Systematic Debugging",
+  "tagline": "The discipline of root-cause investigation: hypothesis and verification first, fix later — no treating symptoms.",
+  "description": "Skill from the Superpowers methodology (systematic-debugging). Makes the agent find the root cause of a bug before proposing fixes and confirm hypotheses with facts.",
+  "whatYouGet": [
+   "Finding the root cause before fixing",
+   "Verifying hypotheses with facts and logs",
+   "Protection against treating symptoms"
+  ],
+  "tags": [
+   "systematic-debugging",
+   "debugging",
+   "bugs",
+   "superpowers"
+  ]
+ },
+ "superpowers-test-driven-development": {
+  "name": "Test-Driven Development",
+  "tagline": "The TDD cycle: a failing test first, then minimal code and refactoring.",
+  "description": "Skill from the Superpowers methodology (test-driven-development). Reminds the agent of the iron rule: do not write implementation code until a test is written and failing.",
+  "whatYouGet": [
+   "The red-green-refactor cycle",
+   "No code without a failing test",
+   "Tests as a behavior specification"
+  ],
+  "tags": [
+   "test-driven-development",
+   "TDD",
+   "tests",
+   "superpowers"
+  ]
+ },
+ "superpowers-requesting-code-review": {
+  "name": "Requesting Code Review",
+  "tagline": "Helps prepare a review request: what to check, what to look for, and how to verify the result.",
+  "description": "Superpowers skill (requesting-code-review). Explains how to properly request a review after completing a task or before merging: context, requirements, and review focus.",
+  "whatYouGet": [
+   "A clear description of changes for the reviewer",
+   "Checking the result against requirements",
+   "A list of places that need extra attention"
+  ],
+  "tags": [
+   "requesting-code-review",
+   "review",
+   "code review",
+   "superpowers"
+  ]
+ },
+ "superpowers-receiving-code-review": {
+  "name": "Handling Review Feedback",
+  "tagline": "How to respond to code review comments: verify the facts, understand the point, and don't agree blindly.",
+  "description": "Superpowers skill (receiving-code-review). Teaches the agent to take feedback with technical rigor: ask about anything unclear, verify claims, and only then make changes.",
+  "whatYouGet": [
+   "Verifying comments before making changes",
+   "Clarifying questions instead of guesses",
+   "Reasoned responses to disputed feedback"
+  ],
+  "tags": [
+   "receiving-code-review",
+   "review",
+   "feedback",
+   "superpowers"
+  ]
+ },
+ "superpowers-verification-before-completion": {
+  "name": "Verification Before Completion",
+  "tagline": "Never declare work done until checks have been run and the result confirmed.",
+  "description": "Superpowers skill (verification-before-completion). Requires running verification commands and seeing the result firsthand before saying \"done\", \"fixed\", or \"passing\".",
+  "whatYouGet": [
+   "Mandatory verification commands before reporting",
+   "Checking against the original requirements",
+   "Honest status instead of \"it should work\""
+  ],
+  "tags": [
+   "verification-before-completion",
+   "verification",
+   "tests",
+   "superpowers"
+  ]
+ },
+ "superpowers-using-git-worktrees": {
+  "name": "Isolated git worktrees",
+  "tagline": "Creates a separate worktree for a task so experiments don't touch the main working directory.",
+  "description": "Superpowers skill (using-git-worktrees). Helps create an isolated workspace via git worktree or the agent's native tools before starting a feature.",
+  "whatYouGet": [
+   "A separate worktree for a feature or experiment",
+   "A clean main directory",
+   "Proper cleanup after completion"
+  ],
+  "tags": [
+   "using-git-worktrees",
+   "git",
+   "worktree",
+   "isolation",
+   "superpowers"
+  ]
+ },
+ "superpowers-finishing-a-development-branch": {
+  "name": "Finishing a Branch",
+  "tagline": "What to do when the work is done and tests pass: merge, open a PR, or clean up.",
+  "description": "Superpowers skill (finishing-a-development-branch). Helps take a branch to completion: verify tests, choose an integration method, and wrap up cleanly.",
+  "whatYouGet": [
+   "Checking whether the branch is ready to merge",
+   "Choosing between merge, PR, and cleanup",
+   "A clean finish to the work"
+  ],
+  "tags": [
+   "finishing-a-development-branch",
+   "git",
+   "branches",
+   "PR",
+   "superpowers"
+  ]
+ },
+ "superpowers-writing-skills": {
+  "name": "Writing Skills",
+  "tagline": "How to write, edit, and test Agent Skills so they trigger reliably.",
+  "description": "Superpowers skill (writing-skills). A guide to creating quality skills: SKILL.md structure, wording, testing, and pre-publication checks.",
+  "whatYouGet": [
+   "SKILL.md structure and style",
+   "Testing skill triggering",
+   "A pre-publication checklist"
+  ],
+  "tags": [
+   "writing-skills",
+   "skills",
+   "SKILL.md",
+   "meta",
+   "superpowers"
+  ]
+ },
+ "mattpocock-grilling": {
+  "name": "Idea Stress Test",
+  "tagline": "A tough interview about your plan or decision: a question tree with recommended answers.",
+  "description": "Matt Pocock skill (grilling). Interviews you about a plan, decision, or idea until full mutual understanding is reached: rounds of questions at the \"frontier\" of the decision tree, with a recommended answer for each.",
+  "whatYouGet": [
+   "Rounds of tough questions about a plan or decision",
+   "A recommended answer for every question",
+   "Full mutual understanding before work begins"
+  ],
+  "tags": [
+   "grilling",
+   "grill-me",
+   "planning",
+   "questions",
+   "review"
+  ]
+ },
+ "mattpocock-code-review": {
+  "name": "Standards and Spec Code Review",
+  "tagline": "Review changes from a fixed point along two axes: conformance to repository standards and to the spec.",
+  "description": "Matt Pocock skill (code-review). Looks at changes since a given commit, branch, or tag and checks them along two axes: repository coding standards and alignment with the task.",
+  "whatYouGet": [
+   "Review against both standards and specification",
+   "Works from a fixed point: commit, branch, or tag",
+   "Structured feedback"
+  ],
+  "tags": [
+   "code-review",
+   "review",
+   "standards",
+   "spec"
+  ]
+ },
+ "mattpocock-diagnosing-bugs": {
+  "name": "Diagnosing Hard Bugs",
+  "tagline": "A diagnostic loop for tough bugs and performance regressions: hypotheses, observations, narrowing the search.",
+  "description": "Matt Pocock skill (diagnosing-bugs). Runs a diagnostic loop for hard errors, exceptions, and slowdowns: from reproduction to a confirmed root cause.",
+  "whatYouGet": [
+   "Reproduction and narrowing the search area",
+   "Testable hypotheses instead of guesses",
+   "Investigation of performance regressions"
+  ],
+  "tags": [
+   "diagnosing-bugs",
+   "debugging",
+   "bugs",
+   "performance"
+  ]
+ },
+ "mattpocock-codebase-design": {
+  "name": "Module Design",
+  "tagline": "A vocabulary and techniques for designing \"deep\" modules: interfaces, seams, and boundaries.",
+  "description": "Matt Pocock skill (codebase-design). Helps design and improve module interfaces: where to draw a seam, how to hide complexity, and how to make code easy to change.",
+  "whatYouGet": [
+   "Designing deep modules",
+   "Choosing boundaries and seams between parts",
+   "Improving existing interfaces"
+  ],
+  "tags": [
+   "codebase-design",
+   "architecture",
+   "modules",
+   "interfaces"
+  ]
+ },
+ "mattpocock-domain-modeling": {
+  "name": "Domain Modeling and Glossary",
+  "tagline": "Project terms, GLOSSARY.md, and ADRs: a shared language for the team and the agent.",
+  "description": "Matt Pocock skill (domain-modeling). Helps build a project's domain model: sharpening terminology, maintaining a glossary, and recording architectural decisions in ADRs.",
+  "whatYouGet": [
+   "A shared glossary of project terms",
+   "Recording architectural decisions (ADRs)",
+   "Clarifying domain language"
+  ],
+  "tags": [
+   "domain-modeling",
+   "DDD",
+   "glossary",
+   "ADR"
+  ]
+ },
+ "mattpocock-improve-codebase-architecture": {
+  "name": "Improving Codebase Architecture",
+  "tagline": "Scans the codebase, finds opportunities to deepen modules, and produces an HTML report.",
+  "description": "Matt Pocock skill (improve-codebase-architecture). Looks for places where the architecture can be simplified and deepened, presents findings in a visual HTML report, and helps work through the chosen direction.",
+  "whatYouGet": [
+   "Finding opportunities to deepen modules",
+   "A visual HTML report of findings",
+   "Working through the chosen direction"
+  ],
+  "tags": [
+   "improve-codebase-architecture",
+   "architecture",
+   "refactoring",
+   "HTML report"
+  ]
+ },
+ "mattpocock-prototype": {
+  "name": "Rapid Prototype",
+  "tagline": "A throwaway prototype to test a state model or the feel of an interface before the real implementation.",
+  "description": "Matt Pocock skill (prototype). Helps build a disposable prototype that answers a specific question about logic or UI without turning into production code.",
+  "whatYouGet": [
+   "A prototype to test a specific idea",
+   "Quick validation of a state model or UI",
+   "A clear boundary: discard once it answers the question"
+  ],
+  "tags": [
+   "prototype",
+   "prototyping",
+   "research",
+   "UI"
+  ]
+ },
+ "mattpocock-tdd": {
+  "name": "TDD: Red-Green-Refactor",
+  "tagline": "Test-driven development the Matt Pocock way: a failing test first, then a minimal implementation and refactoring.",
+  "description": "Matt Pocock skill (tdd). Walks the agent through the test-driven development cycle, including integration tests, and prevents writing implementation before a failing test.",
+  "whatYouGet": [
+   "The red-green-refactor cycle",
+   "Integration tests for features and bug fixes",
+   "Minimal implementation to satisfy the test"
+  ],
+  "tags": [
+   "tdd",
+   "tests",
+   "red-green-refactor"
+  ]
+ },
+ "mattpocock-to-spec": {
+  "name": "Conversation → Spec",
+  "tagline": "Synthesizes an existing conversation into a specification and publishes it to the issue tracker.",
+  "description": "Matt Pocock's skill (to-spec). Turns a discussion into a structured specification without new interviews and publishes it to the configured issue tracker.",
+  "whatYouGet": [
+   "A spec from the current conversation",
+   "Publishing to an issue tracker",
+   "No unnecessary questions — just synthesis"
+  ],
+  "tags": [
+   "to-spec",
+   "specification",
+   "issue tracker"
+  ]
+ },
+ "mattpocock-to-tickets": {
+  "name": "Ticket Breakdown",
+  "tagline": "Breaks a plan or spec into small tickets with explicit dependencies.",
+  "description": "Matt Pocock's skill (to-tickets). Turns a plan or spec into a set of small tracer-bullet tasks with blocking dependencies and publishes them to the tracker.",
+  "whatYouGet": [
+   "Small, independent tickets",
+   "Explicit blocking dependencies",
+   "Publishing to the configured tracker"
+  ],
+  "tags": [
+   "to-tickets",
+   "tickets",
+   "decomposition",
+   "planning"
+  ]
+ },
+ "mattpocock-implement-spec": {
+  "name": "Spec Implementation",
+  "tagline": "Implements a spec and its tickets in code, following the plan.",
+  "description": "Matt Pocock's skill (implement-spec). Carries out the output of to-spec and to-tickets: picks up tickets, writes code, and tracks progress.",
+  "whatYouGet": [
+   "Consistent ticket-by-ticket implementation",
+   "Grounded in the spec and plan",
+   "Progress tracking"
+  ],
+  "tags": [
+   "implement-spec",
+   "implementation",
+   "specification"
+  ]
+ },
+ "mattpocock-pr": {
+  "name": "Pull Request Description",
+  "tagline": "Helps write a clear PR description: why, what changed, and where reviewers should look.",
+  "description": "Matt Pocock's skill (pr). Drafts a pull request description from the branch changes: context, the gist, and the details reviewers care about.",
+  "whatYouGet": [
+   "A structured PR description",
+   "Context and rationale for the changes",
+   "Pointers for reviewers"
+  ],
+  "tags": [
+   "pr",
+   "pull request",
+   "description"
+  ]
+ },
+ "mattpocock-research": {
+  "name": "Primary-Source Research",
+  "tagline": "Investigates a question using reliable primary sources and saves the findings to a Markdown file in the repository.",
+  "description": "Matt Pocock's skill (research). Conducts research using documentation, specifications, and other trusted sources, and records the result in a project file.",
+  "whatYouGet": [
+   "Fact-checking against primary sources",
+   "A Markdown file with the findings",
+   "Links to the sources used"
+  ],
+  "tags": [
+   "research",
+   "investigation",
+   "documentation"
+  ]
+ },
+ "mattpocock-handoff": {
+  "name": "Agent Handoff",
+  "tagline": "Compresses the current conversation into a handoff document so another agent can pick up the work.",
+  "description": "Matt Pocock's skill (handoff). Captures key decisions, work state, and next steps in a compact document for handing off to another agent or session.",
+  "whatYouGet": [
+   "A brief summary of the current work",
+   "Decisions, open questions, and next steps",
+   "A ready-made document for a new session"
+  ],
+  "tags": [
+   "handoff",
+   "context",
+   "handover",
+   "sessions"
+  ]
+ },
+ "mattpocock-writing-for-agents": {
+  "name": "Writing for Agents",
+  "tagline": "How to write SKILL.md, AGENTS.md, and CLAUDE.md so an agent gets it right the first time.",
+  "description": "Matt Pocock's skill (writing-for-agents). Teaches how to write instructions for agents — skills, AGENTS.md, and CLAUDE.md — concisely, unambiguously, and verifiably.",
+  "whatYouGet": [
+   "Rules for writing agent instructions",
+   "Editing AGENTS.md and CLAUDE.md",
+   "Creating and improving skills"
+  ],
+  "tags": [
+   "writing-for-agents",
+   "AGENTS.md",
+   "CLAUDE.md",
+   "skills"
+  ]
+ },
+ "mattpocock-grill-with-docs": {
+  "name": "Docs-Grounded Plan Stress Test",
+  "tagline": "A tough questioning session about a plan, grounded in the domain model, glossary, and decisions already made in the project.",
+  "description": "Matt Pocock's skill (grill-with-docs). Puts a plan through its paces against the existing domain model and documentation: sharpening terminology and boundaries, and updating CONTEXT.md and ADRs as decisions are made.",
+  "whatYouGet": [
+   "Questions that expose gaps in the plan",
+   "Clarified domain terms and boundaries",
+   "CONTEXT.md and ADRs updated as the discussion progresses"
+  ],
+  "tags": [
+   "grill-with-docs",
+   "planning",
+   "documentation",
+   "ADR",
+   "plan review"
+  ]
+ },
+ "mattpocock-implement": {
+  "name": "Plan-Driven Implementation",
+  "tagline": "Turns an agreed plan or spec into code, checking against the definition of done and closing tasks one by one.",
+  "description": "Matt Pocock's skill (implement). Takes a prepared plan or spec and implements it step by step: makes code changes, runs checks and tests, and marks acceptance criteria as done without drifting outside the agreed scope.",
+  "whatYouGet": [
+   "Step-by-step implementation of the agreed plan",
+   "Checks and tests after each stage",
+   "Verification against the definition of done"
+  ],
+  "tags": [
+   "implement",
+   "implementation",
+   "plan",
+   "code",
+   "workflow"
+  ]
+ },
+ "mattpocock-retro": {
+  "name": "Session Retrospective",
+  "tagline": "Reviews a past session or task: what worked, where the agent got stuck, and what to improve next time.",
+  "description": "Matt Pocock's skill (retro). Helps run a retrospective on the work: records what went well and badly, spots recurring mistakes and process friction, and turns the findings into concrete improvements for future tasks.",
+  "whatYouGet": [
+   "A review of good and bad decisions",
+   "Identification of recurring friction",
+   "Concrete improvements for next time"
+  ],
+  "tags": [
+   "retro",
+   "retrospective",
+   "reflection",
+   "process",
+   "improvements"
+  ]
+ },
+ "mattpocock-triage": {
+  "name": "Task & Issue Triage",
+  "tagline": "Helps sort through incoming issues: clarify the problem, assess its importance, and decide what to do next.",
+  "description": "Matt Pocock's skill (triage). Cleans up incoming tasks and issues: gathers missing context, reproduces the problem, sets priority, and suggests the next step — fix, clarify, defer, or close.",
+  "whatYouGet": [
+   "A structured issue breakdown",
+   "Importance and urgency assessment",
+   "A clear decision on the next step"
+  ],
+  "tags": [
+   "triage",
+   "issue triage",
+   "issue",
+   "priorities",
+   "support"
+  ]
+ },
+ "mattpocock-wayfinder": {
+  "name": "Roadmap to the Goal",
+  "tagline": "Breaks a large, uncertain goal into clear stages and decision points.",
+  "description": "Matt Pocock's skill (wayfinder). Used when the goal is far off and the path is unclear: helps map out stages, identify unknowns and dependencies, choose the first steps, and know where the route needs revisiting.",
+  "whatYouGet": [
+   "A route from the current state to the goal",
+   "Identification of unknowns and dependencies",
+   "First practical steps and checkpoints"
+  ],
+  "tags": [
+   "wayfinder",
+   "planning",
+   "strategy",
+   "decomposition",
+   "roadmap"
+  ]
+ },
+ "openai-gh-fix-ci": {
+  "name": "Fixing CI in GitHub Actions",
+  "tagline": "Analyzes failed PR checks in GitHub Actions, finds the root cause, and proposes a fix.",
+  "description": "OpenAI's skill (gh-fix-ci). Uses the gh CLI to inspect failed pull request checks, read the logs, outline a fix plan, and make changes once approved.",
+  "whatYouGet": [
+   "Analysis of failed PR checks",
+   "Reading GitHub Actions logs via gh",
+   "A plan and a fix after confirmation"
+  ],
+  "tags": [
+   "gh-fix-ci",
+   "GitHub Actions",
+   "CI",
+   "gh"
+  ]
+ },
+ "openai-gh-address-comments": {
+  "name": "Addressing Review Comments",
+  "tagline": "Handles comments and feedback on GitHub PRs using the gh CLI.",
+  "description": "OpenAI's skill (gh-address-comments). Helps work through review and issue comments on an open PR: checks gh authentication, reads the feedback, and applies changes.",
+  "whatYouGet": [
+   "Collecting review comments from the current PR",
+   "Checking gh CLI authentication",
+   "Changes based on feedback"
+  ],
+  "tags": [
+   "gh-address-comments",
+   "GitHub",
+   "PR",
+   "review"
+  ]
+ },
+ "openai-yeet": {
+  "name": "Commit, Push & PR in One Command",
+  "tagline": "A fast flow: stage, commit, push, and open a pull request via the GitHub CLI.",
+  "description": "OpenAI's skill (yeet). Triggered when the user explicitly asks to commit, push, and open a PR in one step via the gh CLI.",
+  "whatYouGet": [
+   "Handling the commit and push",
+   "Creating the PR via gh",
+   "One streamlined flow with no manual commands"
+  ],
+  "tags": [
+   "yeet",
+   "git",
+   "commit",
+   "push",
+   "PR"
+  ]
+ },
+ "openai-security-best-practices": {
+  "name": "Code Security Audit",
+  "tagline": "Language- and framework-aware security review: common vulnerabilities and how to fix them.",
+  "description": "OpenAI's skill (security-best-practices). Checks code against security best practices for the specific language and framework and suggests improvements.",
+  "whatYouGet": [
+   "A vulnerability checklist for your stack",
+   "Notes on specific files",
+   "Remediation recommendations"
+  ],
+  "tags": [
+   "security-best-practices",
+   "security",
+   "audit",
+   "review"
+  ]
+ },
+ "openai-security-threat-model": {
+  "name": "Threat Modeling",
+  "tagline": "Builds a threat model for a repository: trust boundaries, assets, attack scenarios, and mitigations.",
+  "description": "OpenAI's skill (security-threat-model). Based on the repository's code and architecture, describes trust boundaries, assets, attacker capabilities, and attack paths, and writes the result as Markdown.",
+  "whatYouGet": [
+   "Trust boundaries and system assets",
+   "Attack scenarios and defenses",
+   "A ready-to-use Markdown threat model document"
+  ],
+  "tags": [
+   "security-threat-model",
+   "security",
+   "threats",
+   "architecture"
+  ]
+ },
+ "openai-jupyter-notebook": {
+  "name": "Jupyter Notebooks",
+  "tagline": "Creating and editing .ipynb files for experiments, research, and teaching materials.",
+  "description": "OpenAI's skill (jupyter-notebook). Helps create, edit, and run Jupyter notebooks for experiments and tutorials using ready-made templates.",
+  "whatYouGet": [
+   "New notebooks from templates",
+   "Editing existing .ipynb files",
+   "Structure for experiments and tutorials"
+  ],
+  "tags": [
+   "jupyter-notebook",
+   "Jupyter",
+   "Python",
+   "data"
+  ],
+  "dependencies": [
+   "Jupyter Notebook"
+  ]
+ },
+ "openai-speech": {
+  "name": "Text-to-Speech",
+  "tagline": "Text to speech via the OpenAI Audio API: voiceover narration, accessibility cues, and batch generation.",
+  "description": "OpenAI's skill (speech). Turns text into audio with the OpenAI Audio API and a built-in CLI: supports choosing voice, format, and batch voiceover generation.",
+  "whatYouGet": [
+   "Text-to-speech via the OpenAI Audio API",
+   "Choice of voice, speed, and format",
+   "Batch generation of audio files"
+  ],
+  "tags": [
+   "speech",
+   "TTS",
+   "audio",
+   "voiceover"
+  ],
+  "dependencies": [
+   "OpenAI API key"
+  ]
+ },
+ "openai-transcribe": {
+  "name": "Audio Transcription",
+  "tagline": "Converts audio and video to text with optional diarization and speaker hints.",
+  "description": "OpenAI's skill (transcribe). Transcribes recordings of meetings, interviews, and videos, can separate speakers, and accepts participant name hints.",
+  "whatYouGet": [
+   "Text from audio and video",
+   "Diarization and speaker hints",
+   "Transcripts of interviews and meetings"
+  ],
+  "tags": [
+   "transcribe",
+   "transcription",
+   "audio",
+   "speakers"
+  ],
+  "dependencies": [
+   "OpenAI API key"
+  ]
+ },
+ "openai-cli-creator": {
+  "name": "Building a CLI from an API",
+  "tagline": "Builds a handy command-line tool from an OpenAPI spec, curl examples, an SDK, or a web app.",
+  "description": "OpenAI's skill (cli-creator). Helps the agent design and build a composable CLI for an API or service based on documentation, OpenAPI, and existing scripts.",
+  "whatYouGet": [
+   "Command and argument design",
+   "Generating a CLI from OpenAPI or curl",
+   "A wrapper around an existing API or script"
+  ],
+  "tags": [
+   "cli-creator",
+   "CLI",
+   "OpenAPI",
+   "API"
+  ]
+ },
+ "openai-winui-app": {
+  "name": "WinUI 3 Apps",
+  "tagline": "Building modern Windows desktop apps in C# with WinUI 3 and the Windows App SDK.",
+  "description": "OpenAI's skill (winui-app). Helps create and evolve WinUI 3 apps: project templates, WinUI Gallery patterns, the Windows App SDK, and the Community Toolkit.",
+  "whatYouGet": [
+   "Creating a WinUI 3 project in C#",
+   "UI patterns from WinUI Gallery",
+   "Working with the Windows App SDK and Community Toolkit"
+  ],
+  "tags": [
+   "winui-app",
+   "WinUI 3",
+   "C#",
+   "Windows"
+  ],
+  "dependencies": [
+   "Windows 10/11 and Visual Studio"
+  ]
+ },
+ "openai-aspnet-core": {
+  "name": "ASP.NET Core",
+  "tagline": "Building web apps on ASP.NET Core following current official guidance.",
+  "description": "OpenAI's skill (aspnet-core). Helps write and review ASP.NET Core applications: Blazor, Razor Pages, MVC, Minimal APIs, controllers, and web APIs.",
+  "whatYouGet": [
+   "Blazor, Razor Pages, MVC, and Minimal APIs",
+   "Web app architecture and review",
+   "Current official .NET guidance"
+  ],
+  "tags": [
+   "aspnet-core",
+   "ASP.NET Core",
+   "C#",
+   ".NET"
+  ],
+  "dependencies": [
+   ".NET SDK 8+"
+  ]
+ },
+ "openai-openai-docs": {
+  "name": "OpenAI Docs",
+  "tagline": "Up-to-date answers about OpenAI products, APIs, and Codex, with links to official documentation.",
+  "description": "OpenAI's skill (openai-docs). Helps the agent answer questions about the OpenAI platform and Codex using fresh official documentation and citing sources.",
+  "whatYouGet": [
+   "Current information on OpenAI APIs and models",
+   "Answers about Codex and what it can do",
+   "Links to official documentation"
+  ],
+  "tags": [
+   "openai-docs",
+   "OpenAI",
+   "documentation",
+   "API"
+  ]
+ },
+ "openai-playwright": {
+  "name": "Browser Automation",
+  "tagline": "Automate a real browser from the terminal with the Playwright CLI: navigation, forms, screenshots.",
+  "description": "OpenAI's skill (playwright). Controls a browser via playwright-cli or built-in wrappers: navigation, form filling, screenshots, data extraction, and UI flow debugging.",
+  "whatYouGet": [
+   "Navigation and scenarios in a real browser",
+   "Screenshots and data extraction",
+   "Debugging UI flows"
+  ],
+  "tags": [
+   "playwright",
+   "Playwright",
+   "browser",
+   "automation",
+   "testing"
+  ]
+ },
+ "openai-chatgpt-apps": {
+  "name": "ChatGPT Apps",
+  "tagline": "Build ChatGPT apps with an interactive UI, an MCP server, widgets, and publishing after local testing.",
+  "description": "OpenAI's skill (chatgpt-apps). Helps build ChatGPT Apps: an MCP server with tools, an interactive UI and widgets, local runs for testing, and preparing the app for upload to ChatGPT.",
+  "whatYouGet": [
+   "A ChatGPT app scaffold with an MCP server",
+   "Interactive UI and widgets",
+   "Local testing before publishing"
+  ],
+  "tags": [
+   "chatgpt-apps",
+   "ChatGPT",
+   "Apps SDK",
+   "MCP",
+   "OpenAI"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "openai-figma-implement-design": {
+  "name": "Figma Design to Code",
+  "tagline": "Translates a selected Figma design into production code pixel for pixel: tokens, layout, components, and visual QA.",
+  "description": "OpenAI's skill (figma-implement-design). Gets design context via the Figma MCP, parses the layer tree, variables, and styles, and implements the UI in the project's code, checking the result against the design.",
+  "whatYouGet": [
+   "Pixel-accurate translation of a Figma design into code",
+   "Using tokens, variables, and components",
+   "Visual verification of the finished UI"
+  ],
+  "tags": [
+   "figma-implement-design",
+   "Figma",
+   "layout",
+   "design",
+   "MCP"
+  ]
+ },
+ "openai-linear": {
+  "name": "Linear: Issues & Projects",
+  "tagline": "Managing work in Linear via MCP: projects, issues, statuses, comments, and cycles.",
+  "description": "OpenAI's skill (linear). Helps the agent work with Linear through the MCP server: search for and create issues, organize them into projects and cycles, update statuses, leave comments, and compile summaries.",
+  "whatYouGet": [
+   "Searching, creating, and updating issues",
+   "Projects, cycles, and statuses",
+   "Comments and work summaries"
+  ],
+  "tags": [
+   "linear",
+   "Linear",
+   "issues",
+   "projects",
+   "MCP"
+  ]
+ },
+ "openai-notion-knowledge-capture": {
+  "name": "Capturing Knowledge in Notion",
+  "tagline": "Turns discussions, research, and decisions into structured Notion knowledge base pages.",
+  "description": "OpenAI's skill (notion-knowledge-capture). Helps save chat outcomes, research, and decisions to Notion: picks the right database, maps information to properties, and formats the page so it's easy to find later.",
+  "whatYouGet": [
+   "Structured entries in Notion databases",
+   "Moving decisions and findings out of chat",
+   "A consistent knowledge base page format"
+  ],
+  "tags": [
+   "notion-knowledge-capture",
+   "Notion",
+   "knowledge base",
+   "notes",
+   "MCP"
+  ]
+ },
+ "openai-notion-spec-to-implementation": {
+  "name": "Notion Spec to Code",
+  "tagline": "Finds a spec in Notion, breaks the requirements into tasks, and implements them while tracking progress.",
+  "description": "OpenAI's skill (notion-spec-to-implementation). Reads a spec or PRD from Notion via MCP, creates an implementation plan, sets up tasks, and turns the requirements into code step by step while tracking progress.",
+  "whatYouGet": [
+   "Reading the spec and requirements from Notion",
+   "An implementation plan and task breakdown",
+   "Step-by-step execution with progress tracking"
+  ],
+  "tags": [
+   "notion-spec-to-implementation",
+   "Notion",
+   "specification",
+   "PRD",
+   "implementation"
+  ]
+ },
+ "openai-sentry": {
+  "name": "Sentry: Error Triage",
+  "tagline": "Reads errors and traces in Sentry via CLI, finds the root cause, and proposes a fix.",
+  "description": "OpenAI's skill (sentry). Uses the Sentry CLI to fetch recent errors, examines stack traces, tags, and frequency, and helps pinpoint and fix the problem in code.",
+  "whatYouGet": [
+   "A list of recent errors from Sentry",
+   "Analysis of stack traces and context",
+   "Pinpointing and fixing the root cause"
+  ],
+  "tags": [
+   "sentry",
+   "Sentry",
+   "errors",
+   "monitoring",
+   "CLI"
+  ],
+  "dependencies": [
+   "Sentry CLI and a Sentry account"
+  ]
+ },
+ "openai-vercel-deploy": {
+  "name": "Deploying to Vercel",
+  "tagline": "Deploys an app or site to Vercel and returns a preview link.",
+  "description": "OpenAI's skill (vercel-deploy). Deploys the project from the current folder to Vercel, tracks the build status, and returns a live or preview URL for verification.",
+  "whatYouGet": [
+   "Deploying the project to Vercel",
+   "Tracking build status",
+   "A preview link for verification"
+  ],
+  "tags": [
+   "vercel-deploy",
+   "Vercel",
+   "deploy",
+   "preview",
+   "hosting"
+  ],
+  "dependencies": [
+   "Vercel CLI and a Vercel account"
+  ]
+ },
+ "openai-security-ownership-map": {
+  "name": "Code Ownership & Risk Map",
+  "tagline": "Analyzes git history and maps file ownership, bus factor, and sensitive code areas.",
+  "description": "OpenAI's skill (security-ownership-map). Examines the repository history to show who owns which files, where bus-factor risk is concentrated, and which sensitive code areas depend on a single person.",
+  "whatYouGet": [
+   "A map of file and module ownership",
+   "Bus-factor and risk zone assessment",
+   "Identification of sensitive code with no backup"
+  ],
+  "tags": [
+   "security-ownership-map",
+   "git",
+   "code ownership",
+   "bus-factor",
+   "security"
+  ]
+ },
+ "remotion-best-practices": {
+  "name": "Video with React",
+  "tagline": "Remotion skills for programmatic video creation: project setup, markup, animation, elements, maps, and rendering.",
+  "description": "Official Remotion skill (remotion-best-practices) — a router for creating videos in React: starting a new project, laying out compositions, animation, media, maps, and rendering.",
+  "whatYouGet": [
+   "Routing across all Remotion topics",
+   "Project setup, layout, and animation",
+   "Rendering, media, maps, and interactivity"
+  ],
+  "tags": [
+   "remotion-best-practices",
+   "Remotion",
+   "React",
+   "video",
+   "animation"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-create": {
+  "name": "New Remotion Project",
+  "tagline": "Creates a new Remotion video project with the right structure and compositions.",
+  "description": "Remotion skill (remotion-create). Helps start a new video project in React: initialization, composition structure, and the first frames.",
+  "whatYouGet": [
+   "Initializing a new Remotion project",
+   "Composition structure",
+   "Getting started with video in React"
+  ],
+  "tags": [
+   "remotion-create",
+   "Remotion",
+   "video",
+   "React"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-render": {
+  "name": "Video Rendering",
+  "tagline": "Exporting a Remotion composition to video, audio, or a still frame.",
+  "description": "Remotion skill (remotion-render). Explains how to render video, audio, or an image from a Remotion composition, including via CLI and cloud rendering.",
+  "whatYouGet": [
+   "Rendering to MP4, audio, or a still frame",
+   "Render commands and parameters",
+   "Tips on quality and formats"
+  ],
+  "tags": [
+   "remotion-render",
+   "Remotion",
+   "rendering",
+   "export"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-captions": {
+  "name": "Video Captions",
+  "tagline": "Adding and styling captions in Remotion videos.",
+  "description": "Remotion skill (remotion-captions). Helps add, sync, and style captions and subtitles in Remotion compositions.",
+  "whatYouGet": [
+   "Adding captions",
+   "Styling and timing",
+   "Ready-made components for titles"
+  ],
+  "tags": [
+   "remotion-captions",
+   "Remotion",
+   "captions",
+   "video"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-maps": {
+  "name": "Maps in Video",
+  "tagline": "Map videos in Remotion: routes, markers, geodata, and 3D flyovers.",
+  "description": "Remotion skill (remotion-maps). Helps build videos with maps: static maps, animated routes and markers, Mapbox, MapLibre, GeoJSON.",
+  "whatYouGet": [
+   "Static and animated maps",
+   "Routes, markers, and geodata",
+   "Mapbox and MapLibre integration"
+  ],
+  "tags": [
+   "remotion-maps",
+   "Remotion",
+   "maps",
+   "geodata"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-markup": {
+  "name": "Text, Shapes & Measurement in Remotion",
+  "tagline": "Video layout in Remotion: text, shapes, gradients, sizing, positioning, and responsive layouts.",
+  "description": "Remotion skill (remotion-markup). Helps build the visual layout of compositions: headings and text, shapes, gradients, precise sizing and positioning, text measurement, and adapting to different frame formats.",
+  "whatYouGet": [
+   "Text, shapes, and gradients in the frame",
+   "Precise sizing and positioning",
+   "Adapting layouts to video formats"
+  ],
+  "tags": [
+   "remotion-markup",
+   "Remotion",
+   "text",
+   "layout",
+   "video"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-interactivity": {
+  "name": "Interactivity in Remotion",
+  "tagline": "Interactive Remotion compositions: input props, Studio controls, and player behavior.",
+  "description": "Remotion skill (remotion-interactivity). Helps make compositions interactive: passing parameters via input props, configuring them in Remotion Studio, handling events, and using built-in player capabilities.",
+  "whatYouGet": [
+   "Composition parameters via input props",
+   "Configuring properties in Remotion Studio",
+   "Interactive behavior in the player"
+  ],
+  "tags": [
+   "remotion-interactivity",
+   "Remotion",
+   "interactivity",
+   "props",
+   "Studio"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-multimedia": {
+  "name": "Video, Audio & Images in Remotion",
+  "tagline": "Working with media in Remotion: video and audio, images, editing, volume, speed, and sync.",
+  "description": "Remotion skill (remotion-multimedia). Helps edit media in Remotion compositions: inserting video and audio, trimming and sequences, volume and speed control, images, and track synchronization.",
+  "whatYouGet": [
+   "Video and audio editing in Remotion",
+   "Trimming, speed, and volume",
+   "Syncing tracks and images"
+  ],
+  "tags": [
+   "remotion-multimedia",
+   "Remotion",
+   "video",
+   "audio",
+   "editing"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "remotion-studio": {
+  "name": "Remotion Studio",
+  "tagline": "Working with Remotion Studio: previewing compositions, debugging, rendering, and verifying results.",
+  "description": "Remotion skill (remotion-studio). Helps launch and use Remotion Studio: open compositions in the browser, manage previews and properties, debug timing, and render videos for verification.",
+  "whatYouGet": [
+   "Launching and navigating Remotion Studio",
+   "Debugging compositions and timing",
+   "Rendering videos to check the result"
+  ],
+  "tags": [
+   "remotion-studio",
+   "Remotion",
+   "Studio",
+   "preview",
+   "rendering"
+  ],
+  "dependencies": [
+   "Node.js 20+ (Remotion)"
+  ]
+ },
+ "cloudflare-workers-best-practices": {
+  "name": "Cloudflare Workers: Best Practices",
+  "tagline": "Production best practices for Workers: configuration, limits, and performance.",
+  "description": "Cloudflare skill (workers-best-practices). Provides guidance for production apps on Cloudflare Workers: project structure, configuration, limits, and common pitfalls.",
+  "whatYouGet": [
+   "Production configuration for Workers",
+   "Accounting for limits and common pitfalls",
+   "Performance recommendations"
+  ],
+  "tags": [
+   "workers-best-practices",
+   "Cloudflare",
+   "Workers",
+   "serverless"
+  ]
+ },
+ "cloudflare-wrangler": {
+  "name": "Wrangler CLI",
+  "tagline": "Working with Wrangler in existing projects: local development, previews, deployment.",
+  "description": "Cloudflare skill (wrangler). Helps run and debug Wrangler commands in projects with wrangler.jsonc, wrangler.json, or wrangler.toml.",
+  "whatYouGet": [
+   "Local development and previews",
+   "Deployment and environment management",
+   "Diagnosing Wrangler errors"
+  ],
+  "tags": [
+   "wrangler",
+   "Cloudflare",
+   "CLI",
+   "deploy"
+  ],
+  "dependencies": [
+   "Node.js 20+ and Wrangler CLI"
+  ]
+ },
+ "cloudflare-web-perf": {
+  "name": "Website Performance Audit",
+  "tagline": "Diagnosing load and interactivity: Core Web Vitals and Lighthouse scores.",
+  "description": "Cloudflare skill (web-perf). Helps audit and speed up websites: analyzes Core Web Vitals and Lighthouse scores, and finds bottlenecks in loading and interaction.",
+  "whatYouGet": [
+   "Core Web Vitals analysis",
+   "Diagnosing slow page loads",
+   "Recommendations for speeding things up"
+  ],
+  "tags": [
+   "web-perf",
+   "performance",
+   "Core Web Vitals",
+   "Lighthouse",
+   "Cloudflare"
+  ]
+ },
+ "cloudflare-agents-sdk": {
+  "name": "Cloudflare Agents SDK",
+  "tagline": "Building and debugging apps with the Cloudflare Agents SDK.",
+  "description": "Cloudflare skill (agents-sdk). Helps write, review, and debug apps built on the agents package: stateful agents, tools, and integrations.",
+  "whatYouGet": [
+   "Apps built on the agents package",
+   "Agent state and tools",
+   "Debugging and code review"
+  ],
+  "tags": [
+   "agents-sdk",
+   "Cloudflare",
+   "Agents",
+   "SDK"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-durable-objects": {
+  "name": "Durable Objects",
+  "tagline": "Durable Objects for durable state and coordination in Workers.",
+  "description": "Cloudflare skill (durable-objects). Helps design, write, and debug Durable Objects for state storage and request coordination.",
+  "whatYouGet": [
+   "State storage in Durable Objects",
+   "Coordination and locking",
+   "Debugging and code review"
+  ],
+  "tags": [
+   "durable-objects",
+   "Cloudflare",
+   "Workers",
+   "state"
+  ]
+ },
+ "cloudflare-nextjs-on-cloudflare": {
+  "name": "Next.js on Cloudflare",
+  "tagline": "Migrate and run Next.js apps on Cloudflare Workers with vinext.",
+  "description": "Cloudflare skill (nextjs-on-cloudflare). Helps you run Next.js on Workers via vinext: starting a new project, migrating an existing app, and choosing the right approach.",
+  "whatYouGet": [
+   "Next.js on Cloudflare Workers",
+   "Migrating an existing app",
+   "Choosing between supported approaches"
+  ],
+  "tags": [
+   "nextjs-on-cloudflare",
+   "Next.js",
+   "Cloudflare",
+   "Workers",
+   "vinext"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-cloudflare": {
+  "name": "Cloudflare: Product Selection",
+  "tagline": "Helps you choose the right Cloudflare product for the job: Workers, storage, AI, networking, and security.",
+  "description": "Cloudflare skill (cloudflare). Identifies which platform product a task needs — Workers, KV, D1, R2, Durable Objects, AI services, and more — and points you to the relevant specialized skill.",
+  "whatYouGet": [
+   "Matching Cloudflare products to your task",
+   "Navigating the platform's capabilities",
+   "A path to the right specialized skill"
+  ],
+  "tags": [
+   "cloudflare",
+   "Cloudflare",
+   "product selection",
+   "platform"
+  ],
+  "dependencies": [
+   "Cloudflare account"
+  ]
+ },
+ "cloudflare-workers-development": {
+  "name": "Cloudflare Workers Development",
+  "tagline": "Build, test, and deploy Workers with Wrangler and the Vite plugin: config, bindings, secrets, tests.",
+  "description": "Cloudflare skill (workers-development). Helps you develop on Workers: configuring Wrangler and the Vite plugin, bindings and secrets, local debugging, testing, and deploying to production.",
+  "whatYouGet": [
+   "Configuring Wrangler and the Vite plugin",
+   "Bindings, secrets, and environments",
+   "Worker testing and deployment"
+  ],
+  "tags": [
+   "workers-development",
+   "Cloudflare",
+   "Workers",
+   "Wrangler",
+   "Vite"
+  ],
+  "dependencies": [
+   "Node.js 20+ and Wrangler"
+  ]
+ },
+ "cloudflare-frameworks-on-cloudflare": {
+  "name": "Frameworks on Cloudflare",
+  "tagline": "Run Next.js, Astro, SvelteKit, React Router, TanStack, and other frameworks on Cloudflare Workers.",
+  "description": "Cloudflare skill (frameworks-on-cloudflare). Helps you deploy popular web frameworks on Workers: choosing an adapter and configuration, static assets, server-side rendering, and routing.",
+  "whatYouGet": [
+   "Choosing an adapter and framework configuration",
+   "SSR and static assets on Workers",
+   "Deploying framework apps to Cloudflare"
+  ],
+  "tags": [
+   "frameworks-on-cloudflare",
+   "Cloudflare",
+   "Next.js",
+   "Astro",
+   "SvelteKit",
+   "frameworks"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-workers-profiling": {
+  "name": "Workers Profiling",
+  "tagline": "Diagnose slow and costly Workers: CPU profiling, heavy calls, and performance optimization.",
+  "description": "Cloudflare skill (workers-profiling). Helps you find the causes of slow performance and high Workers costs: profiles execution, calculates cost, and identifies heavy calls and unnecessary operations.",
+  "whatYouGet": [
+   "Profiling Worker CPU time",
+   "Finding heavy calls and bottlenecks",
+   "Reducing latency and cost"
+  ],
+  "tags": [
+   "workers-profiling",
+   "Cloudflare",
+   "Workers",
+   "performance",
+   "profiling"
+  ],
+  "dependencies": [
+   "Wrangler and a Cloudflare account"
+  ]
+ },
+ "cloudflare-cf-cli": {
+  "name": "Cloudflare CLI (cf)",
+  "tagline": "Manage Cloudflare from the terminal with the cf CLI: accounts, resources, API requests, and operations automation.",
+  "description": "Cloudflare skill (cf-cli). Teaches you to use the Cloudflare CLI (cf): run common operations and API requests from the terminal, manage account resources, and automate routine tasks.",
+  "whatYouGet": [
+   "Cloudflare CLI commands for everyday tasks",
+   "Resource management and API requests",
+   "Automating operations from the terminal"
+  ],
+  "tags": [
+   "cf-cli",
+   "Cloudflare",
+   "CLI",
+   "cf",
+   "API"
+  ],
+  "dependencies": [
+   "Cloudflare CLI (cf) and a Cloudflare account"
+  ]
+ },
+ "cloudflare-email-service": {
+  "name": "Cloudflare Email Service",
+  "tagline": "Sending and processing email on Cloudflare: Email Service, routing, email handlers, and delivery statuses.",
+  "description": "Cloudflare skill (cloudflare-email-service). Helps you set up email on Cloudflare: sending messages via Email Service, routing and processing incoming mail through Email Workers, validation, and delivery statuses.",
+  "whatYouGet": [
+   "Sending email via Cloudflare",
+   "Handling incoming mail in Email Workers",
+   "Routing and delivery statuses"
+  ],
+  "tags": [
+   "cloudflare-email-service",
+   "Cloudflare",
+   "Email",
+   "mail",
+   "Workers"
+  ],
+  "dependencies": [
+   "Cloudflare account and a domain"
+  ]
+ },
+ "emil-design-eng": {
+  "name": "Design Engineering & UI Polish",
+  "tagline": "Emil Kowalski's design engineering rules: when something should move and how to bring interface details to a feeling of quality.",
+  "description": "Emil Kowalski's skill (emil-design-eng). Helps you design and polish interfaces: decides whether an element should be animated, picks properties, curves, durations, and exits, then brings motion and visual details to production quality.",
+  "whatYouGet": [
+   "Intentional decisions about animating elements",
+   "Choosing durations, easing, and spring parameters",
+   "Polishing the \"invisible\" details of an interface"
+  ],
+  "tags": [
+   "emil-design-eng",
+   "UI",
+   "design",
+   "animation",
+   "Emil Kowalski"
+  ]
+ },
+ "emil-improve-animations": {
+  "name": "Animation Improvement",
+  "tagline": "Audit and fix existing animations: removes jank, dropped frames, and incorrect timing.",
+  "description": "Emil Kowalski's skill (improve-animations). Reviews animations in a component, diff, or whole app: finds the cause of stutter and FPS drops, fixes curves, durations, and properties, and explains what was wrong.",
+  "whatYouGet": [
+   "Diagnosing janky and laggy animations",
+   "Fixing timing and curves",
+   "Motion review by diff or across the app"
+  ],
+  "tags": [
+   "improve-animations",
+   "animation",
+   "review",
+   "performance",
+   "motion"
+  ]
+ },
+ "emil-fix-layout-shift": {
+  "name": "Fix Layout Shift",
+  "tagline": "Finds and eliminates layout shifts: content no longer jumps as fonts, images, and data load.",
+  "description": "Emil Kowalski's skill (fix-layout-shift). Fixes interfaces that \"shift\" under the cursor: jumps when fonts, images, and data load, drifting buttons, and text that changes width.",
+  "whatYouGet": [
+   "Finding the causes of layout shift",
+   "Fixes to sizing, space reservation, and loading",
+   "Stable layout with no jumping"
+  ],
+  "tags": [
+   "fix-layout-shift",
+   "layout",
+   "layout shift",
+   "CLS",
+   "stability"
+  ]
+ },
+ "emil-apple-design": {
+  "name": "Apple-Inspired Design & Motion",
+  "tagline": "Apple's approach to interfaces and \"physical\" motion, translated for the web.",
+  "description": "Emil Kowalski's skill (apple-design). Breaks down Apple's interface and motion principles as applied to the web: spring animations, inertia, drag and swipe, sheets and drawers, and touch responsiveness.",
+  "whatYouGet": [
+   "Springs, inertia, and momentum-driven motion",
+   "iOS-style sheets and swipe patterns",
+   "Interface review against Apple's principles"
+  ],
+  "tags": [
+   "apple-design",
+   "Apple",
+   "HIG",
+   "springs",
+   "design"
+  ]
+ },
+ "emil-gestures": {
+  "name": "Gestures, Drag & Sheets",
+  "tagline": "Drag, swipe, and bottom sheets that follow the finger 1:1 and stay interruptible.",
+  "description": "Emil Kowalski's skill (gestures). Teaches you to build gesture interactions — dragging, swipes, sheets, and press-and-hold: the element tracks the finger precisely, preserves velocity, and can be intercepted at any moment.",
+  "whatYouGet": [
+   "Precise 1:1 tracking of the pointer",
+   "Interruptible animations and inertia",
+   "Drag, swipe, fling, and bottom sheets"
+  ],
+  "tags": [
+   "gestures",
+   "touch gestures",
+   "drag",
+   "swipe",
+   "bottom sheet"
+  ]
+ },
+ "emil-mobile-native": {
+  "name": "Native-Feeling Mobile Web",
+  "tagline": "Small CSS and meta tweaks that make a web app feel like it's installed on the phone.",
+  "description": "Emil Kowalski's skill (mobile-native). Removes the telltale signs of a \"website in a browser\" on phones: sticky hover states, tap highlight flashes, odd scrolling, a wrong viewport, and other mobile web details.",
+  "whatYouGet": [
+   "Fixing sticky hover effects on touch devices",
+   "Configuring viewport, safe-area, and selection",
+   "A native-app feel on iOS and Android"
+  ],
+  "tags": [
+   "mobile-native",
+   "mobile",
+   "CSS",
+   "iOS",
+   "Android"
+  ]
+ },
+ "emil-pick-ui-library": {
+  "name": "Picking a UI Library",
+  "tagline": "Choosing a proven library for the job: primitives, toasts, sheets, command menus, charts, drag-and-drop.",
+  "description": "Emil Kowalski's skill (pick-ui-library). Picks a library for a frontend task from a curated list — primitives, toasts, drawers, OTP inputs, numbers, charts, virtualisation, drag-and-drop, state, and styles.",
+  "whatYouGet": [
+   "A ready-made shortlist of proven libraries for the task",
+   "Comparing options for your stack",
+   "Less time spent choosing dependencies"
+  ],
+  "tags": [
+   "pick-ui-library",
+   "libraries",
+   "UI",
+   "React",
+   "selection"
+  ]
+ },
+ "emil-break-ui": {
+  "name": "UI Stress Test",
+  "tagline": "Tries to break the interface with worst-case data: long names, emoji, empty fields, and huge numbers.",
+  "description": "Emil Kowalski's skill (break-ui). Runs the UI through edge cases — long names, unbreakable emails, single-letter names, missing fields, huge numbers, zero items, long labels, non-Latin text, and emoji — to find breakage before users do.",
+  "whatYouGet": [
+   "Testing the interface with extreme data",
+   "Overflows and layout breakage uncovered",
+   "A list of fixes before release"
+  ],
+  "tags": [
+   "break-ui",
+   "testing",
+   "UI",
+   "edge cases",
+   "quality"
+  ]
+ },
+ "emil-learn-taste": {
+  "name": "Learning Taste from Edits",
+  "tagline": "Turns your design edits into rules with an explanation of \"why\" — for DESIGN.md, a skill, or a linter.",
+  "description": "Emil Kowalski's skill (learn-taste). Captures design edits from a session and turns them into reusable rules: writes them to DESIGN.md, a project skill, or a linter check so the agent doesn't repeat the same mistakes.",
+  "whatYouGet": [
+   "Design rules derived from your edits",
+   "Writes to DESIGN.md or a project SKILL.md",
+   "Consistent agent taste from session to session"
+  ],
+  "tags": [
+   "learn-taste",
+   "taste",
+   "rules",
+   "DESIGN.md",
+   "memory"
+  ]
+ },
+ "addyosmani-accessibility-engineering": {
+  "name": "Accessibility Engineering (WCAG 2.2)",
+  "tagline": "Auditing pages and components against WCAG 2.2 AA and fixing the violations found.",
+  "description": "Addy Osmani's skill (accessibility-engineering). Checks existing interfaces for WCAG 2.2 AA compliance, runs axe-core or pa11y, breaks down violations, and fixes semantics, keyboard navigation, contrast, and ARIA.",
+  "whatYouGet": [
+   "WCAG 2.2 AA accessibility audit",
+   "Breaking down axe-core and pa11y violations",
+   "Fixing semantics and keyboard navigation"
+  ],
+  "tags": [
+   "accessibility-engineering",
+   "accessibility",
+   "a11y",
+   "WCAG",
+   "axe-core"
+  ]
+ },
+ "addyosmani-api-and-interface-design": {
+  "name": "API & Interface Design",
+  "tagline": "Stable APIs and module boundaries: REST, GraphQL, types, and contracts between components.",
+  "description": "Addy Osmani's skill (api-and-interface-design). Helps you design public interfaces and module boundaries: REST and GraphQL endpoints, typed contracts, error handling, and backward compatibility.",
+  "whatYouGet": [
+   "Designing REST and GraphQL endpoints",
+   "Typed contracts and module boundaries",
+   "Backward compatibility and error handling"
+  ],
+  "tags": [
+   "api-and-interface-design",
+   "API",
+   "REST",
+   "GraphQL",
+   "architecture"
+  ]
+ },
+ "addyosmani-performance-optimization": {
+  "name": "Performance Optimization",
+  "tagline": "Speeding up an application at every layer: frontend, backend, queries, and databases.",
+  "description": "Addy Osmani's skill (performance-optimization). Used when there are speed requirements or a suspected regression: analyzes Core Web Vitals, load times, queries, caching, and backend bottlenecks.",
+  "whatYouGet": [
+   "Core Web Vitals and load-time analysis",
+   "Query and caching optimization",
+   "Finding bottlenecks across the stack"
+  ],
+  "tags": [
+   "performance-optimization",
+   "performance",
+   "Core Web Vitals",
+   "optimization",
+   "backend"
+  ]
+ },
+ "addyosmani-security-and-hardening": {
+  "name": "Security & Code Hardening",
+  "tagline": "Hardens code against vulnerabilities: user input, authentication, data storage, and integrations.",
+  "description": "Addy Osmani's skill (security-and-hardening). Helps you audit input handlers, logins, data storage, and external integrations, close common vulnerabilities, and build secure-by-default practices.",
+  "whatYouGet": [
+   "Audit of input, authentication, and data storage",
+   "Closing common vulnerabilities",
+   "Secure-by-default practices"
+  ],
+  "tags": [
+   "security-and-hardening",
+   "security",
+   "security",
+   "audit",
+   "hardening"
+  ]
+ },
+ "addyosmani-spec-driven-development": {
+  "name": "Spec-Driven Development",
+  "tagline": "Writes the spec before the code: goals, scope, requirements, and acceptance criteria for a new feature or project.",
+  "description": "Addy Osmani's skill (spec-driven-development). Used at the start of a project, feature, or major change when no spec exists yet: helps you draft a PRD with goals, boundaries, requirements, and acceptance criteria.",
+  "whatYouGet": [
+   "A spec and PRD before any code is written",
+   "Goals, scope, and acceptance criteria",
+   "Fewer reworks from vague requirements"
+  ],
+  "tags": [
+   "spec-driven-development",
+   "specification",
+   "PRD",
+   "requirements",
+   "planning"
+  ]
+ },
+ "addyosmani-observability-and-instrumentation": {
+  "name": "Observability & Instrumentation",
+  "tagline": "Logs, metrics, traces, and alerts so production behavior is visible and diagnosable.",
+  "description": "Addy Osmani's skill (observability-and-instrumentation). Helps you instrument code when adding logging, metrics, tracing, and alerts — so after a feature ships you can confirm it works and quickly find the cause of a failure.",
+  "whatYouGet": [
+   "Logging, metrics, and tracing",
+   "Alerts on key signals",
+   "Diagnosable production systems"
+  ],
+  "tags": [
+   "observability-and-instrumentation",
+   "observability",
+   "logs",
+   "metrics",
+   "tracing"
+  ]
+ },
+ "addyosmani-shipping-and-launch": {
+  "name": "Shipping & Production Launch",
+  "tagline": "A pre-release checklist, monitoring, staged rollout, and rollback plan before going to production.",
+  "description": "Addy Osmani's skill (shipping-and-launch). Prepares a feature or product for production: builds a pre-deploy checklist, sets up monitoring and alerts, plans a staged rollout and what to do if something goes wrong.",
+  "whatYouGet": [
+   "Pre-release checklist",
+   "Monitoring and staged rollout",
+   "Rollback and incident response plan"
+  ],
+  "tags": [
+   "shipping-and-launch",
+   "release",
+   "deployment",
+   "production",
+   "checklist"
+  ]
+ },
+ "marketing-seo-audit": {
+  "name": "Website SEO Audit",
+  "tagline": "Technical SEO audit: crawling and indexing, meta tags, page structure, and fix priorities.",
+  "description": "A skill from the marketingskills set (seo-audit). Checks a site against technical and content SEO factors — robots.txt, sitemap, indexing, headings, meta descriptions, speed, and structure — and returns a prioritized list of fixes.",
+  "whatYouGet": [
+   "Checking site indexing and crawling",
+   "Auditing meta tags and page structure",
+   "A prioritized fix plan"
+  ],
+  "tags": [
+   "seo-audit",
+   "SEO",
+   "audit",
+   "marketing",
+   "indexing"
+  ]
+ },
+ "marketing-copywriting": {
+  "name": "Landing Page Copywriting",
+  "tagline": "Copy for landing and product pages: offers, headlines, benefits, and calls to action.",
+  "description": "A skill from the marketingskills set (copywriting). Helps you write and rewrite persuasive copy for landing and product pages: sharpens the value proposition, puts benefits in the headlines, and strengthens calls to action.",
+  "whatYouGet": [
+   "An offer and headlines that grab attention",
+   "Page structure built around the customer's decision",
+   "Copy edits focused on conversion"
+  ],
+  "tags": [
+   "copywriting",
+   "copywriting",
+   "landing page",
+   "marketing",
+   "copy"
+  ]
+ },
+ "marketing-cro": {
+  "name": "Conversion Rate Optimization (CRO)",
+  "tagline": "Finds barriers on the path to purchase and suggests page and form changes to boost conversion.",
+  "description": "A skill from the marketingskills set (cro). Walks the visitor journey from first screen to lead or payment, finds friction points in copy, structure, and forms, and proposes concrete conversion experiments.",
+  "whatYouGet": [
+   "Funnel and conversion-barrier analysis",
+   "Recommendations for pages and forms",
+   "Hypotheses to test on live traffic"
+  ],
+  "tags": [
+   "cro",
+   "CRO",
+   "conversion",
+   "funnel",
+   "marketing"
+  ]
+ },
+ "marketing-emails": {
+  "name": "Email Campaigns & Sequences",
+  "tagline": "Welcome, nurture, and sales email scenarios: subject lines, structure, and touch sequences.",
+  "description": "A skill from the marketingskills set (emails). Helps you build email sequences for onboarding, nurturing, and sales: comes up with subject lines, the structure of each step, and the logic connecting them.",
+  "whatYouGet": [
+   "Email sequences for onboarding and sales",
+   "Subject lines and structure for each email",
+   "Logic and timing for the touch series"
+  ],
+  "tags": [
+   "emails",
+   "email",
+   "newsletters",
+   "marketing",
+   "funnel"
+  ]
+ },
+ "marketing-analytics": {
+  "name": "Marketing Analytics",
+  "tagline": "Funnel metrics, UTM tagging, dashboards, and reading traffic, source, and conversion data.",
+  "description": "A skill from the marketingskills set (analytics). Helps you set up and interpret marketing analytics: define key metrics, tag campaigns with UTMs, build a dashboard, and draw conclusions from the data.",
+  "whatYouGet": [
+   "Key metrics and the funnel",
+   "UTM tagging and source attribution",
+   "Insights and next steps from the data"
+  ],
+  "tags": [
+   "analytics",
+   "analytics",
+   "metrics",
+   "UTM",
+   "marketing"
+  ]
+ },
+ "marketing-pricing": {
+  "name": "Pricing Strategy & Packaging",
+  "tagline": "Helps package value into plans, choose a monetization model, and justify the price.",
+  "description": "A skill from the marketingskills set (pricing). Helps you design plans and prices: map value across tiers, choose between subscriptions, usage limits, and one-time payments, and explain the price to the customer.",
+  "whatYouGet": [
+   "Packaging plans and limits",
+   "Choosing a monetization model",
+   "Justifying the price to customers"
+  ],
+  "tags": [
+   "pricing",
+   "prices",
+   "plans",
+   "monetization"
+  ]
+ },
+ "marketing-ai-seo": {
+  "name": "SEO for AI Search (AEO/GEO)",
+  "tagline": "Optimizing content for AI search engines and LLM answers: structure, citability, and entities.",
+  "description": "A skill from the marketingskills set (ai-seo). Helps you adapt your site and content to how AI search engines and language models answer: clear answers, structured data, entities, and sources that are easy to cite.",
+  "whatYouGet": [
+   "Page structure built for LLM answers",
+   "Entity and citability optimization",
+   "Checking brand visibility in AI search"
+  ],
+  "tags": [
+   "ai-seo",
+   "AI SEO",
+   "AEO",
+   "GEO",
+   "LLM",
+   "search"
+  ]
+ },
+ "marketing-ab-testing": {
+  "name": "A/B Test Planning",
+  "tagline": "Hypotheses, metrics, sample size, and correct interpretation of experiment results.",
+  "description": "A skill from the marketingskills set (ab-testing). Helps you plan experiments: formulates a hypothesis and primary metric, calculates the required sample size, tracks timelines, and explains when a result can be considered significant.",
+  "whatYouGet": [
+   "Experiment hypothesis and metric",
+   "Sample size and duration calculation",
+   "Correct interpretation of results"
+  ],
+  "tags": [
+   "ab-testing",
+   "A/B testing",
+   "experiments",
+   "statistics",
+   "marketing"
+  ]
+ },
+ "deepmind-alphafold-database": {
+  "name": "AlphaFold Structures",
+  "tagline": "Fetching and analyzing predicted protein structures from AlphaFold DB: pLDDT, domains, and disordered regions.",
+  "description": "Google DeepMind skill (alphafold-database-fetch-and-analyze). Fetches the predicted structure (mmCIF) and PAE matrix from AlphaFold Database by UniProt ID, then assesses model confidence via pLDDT, finds intrinsically disordered regions, and identifies rigid domain boundaries.",
+  "whatYouGet": [
+   "Fetching structures and PAE from AlphaFold DB",
+   "Confidence assessment via pLDDT",
+   "Finding disordered regions and domain boundaries"
+  ],
+  "tags": [
+   "alphafold-database-fetch-and-analyze",
+   "science",
+   "proteins",
+   "AlphaFold",
+   "structural biology"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "deepmind-alphagenome-variants": {
+  "name": "Variants in AlphaGenome",
+  "tagline": "Assessing the effects of genetic variants on expression, chromatin, histone marks, and splicing via the AlphaGenome API.",
+  "description": "Google DeepMind skill (alphagenome-single-variant-analysis). Analyzes single variants in chr:pos:ref>alt format with the AlphaGenome API: predicts effects on expression (RNA-seq), chromatin accessibility (DNase), histone marks (ChIP), and transcription factors; helps with UBERON/CL terms and requires an ALPHAGENOME_API_KEY.",
+  "whatYouGet": [
+   "Analyzing noncoding and regulatory variants",
+   "Effects on expression, chromatin, and splicing",
+   "Working with tissue and cell-type ontologies"
+  ],
+  "tags": [
+   "alphagenome-single-variant-analysis",
+   "science",
+   "genomics",
+   "variants",
+   "AlphaGenome"
+  ],
+  "dependencies": [
+   "uv, Python 3, and an ALPHAGENOME_API_KEY"
+  ]
+ },
+ "deepmind-pdb-database": {
+  "name": "PDB Structure Database",
+  "tagline": "Searching and downloading experimental 3D structures of proteins, nucleic acids, and ligands from the RCSB Protein Data Bank.",
+  "description": "Google DeepMind skill (pdb-database). Searches experimental biomolecular structures in RCSB PDB by sequence and structure similarity, chemical and other attributes, and retrieves experiment metadata and downloads coordinates.",
+  "whatYouGet": [
+   "Searching structures by similarity and attributes",
+   "PDB experiment metadata",
+   "Downloading biomolecular coordinates"
+  ],
+  "tags": [
+   "pdb-database",
+   "science",
+   "PDB",
+   "structures",
+   "bioinformatics"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "deepmind-uniprot-database": {
+  "name": "UniProt Database",
+  "tagline": "Searching proteins, functional annotations, taxonomy, and sequences in UniProtKB, UniParc, and UniRef.",
+  "description": "Google DeepMind skill (uniprot-database). Gives the agent access to the UniProt Knowledgebase, the UniParc sequence archive, and UniRef clusters: searching proteins, mapping identifiers, and retrieving function annotations, taxonomy, publications, and sequences.",
+  "whatYouGet": [
+   "Protein search and ID mapping",
+   "Functional annotations and taxonomy",
+   "Sequences from UniProtKB, UniParc, and UniRef"
+  ],
+  "tags": [
+   "uniprot-database",
+   "science",
+   "UniProt",
+   "proteins",
+   "bioinformatics"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "deepmind-chembl-database": {
+  "name": "ChEMBL Database",
+  "tagline": "Bioactive molecules, drugs, targets, and bioactivity data (IC50/Ki) from ChEMBL.",
+  "description": "Google DeepMind skill (chembl-database). Queries ChEMBL to find bioactive molecules, drug targets, approved drugs, and chemical structures, as well as bioactivity and mechanism-of-action data.",
+  "whatYouGet": [
+   "Searching molecules and drugs",
+   "Bioactivity and target data",
+   "Mechanisms of action and compound structures"
+  ],
+  "tags": [
+   "chembl-database",
+   "science",
+   "chemistry",
+   "ChEMBL",
+   "drugs"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "deepmind-protein-msa": {
+  "name": "Protein Multiple Sequence Alignment",
+  "tagline": "Aligning protein sequences with Clustal Omega (EBI): conserved domains and key residues.",
+  "description": "Google DeepMind skill (protein-sequence-msa). Performs multiple protein sequence alignment via the EBI Clustal Omega service to assess similarity and the conservation of domains and key residues.",
+  "whatYouGet": [
+   "Multiple alignment of up to 4,000 sequences",
+   "Assessing domain and residue conservation",
+   "A ready-made pipeline via EBI Clustal Omega"
+  ],
+  "tags": [
+   "protein-sequence-msa",
+   "science",
+   "proteins",
+   "alignment",
+   "Clustal Omega"
+  ],
+  "dependencies": [
+   "uv and USER_EMAIL for EBI Clustal Omega"
+  ]
+ },
+ "deepmind-literature-arxiv": {
+  "name": "arXiv Paper Search",
+  "tagline": "Searching preprints and papers on arXiv: metadata, abstracts, and full-text downloads in PDF or HTML.",
+  "description": "Google DeepMind skill (literature-search-arxiv). Searches arXiv for papers and preprints by query or arXiv ID, extracts metadata and abstracts, and downloads full texts in PDF or HTML while respecting API rate limits.",
+  "whatYouGet": [
+   "Searching papers and preprints on arXiv",
+   "Metadata and abstracts",
+   "Full-text downloads in PDF or HTML"
+  ],
+  "tags": [
+   "literature-search-arxiv",
+   "science",
+   "arXiv",
+   "search",
+   "papers"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "deepmind-pubmed": {
+  "name": "PubMed Search",
+  "tagline": "Searching biomedical literature in PubMed and PMC: abstracts, full texts, and links to genes, proteins, and compounds.",
+  "description": "Google DeepMind skill (pubmed-database). Searches scientific publications and clinical studies in PubMed via NCBI E-utilities, retrieves abstracts and PMC full texts, links articles to biological databases (genes, proteins, nucleotides, PubChem), and caches results for batch processing.",
+  "whatYouGet": [
+   "Search across PubMed and PMC",
+   "Abstracts and full texts of articles",
+   "Links from articles to genes, proteins, and compounds"
+  ],
+  "tags": [
+   "pubmed-database",
+   "science",
+   "PubMed",
+   "search",
+   "medicine"
+  ],
+  "dependencies": [
+   "uv; NCBI_API_KEY is optional"
+  ]
+ },
+ "deepmind-pymol": {
+  "name": "Molecular Visualization in PyMOL",
+  "tagline": "Rendering and analyzing protein structures in PyMOL: alignment, contacts, binding sites, coloring by pLDDT or B-factor.",
+  "description": "Google DeepMind skill (pymol). Runs PyMOL via uv with OSMesa software rendering (no GPU or display needed): renders structure images, performs superposition and structural alignment, measures distances and contacts, highlights binding sites, and analyzes protein–ligand interactions.",
+  "whatYouGet": [
+   "High-quality protein structure images",
+   "Structural alignment and superposition",
+   "Contact and binding-site analysis"
+  ],
+  "tags": [
+   "pymol",
+   "science",
+   "PyMOL",
+   "visualization",
+   "structures"
+  ],
+  "dependencies": [
+   "uv (PyMOL is installed automatically)"
+  ]
+ },
+ "deepmind-clinical-trials": {
+  "name": "Clinical Trials",
+  "tagline": "Searching clinical trials on ClinicalTrials.gov: conditions, drugs, phases, status, sponsors, and eligibility criteria.",
+  "description": "Google DeepMind skill (clinical-trials-database). Queries ClinicalTrials.gov via API v2: searches studies by condition, drug, location, status, and phase, retrieves details by NCT ID, checks eligibility criteria, counts studies by condition and period, and finds active studies for patient recruitment.",
+  "whatYouGet": [
+   "Searching studies by condition and drug",
+   "Details by NCT ID and eligibility criteria",
+   "Matching patients to active studies"
+  ],
+  "tags": [
+   "clinical-trials-database",
+   "science",
+   "clinical trials",
+   "medicine",
+   "ClinicalTrials.gov"
+  ],
+  "dependencies": [
+   "uv and Python 3"
+  ]
+ },
+ "blader-humanizer": {
+  "name": "Text Humanizer",
+  "tagline": "Rewrites AI text in a natural human voice: strips clichés, stiff phrasing, and the telltale rhythm of generation.",
+  "description": "The humanizer skill. Edits and reviews prose by spotting typical markers of machine text — \"not X, but Y\" contrasts, clipped endings, forced triads, excess em dashes, compulsive lists, and marketing clichés — and rewrites it in the author's voice without losing meaning.",
+  "whatYouGet": [
+   "Spotting telltale signs of AI text",
+   "Rewriting while preserving meaning and voice",
+   "Natural rhythm without stiff phrasing or clichés"
+  ],
+  "tags": [
+   "humanizer",
+   "text",
+   "editing",
+   "anti-AI"
+  ]
+ },
+ "motion-design": {
+  "name": "UI Motion Design",
+  "tagline": "Interface animation principles: timing, easing curves, choreography, and Disney's 12 principles applied to UI.",
+  "description": "The motion-design skill by LottieFiles. Teaches the agent to think like a motion director: choosing timing, easing curves, choreography, and emotional tone before writing a line of animation code. Suited to micro-animations, page transitions, loading, and scroll effects, and works with CSS, Framer Motion, GSAP, Lottie, and Spring.",
+  "whatYouGet": [
+   "Timing, curves, and responsiveness rules",
+   "Choreography for multi-element scenes",
+   "Animation principles for your specific stack"
+  ],
+  "tags": [
+   "motion-design",
+   "motion design",
+   "animation",
+   "interface",
+   "Lottie"
+  ]
+ },
+ "flawless-ui-ux": {
+  "name": "Flawless UI/UX",
+  "tagline": "Designing and reviewing interfaces from product context: a product conversation first, then layout, implementation, and verification.",
+  "description": "The flawless-ui-ux skill. Starts with a short conversation about the product and its audience, records the context, and then designs, redesigns, or reviews web, mobile, and desktop interfaces: preserves familiar navigation, input, and accessibility patterns and assesses what the implementation actually does.",
+  "whatYouGet": [
+   "Product context initialization",
+   "Design and redesign for your audience and content",
+   "Review of the implemented interface"
+  ],
+  "tags": [
+   "flawless-ui-ux",
+   "UI/UX",
+   "design",
+   "review",
+   "interface"
+  ]
+ },
+ "superdesign": {
+  "name": "Superdesign: Canvas Design",
+  "tagline": "UI, presentations, and graphics on Superdesign's infinite canvas: model selection, comparing options, and design systems.",
+  "description": "The superdesign skill. Helps the agent design and rework interfaces, presentations, posters, and marketing graphics on the Superdesign canvas: analyzes the codebase, picks models for the task, compares independent directions, extracts design systems, and transfers visual language from reference sites.",
+  "whatYouGet": [
+   "Codebase and design-system analysis",
+   "Design options from different models",
+   "Presentations, posters, and graphics on canvas"
+  ],
+  "tags": [
+   "superdesign",
+   "design",
+   "UI",
+   "canvas",
+   "presentations"
+  ],
+  "dependencies": [
+   "Node.js 20+ and the superdesign CLI",
+   "Superdesign account"
+  ]
+ },
+ "diagram-design": {
+  "name": "Diagram & Chart Design",
+  "tagline": "Builds clean, branded diagrams: architecture, flow, sequence, ER, timeline, funnel, and more.",
+  "description": "The diagram-design skill. Helps you draw dozens of diagram types in a consistent brand style: architecture diagrams and their changes, flowcharts, sequence and state machines, ER models, timelines, swimlanes, quadrants, radars, trees, org and layered charts, funnels, and Venn diagrams.",
+  "whatYouGet": [
+   "Over 20 diagram types for the job",
+   "A consistent branded style for diagrams",
+   "Ready to drop into docs and presentations"
+  ],
+  "tags": [
+   "diagram-design",
+   "diagrams",
+   "charts",
+   "architecture",
+   "visualization"
+  ]
+ },
+ "i-have-adhd": {
+  "name": "ADHD-Friendly Response Mode",
+  "tagline": "Restructures the agent's responses for a reader with ADHD: action first, numbered steps, no tangents.",
+  "description": "The i-have-adhd skill. Changes output format: starts with the next action, numbers multi-step work, reminds you of current state between turns, suppresses distractions, gives realistic time estimates, and makes progress visible. Enabled with the /i-have-adhd command.",
+  "whatYouGet": [
+   "Answers that start with a concrete action",
+   "Numbered steps and clear status",
+   "Less fluff, fewer tangents, and less overload"
+  ],
+  "tags": [
+   "i-have-adhd",
+   "ADHD",
+   "ADHD",
+   "response format",
+   "productivity"
+  ]
+ },
+ "planning-with-files": {
+  "name": "Planning with Files",
+  "tagline": "Long-horizon planning for multi-step tasks in files: task_plan.md, findings.md, and progress.md on disk.",
+  "description": "The planning-with-files skill. Uses the Manus approach: keeps the plan, findings, and progress in project files, while lifecycle hooks inject the right context into new sessions so long-running tasks survive context compaction and agent restarts.",
+  "whatYouGet": [
+   "Plan, findings, and progress in project files",
+   "Context recovery across sessions",
+   "Reliable execution of long multi-step tasks"
+  ],
+  "tags": [
+   "planning-with-files",
+   "planning",
+   "context",
+   "files",
+   "Manus"
+  ]
+ },
+ "supabase": {
+  "name": "Supabase: Project Workflow",
+  "tagline": "Working with a Supabase project via CLI and MCP: database, Auth, Edge Functions, Storage, and access policies.",
+  "description": "Official Supabase skill (supabase). Helps the agent run a Supabase project: local and cloud environments, Postgres tables and migrations, authentication, Edge Functions, file storage, and RLS policies.",
+  "whatYouGet": [
+   "Connecting Supabase CLI and the MCP server",
+   "Database schema, migrations, and RLS policies",
+   "Auth, Edge Functions, and Storage in one flow"
+  ],
+  "tags": [
+   "supabase",
+   "Supabase",
+   "Postgres",
+   "BaaS",
+   "RLS"
+  ]
+ },
+ "supabase-postgres-best-practices": {
+  "name": "Supabase Postgres Best Practices",
+  "tagline": "Rules for designing and optimizing Postgres on Supabase: indexes, RLS, queries, and migrations.",
+  "description": "Official Supabase skill (supabase-postgres-best-practices). Compiles recommendations for efficient Postgres on Supabase: query-driven indexes, RLS performance, execution plans, safe migrations, and common pitfalls.",
+  "whatYouGet": [
+   "Indexes and query optimization",
+   "High-performance RLS policies",
+   "Safe schema migrations"
+  ],
+  "tags": [
+   "supabase-postgres-best-practices",
+   "Postgres",
+   "Supabase",
+   "SQL",
+   "optimization"
+  ]
+ },
+ "neon": {
+  "name": "Neon: Platform Overview",
+  "tagline": "Overview of the Neon backend platform around Lakebase Postgres: Auth, Storage, Functions, AI Gateway, and Realtime.",
+  "description": "Official Neon skill (neon). Entry point to the platform: helps choose services for login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow a branch-first approach when building on Neon.",
+  "whatYouGet": [
+   "Map of Neon services and how to choose for the task",
+   "Setting up Neon CLI or the MCP server",
+   "Branch-first workflow"
+  ],
+  "tags": [
+   "neon",
+   "Neon",
+   "Postgres",
+   "backend",
+   "Lakebase"
+  ]
+ },
+ "neon-postgres": {
+  "name": "Lakebase Postgres on Neon",
+  "tagline": "Working with the database on Neon: connections and pooling, migrations, branches, autoscaling, restore, and search.",
+  "description": "Official Neon skill (neon-postgres). Used when you already have a DATABASE_URL or work with schema and SQL: pooled vs. direct connections, migrations, branching and reset from parent, autoscaling, scale to zero, restore, replicas, and egress optimization.",
+  "whatYouGet": [
+   "Pooled connections and serverless drivers",
+   "Branches, migrations, and data restore",
+   "Egress and Postgres role optimization"
+  ],
+  "tags": [
+   "neon-postgres",
+   "Neon",
+   "Postgres",
+   "branching",
+   "migrations"
+  ]
+ },
+ "neon-auth": {
+  "name": "Neon Auth Authentication",
+  "tagline": "Sign-in and sign-up in a Neon app: Managed Better Auth, sessions, OAuth, MFA, and passkeys.",
+  "description": "Official Neon skill (neon-auth). Helps add authentication to a new Neon app: sign-up and sign-in, password reset, OTP, magic links, organizations, OAuth providers, MFA, and passkeys via Managed Better Auth.",
+  "whatYouGet": [
+   "Ready-made sign-in flow via Managed Better Auth",
+   "OAuth, magic links, OTP, and passkeys",
+   "Organizations, roles, and session protection"
+  ],
+  "tags": [
+   "neon-auth",
+   "Neon",
+   "Auth",
+   "Better Auth",
+   "authentication"
+  ]
+ },
+ "neon-functions": {
+  "name": "Neon Functions: Backend on a Branch",
+  "tagline": "Serverless JavaScript/TypeScript functions on Neon: APIs, webhooks, and schedule- and upload-triggered jobs.",
+  "description": "Official Neon skill (neon-functions). Helps stand up a backend right on a Neon branch: CRUD endpoints, webhook handlers, long-running requests, streaming, SSE and WebSocket servers, MCP servers, and triggers on cron schedules and Object Storage uploads.",
+  "whatYouGet": [
+   "APIs and webhooks on a Neon branch",
+   "Triggers on schedules and file uploads",
+   "Streaming, SSE, and WebSocket servers"
+  ],
+  "tags": [
+   "neon-functions",
+   "Neon",
+   "serverless",
+   "Functions",
+   "TypeScript"
+  ]
+ },
+ "neon-ai-gateway": {
+  "name": "Neon AI Gateway",
+  "tagline": "A single API to LLMs and embeddings from your Neon branch: cross-provider routing and logging.",
+  "description": "Official Neon skill (neon-ai-gateway). Provides one API key for models from OpenAI, Anthropic, Google, Meta, and others: just swap the base URL in the OpenAI SDK, Anthropic SDK, or Vercel AI SDK so LLM calls and embedding generation go through your Neon branch.",
+  "whatYouGet": [
+   "One key and base URL for all LLMs",
+   "Routing across model providers",
+   "Embedding generation and call logging"
+  ],
+  "tags": [
+   "neon-ai-gateway",
+   "Neon",
+   "LLM",
+   "AI Gateway",
+   "embeddings"
+  ],
+  "dependencies": [
+   "Neon account and AI Gateway key"
+  ]
+ },
+ "neon-object-storage": {
+  "name": "Neon Object Storage",
+  "tagline": "S3-compatible object storage alongside your Neon database: buckets, uploads, and file delivery.",
+  "description": "Official Neon skill (neon-object-storage). Helps connect Neon object storage for application files: working with the S3-compatible API, buckets, uploading and serving files, and wiring it up with functions and triggers.",
+  "whatYouGet": [
+   "S3-compatible access to buckets",
+   "Uploading, storing, and serving files",
+   "Integration with Functions and the branch database"
+  ],
+  "tags": [
+   "neon-object-storage",
+   "Neon",
+   "S3",
+   "storage",
+   "files"
+  ]
+ },
+ "firebase-basics": {
+  "name": "Firebase CLI: Sign-in and Projects",
+  "tagline": "Setting up Firebase CLI: installation, account sign-in, creating and selecting a project, and downloading app configs.",
+  "description": "Official Firebase skill (firebase-basics). Helps the agent set up firebase-tools: check the version, sign in to an account, create or select a project, switch the active project, and download google-services.json or GoogleService-Info.plist.",
+  "whatYouGet": [
+   "Installing and verifying Firebase CLI",
+   "Account sign-in and project selection",
+   "App configs for Android and iOS"
+  ],
+  "tags": [
+   "firebase-basics",
+   "Firebase",
+   "CLI",
+   "firebase-tools",
+   "setup"
+  ],
+  "dependencies": [
+   "Firebase CLI (firebase-tools)"
+  ]
+ },
+ "firebase-firestore": {
+  "name": "Cloud Firestore",
+  "tagline": "Designing, querying, and configuring Cloud Firestore: data models, indexes, rules, and SDKs.",
+  "description": "Official Firebase skill (firebase-firestore). Helps build and maintain Cloud Firestore databases: model data, define indexes and security rules, write queries, and integrate SDKs for Web, Admin, Python, iOS, Android, and Flutter.",
+  "whatYouGet": [
+   "Data modeling and indexes",
+   "Queries and SDK integration",
+   "Firestore security rules"
+  ],
+  "tags": [
+   "firebase-firestore",
+   "Firebase",
+   "Firestore",
+   "NoSQL",
+   "database"
+  ],
+  "dependencies": [
+   "Firebase CLI (firebase-tools)"
+  ]
+ },
+ "firebase-auth-basics": {
+  "name": "Firebase Authentication",
+  "tagline": "Sign-in and user management in Firebase Authentication: providers, sessions, and data protection.",
+  "description": "Official Firebase skill (firebase-auth-basics). Helps add sign-in and user management to an app with Firebase Authentication: configure sign-in providers, work with sessions, and protect data with access rules.",
+  "whatYouGet": [
+   "Setting up sign-in providers",
+   "Registration, sign-in, and user management",
+   "Data protection via access rules"
+  ],
+  "tags": [
+   "firebase-auth-basics",
+   "Firebase",
+   "Authentication",
+   "sign-in",
+   "users"
+  ],
+  "dependencies": [
+   "Firebase CLI (firebase-tools)"
+  ]
+ },
+ "firebase-app-hosting-basics": {
+  "name": "Firebase App Hosting (SSR)",
+  "tagline": "Deploying full-stack Next.js and Angular apps with SSR on Firebase App Hosting: secrets, CI/CD, and billing.",
+  "description": "Official Firebase skill (firebase-app-hosting-basics). Helps deploy server-rendered apps on Firebase App Hosting: configuring apphosting.yaml and firebase.json, managing secrets, connecting GitHub CI/CD, and Blaze plan requirements.",
+  "whatYouGet": [
+   "Deploying Next.js and Angular with SSR",
+   "Secrets and CI/CD from GitHub",
+   "Configuring apphosting.yaml and firebase.json"
+  ],
+  "tags": [
+   "firebase-app-hosting-basics",
+   "Firebase",
+   "App Hosting",
+   "SSR",
+   "deployment"
+  ],
+  "dependencies": [
+   "Firebase CLI (firebase-tools) and the Blaze plan"
+  ]
+ },
+ "firebase-security-rules-auditor": {
+  "name": "Firebase Security Rules Auditor",
+  "tagline": "Audits Firestore and Cloud Storage rules for vulnerabilities: privilege escalation, role bypass, limits, and typing.",
+  "description": "Official Firebase skill (firebase-security-rules-auditor). Reviews and red-teams Firestore and Cloud Storage security rules: looks for privilege escalation, role bypass, create/update mismatches, resource exhaustion, and typing and size issues.",
+  "whatYouGet": [
+   "Review of Firestore and Storage rules",
+   "Detection of privilege escalation and role bypass",
+   "Scored red-team checklist"
+  ],
+  "tags": [
+   "firebase-security-rules-auditor",
+   "Firebase",
+   "Security Rules",
+   "audit",
+   "security"
+  ],
+  "dependencies": [
+   "Firebase CLI (firebase-tools)"
+  ]
+ },
+ "wp-block-development": {
+  "name": "WordPress Block Development",
+  "tagline": "Creating Gutenberg blocks: block.json, attributes and serialization, supports, dynamic rendering, and hooks.",
+  "description": "Official WordPress skill (wp-block-development). Helps develop Gutenberg blocks: block.json metadata, register_block_type, attributes and serialization, supports, dynamic PHP rendering, Editor Assets, and hooks.",
+  "whatYouGet": [
+   "block.json metadata and block registration",
+   "Attributes, serialization, and supports",
+   "Dynamic rendering and editor assets"
+  ],
+  "tags": [
+   "wp-block-development",
+   "WordPress",
+   "Gutenberg",
+   "blocks",
+   "block.json"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npm)"
+  ]
+ },
+ "wp-block-themes": {
+  "name": "WordPress Block Themes",
+  "tagline": "Building block themes: theme.json, templates and template parts, patterns, style variations, and the Site Editor.",
+  "description": "Official WordPress skill (wp-block-themes). Helps create and customize block themes: global settings and styles in theme.json, templates and template parts, patterns, style variations, and working with the Site Editor.",
+  "whatYouGet": [
+   "theme.json: global styles and settings",
+   "Templates, template parts, and patterns",
+   "Style variations for the Site Editor"
+  ],
+  "tags": [
+   "wp-block-themes",
+   "WordPress",
+   "themes",
+   "theme.json",
+   "Site Editor"
+  ]
+ },
+ "wp-plugin-development": {
+  "name": "WordPress Plugin Development",
+  "tagline": "WordPress plugin architecture: hooks, activation and deactivation, admin UI, Settings API, cron, and data.",
+  "description": "Official WordPress skill (wp-plugin-development). Helps design and write plugins: structure and hooks, activation, deactivation, and uninstall, admin UI and Settings API, data storage, cron jobs, and security.",
+  "whatYouGet": [
+   "Plugin architecture and WordPress hooks",
+   "Admin UI and Settings API",
+   "Secure data storage and cron"
+  ],
+  "tags": [
+   "wp-plugin-development",
+   "WordPress",
+   "plugins",
+   "PHP",
+   "hooks"
+  ],
+  "dependencies": [
+   "PHP 7.4+ and WordPress"
+  ]
+ },
+ "wp-rest-api": {
+  "name": "WordPress REST API",
+  "tagline": "Custom REST API endpoints: register_rest_route, WP_REST_Controller controllers, argument schemas, and permissions.",
+  "description": "Official WordPress skill (wp-rest-api). Helps build, extend, and debug WordPress REST endpoints: route registration, controllers, argument schemas and validation, permission checks, and response format.",
+  "whatYouGet": [
+   "Route registration and controllers",
+   "Argument schemas, validation, and sanitization",
+   "Permission checks and response debugging"
+  ],
+  "tags": [
+   "wp-rest-api",
+   "WordPress",
+   "REST API",
+   "PHP",
+   "endpoints"
+  ],
+  "dependencies": [
+   "PHP and WordPress"
+  ]
+ },
+ "wp-performance": {
+  "name": "WordPress Performance",
+  "tagline": "Profiling and speeding up WordPress: queries, Server-Timing, WP-CLI doctor, caching, and optimization.",
+  "description": "Official WordPress skill (wp-performance). Helps find and fix WordPress backend bottlenecks: measures execution time and queries via WP-CLI profile and doctor, Server-Timing and Query Monitor, and optimizes queries, caching, and hooks.",
+  "whatYouGet": [
+   "Profiling queries and hooks",
+   "Measurements via WP-CLI and Server-Timing",
+   "Cache and heavy-operation optimization"
+  ],
+  "tags": [
+   "wp-performance",
+   "WordPress",
+   "performance",
+   "WP-CLI",
+   "caching"
+  ],
+  "dependencies": [
+   "WP-CLI"
+  ]
+ },
+ "wp-wpcli-and-ops": {
+  "name": "WP-CLI and WordPress Operations",
+  "tagline": "Safe operations via WP-CLI: search-replace, database export and import, plugins, themes, cron, and cache.",
+  "description": "Official WordPress skill (wp-wpcli-and-ops). Helps perform routine and risky operations via wp: serialization-safe search-replace, database export and import, managing plugins, themes, users, and content, cron, and cache flushing.",
+  "whatYouGet": [
+   "Safe search-replace and URL migrations",
+   "Database export and import",
+   "Managing plugins, themes, and cron"
+  ],
+  "tags": [
+   "wp-wpcli-and-ops",
+   "WordPress",
+   "WP-CLI",
+   "DevOps",
+   "migrations"
+  ],
+  "dependencies": [
+   "WP-CLI and access to WordPress"
+  ]
+ },
+ "wp-playground": {
+  "name": "WordPress Playground",
+  "tagline": "Local and cloud WordPress Playground: running via @wp-playground/cli, blueprint builds, and sharing.",
+  "description": "Official WordPress skill (wp-playground). Helps spin up WordPress without hosting: local runs via @wp-playground/cli, blueprints for reproducible builds, publishing to playground.wordpress.net, and embedding Playground in docs and tests.",
+  "whatYouGet": [
+   "Local WordPress via @wp-playground/cli",
+   "Blueprint builds for reproducible scenarios",
+   "Publishing and embedding Playground"
+  ],
+  "tags": [
+   "wp-playground",
+   "WordPress",
+   "Playground",
+   "blueprints",
+   "testing"
+  ],
+  "dependencies": [
+   "Node.js 20+ (@wp-playground/cli)"
+  ]
+ },
+ "expo-router": {
+  "name": "Expo Router: Navigation",
+  "tagline": "Routing in Expo Router: file-based routes, groups, dynamic segments, Link with previews, and folder structure.",
+  "description": "Official Expo skill (expo-router). Helps build navigation in Expo Router: file-based routes, groups and dynamic segments, folder organization, the Link component with previews and context menus, stacks, tabs, and modal screens.",
+  "whatYouGet": [
+   "File-based routes, groups, and dynamic segments",
+   "Link with previews and context menus",
+   "Folder structure and route types"
+  ],
+  "tags": [
+   "expo-router",
+   "Expo",
+   "Expo Router",
+   "React Native",
+   "navigation"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-native-ui": {
+  "name": "Expo Native UI",
+  "tagline": "Screens that feel native: Apple guidelines, semantic colors, native controls, SF Symbols, and effects.",
+  "description": "Official Expo skill (expo-native-ui). Helps build beautiful, native-feeling Expo screens: Apple HIG styling, semantic colors and dark mode, native controls, SF Symbols, media handling, visual effects, and gradients.",
+  "whatYouGet": [
+   "Apple HIG styling and semantic colors",
+   "Native controls and SF Symbols",
+   "Media, gradients, and visual effects"
+  ],
+  "tags": [
+   "expo-native-ui",
+   "Expo",
+   "iOS",
+   "native UI",
+   "React Native"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-ui": {
+  "name": "Native Components with @expo/ui",
+  "tagline": "Real SwiftUI on iOS and Jetpack Compose on Android from React Native via the @expo/ui package.",
+  "description": "Official Expo skill (expo-ui). Teaches you to use @expo/ui for native elements: bottom sheets, pickers, switches, context menus, and other controls that look and behave like system components on iOS and Android.",
+  "whatYouGet": [
+   "SwiftUI on iOS and Jetpack Compose on Android",
+   "BottomSheet, pickers, and system controls",
+   "Native look without homegrown imitations"
+  ],
+  "tags": [
+   "expo-ui",
+   "Expo",
+   "@expo/ui",
+   "SwiftUI",
+   "Jetpack Compose"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-design-system": {
+  "name": "Expo App Design System",
+  "tagline": "Theme, design tokens, and reusable components for an Expo app without inconsistency or templated screens.",
+  "description": "Official Expo skill (expo-design-system). Helps create or extend an app's theme, design tokens, and component conventions: fixes inconsistent styles, generic 'AI screens,' and drifting spacing and colors.",
+  "whatYouGet": [
+   "App theme and design tokens",
+   "Conventions for reusable components",
+   "Consistent screen styles and states"
+  ],
+  "tags": [
+   "expo-design-system",
+   "Expo",
+   "design system",
+   "tokens",
+   "theme"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-animation": {
+  "name": "Animation in React Native and Expo",
+  "tagline": "Animation in Expo: whether to animate, which thread to run on, and how to choose between Reanimated, Gesture Handler, and Layout Animation.",
+  "description": "Official Expo skill (expo-animation). Helps make animation decisions in the right order: whether to animate at all, which thread the work should run on, which APIs to use — Reanimated, Gesture Handler, Layout Animation — and how to avoid jank.",
+  "whatYouGet": [
+   "Choosing the right tool and thread for animation",
+   "Smooth gesture and layout animations",
+   "React Native performance practices"
+  ],
+  "tags": [
+   "expo-animation",
+   "Expo",
+   "Reanimated",
+   "animation",
+   "React Native"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-data-fetching": {
+  "name": "Data Fetching in Expo",
+  "tagline": "API requests in Expo: fetch, React Query and SWR, auth, caching, retries, offline mode, and optimistic updates.",
+  "description": "Official Expo skill (expo-data-fetching). Helps implement and debug data fetching in an Expo app: fetch calls, React Query or SWR, authenticated requests, caching, retries, offline mode, and optimistic updates.",
+  "whatYouGet": [
+   "Data layer with React Query or SWR",
+   "Authenticated requests and caching",
+   "Retries, offline mode, and optimistic updates"
+  ],
+  "tags": [
+   "expo-data-fetching",
+   "Expo",
+   "React Query",
+   "fetch",
+   "data"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-module": {
+  "name": "Expo Native Modules",
+  "tagline": "Building native modules and views with the Expo Modules API: Swift, Kotlin, TypeScript, and the DSL.",
+  "description": "Official Expo skill (expo-module). Helps write custom native modules and views for Expo with the Expo Modules API: defining a module via the DSL, native views, events, Swift and Kotlin bindings, and TypeScript typing.",
+  "whatYouGet": [
+   "Native modules in Swift and Kotlin",
+   "Native views and events",
+   "TypeScript wrappers and the Expo Modules API"
+  ],
+  "tags": [
+   "expo-module",
+   "Expo",
+   "Expo Modules",
+   "Swift",
+   "Kotlin"
+  ],
+  "dependencies": [
+   "Node.js 20+ and Xcode / Android Studio"
+  ]
+ },
+ "expo-web-to-native": {
+  "name": "From Web App to Native with Expo",
+  "tagline": "Migrating a React web app to native iOS and Android with Expo: routes, navigation, and platform APIs.",
+  "description": "Official Expo skill (expo-web-to-native). Helps port an existing Next.js or Vite web app to a mobile Expo app: adapts routing and navigation, replaces web APIs with native ones, and wires up platform capabilities.",
+  "whatYouGet": [
+   "Migration plan from React web to Expo",
+   "Replacing web navigation and APIs with native ones",
+   "Access to iOS and Android platform capabilities"
+  ],
+  "tags": [
+   "expo-web-to-native",
+   "Expo",
+   "migration",
+   "React Native",
+   "web-to-native"
+  ],
+  "dependencies": [
+   "Node.js 20+ and Expo CLI"
+  ]
+ },
+ "eas-update": {
+  "name": "EAS Update: OTA Updates",
+  "tagline": "Setting up and shipping OTA updates for JavaScript and assets via expo-updates and EAS CLI.",
+  "description": "Official Expo skill (eas-update). Helps set up over-the-air updates: configuring expo-updates and channels, publishing updates via EAS CLI, checking compatibility with the native build, and rolling back problematic releases.",
+  "whatYouGet": [
+   "Configuring expo-updates and channels",
+   "Publishing OTA updates via EAS CLI",
+   "Compatibility checks and rollbacks"
+  ],
+  "tags": [
+   "eas-update",
+   "Expo",
+   "EAS Update",
+   "OTA",
+   "updates"
+  ],
+  "dependencies": [
+   "EAS CLI and an Expo account"
+  ]
+ },
+ "eas-app-stores": {
+  "name": "EAS: Building and Publishing to App Stores",
+  "tagline": "Building and shipping iOS and Android apps via EAS to TestFlight, the App Store, and Google Play.",
+  "description": "Official Expo skill (eas-app-stores). Helps build and publish apps with EAS: configuring build profiles, signing certificates and keys, uploading to TestFlight and the App Store, and submitting to Google Play for Expo and React Native projects.",
+  "whatYouGet": [
+   "EAS build profiles for iOS and Android",
+   "Signing certificates and keys",
+   "Publishing to TestFlight, the App Store, and Google Play"
+  ],
+  "tags": [
+   "eas-app-stores",
+   "Expo",
+   "EAS",
+   "App Store",
+   "Google Play"
+  ],
+  "dependencies": [
+   "EAS CLI and App Store / Google Play accounts"
+  ]
+ },
+ "prisma-orm-setup": {
+  "name": "Prisma ORM Setup",
+  "tagline": "Installing and connecting Prisma ORM to your database: Prisma 6, 7, and 8, DATABASE_URL, client generation, and diagnostics.",
+  "description": "Official Prisma skill (prisma-orm-setup). Helps set up Prisma ORM in an app or fix the connection of an existing project on Prisma 6, 7, or 8: schema, DATABASE_URL, client generation, drivers, and common connection errors.",
+  "whatYouGet": [
+   "Connecting Prisma to your database",
+   "Schema, client generation, and migrations",
+   "Diagnosing connection issues"
+  ],
+  "tags": [
+   "prisma-orm-setup",
+   "Prisma",
+   "ORM",
+   "database",
+   "setup"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-client-api": {
+  "name": "Prisma Client API",
+  "tagline": "Prisma Client reference: queries, filters, operators, CRUD methods, relations, and selections.",
+  "description": "Official Prisma skill (prisma-client-api). Helps write database queries with Prisma Client: query and filter patterns, operators, CRUD operations, relations, nested selections, transactions, and client methods.",
+  "whatYouGet": [
+   "Filters, operators, and sorting",
+   "CRUD, relations, and nested selections",
+   "Transactions and Prisma Client methods"
+  ],
+  "tags": [
+   "prisma-client-api",
+   "Prisma",
+   "Prisma Client",
+   "queries",
+   "TypeScript"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-cli": {
+  "name": "Prisma CLI",
+  "tagline": "Prisma CLI commands for Prisma 7: init, generate, migrate, db push, and other everyday workflows.",
+  "description": "Official Prisma skill (prisma-cli). Reference for the Prisma command line in existing Prisma 7 projects: initialization, client generation, migrations, schema sync, and database operations.",
+  "whatYouGet": [
+   "init, generate, and migrate commands",
+   "Working with schema and database from the terminal",
+   "Workflows for Prisma 7"
+  ],
+  "tags": [
+   "prisma-cli",
+   "Prisma",
+   "CLI",
+   "migrations",
+   "terminal"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-postgres-setup": {
+  "name": "Prisma Postgres",
+  "tagline": "Provisioning or reusing a Prisma Postgres database and connecting your app when you don't have a database yet.",
+  "description": "Official Prisma skill (prisma-postgres-setup). Used when a project needs a database: helps create or reuse Prisma Postgres, get a connection string, and configure the app to work with it.",
+  "whatYouGet": [
+   "Creating or reusing Prisma Postgres",
+   "Connection string and environment setup",
+   "Quick start with a database for a new project"
+  ],
+  "tags": [
+   "prisma-postgres-setup",
+   "Prisma",
+   "Postgres",
+   "database",
+   "quick start"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "obsidian-markdown": {
+  "name": "Obsidian Flavored Markdown",
+  "tagline": "Creating and editing notes in Obsidian format: wikilinks, embeds, callouts, properties, and other syntax.",
+  "description": "Official Obsidian skill (obsidian-markdown). Teaches the agent to write and edit vault Markdown files using Obsidian features: wikilinks [[...]], embeds, callout blocks, properties (frontmatter), and Obsidian-specific syntax extensions.",
+  "whatYouGet": [
+   "Wikilinks, embeds, and callouts",
+   "Note properties and valid frontmatter",
+   "Syntax that Obsidian understands"
+  ],
+  "tags": [
+   "obsidian-markdown",
+   "Obsidian",
+   "Markdown",
+   "notes",
+   "wikilinks"
+  ]
+ },
+ "obsidian-bases": {
+  "name": "Obsidian Bases",
+  "tagline": ".base files: views, filters, formulas, and summaries for database-like tables inside your vault.",
+  "description": "Official Obsidian skill (obsidian-bases). Helps create and edit Obsidian Bases (.base): configure views, filters, formulas, and summary values, turning vault notes into tables and lists without plugins.",
+  "whatYouGet": [
+   "Table and list .base files",
+   "Filters, formulas, and sorting",
+   "Summary values across notes"
+  ],
+  "tags": [
+   "obsidian-bases",
+   "Obsidian",
+   "Bases",
+   "databases",
+   "notes"
+  ]
+ },
+ "json-canvas": {
+  "name": "JSON Canvas",
+  "tagline": "Visual .canvas boards: nodes, edges, groups, and cards in the open JSON Canvas format.",
+  "description": "Official Obsidian skill (json-canvas). Helps create and edit .canvas files: text and file nodes, cards, groups, edges, and element placement on Obsidian's infinite canvas.",
+  "whatYouGet": [
+   "Creating .canvas boards in JSON Canvas format",
+   "Nodes, groups, edges, and nested cards",
+   "Compatibility with Obsidian Canvas"
+  ],
+  "tags": [
+   "json-canvas",
+   "Obsidian",
+   "Canvas",
+   "JSON Canvas",
+   "boards"
+  ]
+ },
+ "obsidian-cli": {
+  "name": "Obsidian CLI",
+  "tagline": "Managing an Obsidian vault from the terminal: reading, creating, and searching notes, tasks, properties, and plugins.",
+  "description": "Official Obsidian skill (obsidian-cli). Helps work with vaults via Obsidian CLI: read, create, and search notes, and manage tasks, properties, and plugins without opening the app manually.",
+  "whatYouGet": [
+   "Reading, creating, and searching notes from the CLI",
+   "Working with tasks and properties",
+   "Managing plugins and vault settings"
+  ],
+  "tags": [
+   "obsidian-cli",
+   "Obsidian",
+   "CLI",
+   "notes",
+   "terminal"
+  ],
+  "dependencies": [
+   "Obsidian and Obsidian CLI"
+  ]
+ },
+ "defuddle": {
+  "name": "Defuddle: HTML to Clean Markdown",
+  "tagline": "Extracts clean Markdown from web pages with Defuddle CLI — no menus, ads, or clutter.",
+  "description": "Official Obsidian skill (defuddle). Teaches the agent to pull the main content from web pages and save it as tidy Markdown with Defuddle CLI — handy for notes, research, and saving articles to your vault.",
+  "whatYouGet": [
+   "Clean Markdown from any article",
+   "No navigation, ads, or junk markup",
+   "Easy saving of sources into notes"
+  ],
+  "tags": [
+   "defuddle",
+   "Obsidian",
+   "Defuddle",
+   "Markdown",
+   "web pages"
+  ]
+ },
+ "planetscale-postgres": {
+  "name": "PostgreSQL Best Practices",
+  "tagline": "PostgreSQL best practices: query optimization, connection diagnostics, and performance tuning.",
+  "description": "Official PlanetScale skill (postgres). Compiles practical Postgres guidance: analyzing slow queries, indexes, execution plans, working with connections, and diagnosing common performance issues.",
+  "whatYouGet": [
+   "Query and index optimization",
+   "Diagnosing connection issues",
+   "Postgres performance practices"
+  ],
+  "tags": [
+   "postgres",
+   "PostgreSQL",
+   "SQL",
+   "optimization",
+   "PlanetScale"
+  ]
+ },
+ "planetscale-mysql": {
+  "name": "MySQL and InnoDB",
+  "tagline": "Designing and reviewing MySQL/InnoDB: schema, indexes, query tuning, transactions, and operations.",
+  "description": "Official PlanetScale skill (mysql). Helps plan and review MySQL and InnoDB work: creating and altering tables, indexes, query optimization, transactions, and database maintenance operations.",
+  "whatYouGet": [
+   "InnoDB-friendly schema and indexes",
+   "Query and transaction tuning",
+   "MySQL operational practices"
+  ],
+  "tags": [
+   "mysql",
+   "MySQL",
+   "InnoDB",
+   "SQL",
+   "PlanetScale"
+  ]
+ },
+ "planetscale-vitess": {
+  "name": "Vitess and PlanetScale",
+  "tagline": "Vitess practices for PlanetScale databases: query optimization, connections, and sharding.",
+  "description": "Official PlanetScale skill (vitess). Helps work with Vitess databases: query best practices, connection diagnostics, distributed database limitations, and optimization for the PlanetScale architecture.",
+  "whatYouGet": [
+   "Query optimization for Vitess",
+   "Connection diagnostics",
+   "Accounting for sharded database specifics"
+  ],
+  "tags": [
+   "vitess",
+   "Vitess",
+   "PlanetScale",
+   "MySQL",
+   "sharding"
+  ]
+ },
+ "planetscale-neki": {
+  "name": "Neki: Distributed Postgres",
+  "tagline": "Working with Neki, PlanetScale's distributed Postgres: connection, data topology, sharding keys, and queries.",
+  "description": "Official PlanetScale skill (neki). Helps connect to Neki and design data for sharded Postgres: topology and shard keys, query specifics, and typical distributed database limitations.",
+  "whatYouGet": [
+   "Connecting to Neki and choosing shard keys",
+   "Topology-aware data design",
+   "Queries against distributed Postgres"
+  ],
+  "tags": [
+   "neki",
+   "Neki",
+   "PlanetScale",
+   "Postgres",
+   "sharding"
+  ]
+ },
+ "mcp-context7": {
+  "name": "Context7: Library Documentation",
+  "tagline": "Up-to-date documentation and code examples for libraries and frameworks right in your agent's context.",
+  "description": "Context7 MCP server by Upstash. Looks up documentation and code examples by library name so the agent writes code against the current API instead of relying on memory.",
+  "whatYouGet": [
+   "Up-to-date documentation for popular libraries",
+   "Code examples for the right version",
+   "Fewer API hallucinations"
+  ],
+  "tags": [
+   "documentation",
+   "libraries",
+   "Upstash"
+  ],
+  "fields": {
+   "CONTEXT7_API_KEY": {
+    "label": "Context7 API key",
+    "help": "Optional: only needed for higher rate limits. Get your key at context7.com/dashboard."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-playwright": {
+  "name": "Playwright: Browser Automation",
+  "tagline": "Control a real browser: navigation, clicks, forms, screenshots, and page reading.",
+  "description": "Microsoft Playwright MCP server. Gives the agent access to a browser through structured page snapshots: navigation, form filling, clicks, screenshots, and UI checks.",
+  "whatYouGet": [
+   "Navigation and actions on pages",
+   "Page snapshots and screenshots",
+   "Testing scenarios in a real browser"
+  ],
+  "tags": [
+   "browser",
+   "automation",
+   "testing",
+   "Microsoft"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-chrome-devtools": {
+  "name": "Chrome DevTools",
+  "tagline": "Debug pages in Chrome: performance, network requests, console, and screenshots.",
+  "description": "Chrome DevTools MCP server by Google. Lets the agent open pages in Chrome, record performance traces, inspect network requests and the console, and inspect the DOM.",
+  "whatYouGet": [
+   "Performance recording and analysis",
+   "Inspecting network requests and console",
+   "Screenshots and DOM inspection"
+  ],
+  "tags": [
+   "Chrome",
+   "DevTools",
+   "debugging",
+   "performance"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Google Chrome"
+  ]
+ },
+ "mcp-figma": {
+  "name": "Figma MCP",
+  "tagline": "Lets the agent read Figma designs: layers, styles, and layout — for building UIs from a design.",
+  "description": "Figma MCP server (Framelink). Fetches data for a selected Figma frame via the API and simplifies it for the agent: layout, typography, colors, and variables — so the implementation matches the design more closely.",
+  "whatYouGet": [
+   "Reading Figma frames and layers",
+   "Styles, colors, and layout properties",
+   "Turn designs into code on the first pass"
+  ],
+  "tags": [
+   "Figma",
+   "design",
+   "layouts",
+   "Framelink"
+  ],
+  "fields": {
+   "FIGMA_API_KEY": {
+    "label": "Figma personal access token",
+    "help": "Figma → Settings → Security → Personal access tokens. Give the integration access to the files the agent needs."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Figma API token"
+  ]
+ },
+ "mcp-github": {
+  "name": "GitHub",
+  "tagline": "GitHub repositories, issues, pull requests, and code search right from chat.",
+  "description": "Official GitHub reference server. Lets the agent read repositories and files, work with issues and pull requests, search code, and start discussions.",
+  "whatYouGet": [
+   "Reading repositories, files, and commits",
+   "Issues and pull requests",
+   "Code and user search"
+  ],
+  "tags": [
+   "GitHub",
+   "git",
+   "issues",
+   "pull requests"
+  ],
+  "fields": {
+   "GITHUB_PERSONAL_ACCESS_TOKEN": {
+    "label": "GitHub personal access token",
+    "help": "GitHub → Settings → Developer settings → Personal access tokens. Requires the repo scope (and read:org for organizations)."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-filesystem": {
+  "name": "Filesystem",
+  "tagline": "Read, write, search, and edit files in an allowed folder.",
+  "description": "Official filesystem reference server. Gives the agent access to files inside specified directories: reading, writing, targeted edits, search, and metadata. Defaults to the user's home folder.",
+  "whatYouGet": [
+   "Reading and writing files",
+   "Targeted edits and search",
+   "Directory listings and metadata"
+  ],
+  "tags": [
+   "files",
+   "filesystem",
+   "local",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-memory": {
+  "name": "Knowledge Graph",
+  "tagline": "Long-term agent memory as a graph of entities, relations, and observations.",
+  "description": "Official memory reference server. Stores entities, relations, and observations in a local JSON file and lets the agent recall context across sessions.",
+  "whatYouGet": [
+   "Entities, relations, and observations",
+   "Recall across sessions",
+   "Local storage in a JSON file"
+  ],
+  "tags": [
+   "long-term memory",
+   "memory",
+   "knowledge graph",
+   "Anthropic"
+  ],
+  "fields": {
+   "MEMORY_FILE_PATH": {
+    "label": "Knowledge graph file",
+    "help": "Path to the JSON file with the knowledge graph. Defaults to ~/.skillport/memory.json."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-sequential-thinking": {
+  "name": "Sequential Thinking",
+  "tagline": "Step-by-step reasoning with branching and revision of hypotheses for complex tasks.",
+  "description": "Official sequential thinking reference server. Helps the agent break a complex task into sequential steps, branch alternatives, and revise conclusions.",
+  "whatYouGet": [
+   "Step-by-step reasoning",
+   "Branching and hypothesis revision",
+   "Breaking down complex multi-step tasks"
+  ],
+  "tags": [
+   "reasoning",
+   "thinking",
+   "planning",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-time": {
+  "name": "Time and Time Zones",
+  "tagline": "Current time and time zone conversion — the agent no longer gets dates wrong.",
+  "description": "Python time reference server. Returns the current time in any time zone and converts time between zones. Runs via uvx.",
+  "whatYouGet": [
+   "Current time in any zone",
+   "Conversion between time zones",
+   "Scheduling meetings without date confusion"
+  ],
+  "tags": [
+   "time",
+   "time zones",
+   "time",
+   "Python"
+  ],
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-fetch": {
+  "name": "Web Page Fetching",
+  "tagline": "Fetches web pages and turns them into Markdown for the agent to read.",
+  "description": "Python fetch reference server. Downloads pages by URL, extracts the main content, and returns it as Markdown — handy for reading documentation and articles.",
+  "whatYouGet": [
+   "Fetching pages by URL",
+   "HTML to Markdown conversion",
+   "Reading documentation and articles"
+  ],
+  "tags": [
+   "web",
+   "fetch",
+   "Markdown",
+   "Python"
+  ],
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-git": {
+  "name": "Git Repositories",
+  "tagline": "Local git repositories: status, history, diffs, commits, and branches.",
+  "description": "Python Git reference server. Lets the agent view status and history, compare branches, search commits, and make changes in local repositories.",
+  "whatYouGet": [
+   "Status, diffs, and commit history",
+   "Branches, tags, and checkout",
+   "Commits and file viewing"
+  ],
+  "tags": [
+   "git",
+   "repositories",
+   "commits",
+   "Python"
+  ],
+  "fields": {
+   "REPOSITORY": {
+    "label": "Default repository",
+    "help": "Optional: path to the default git repository. Can be left empty and specified per request."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-notion": {
+  "name": "Notion",
+  "tagline": "Search, read, and create Notion pages and databases.",
+  "description": "Official Notion MCP server. Gives the agent Notion API tools: searching pages, reading content, creating and updating pages and database entries.",
+  "whatYouGet": [
+   "Searching and reading pages",
+   "Creating and updating pages",
+   "Working with databases"
+  ],
+  "tags": [
+   "Notion",
+   "notes",
+   "knowledge bases",
+   "productivity"
+  ],
+  "fields": {
+   "NOTION_TOKEN": {
+    "label": "Internal Integration Token",
+    "help": "Notion → Settings → Connections → Develop or manage integrations → create an Internal Integration. Then grant the integration access to the pages you need via \"··· → Connections\"."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-sentry": {
+  "name": "Sentry",
+  "tagline": "Sentry errors, stack traces, releases, and projects — incident triage from chat.",
+  "description": "Official Sentry MCP server. Helps the agent investigate errors and performance issues: searches issues by project, reads events and stack traces, and views releases.",
+  "whatYouGet": [
+   "Searching and viewing issues",
+   "Stack traces and event details",
+   "Release and project information"
+  ],
+  "tags": [
+   "Sentry",
+   "errors",
+   "monitoring",
+   "devops"
+  ],
+  "fields": {
+   "SENTRY_AUTH_TOKEN": {
+    "label": "Sentry auth token",
+    "help": "Can be left empty: on first launch the server will prompt you to sign in through the browser (npx -y @sentry/mcp-server auth login)."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-supabase": {
+  "name": "Supabase",
+  "tagline": "Supabase databases, tables, migrations, logs, and documentation.",
+  "description": "Official Supabase MCP server. Gives the agent access to Supabase projects: table and migration lists, SQL execution, logs, and security recommendations — within the permissions of the token.",
+  "whatYouGet": [
+   "Table and migration lists",
+   "SQL queries and schema changes",
+   "Logs and security recommendations"
+  ],
+  "tags": [
+   "Supabase",
+   "Postgres",
+   "database",
+   "SQL"
+  ],
+  "fields": {
+   "SUPABASE_ACCESS_TOKEN": {
+    "label": "Supabase personal access token",
+    "help": "supabase.com/dashboard/account/tokens → Generate new token."
+   },
+   "PROJECT_REF": {
+    "label": "Project ref (optional)",
+    "help": "Project identifier from the dashboard URL. Can be omitted — the project will then be selected in a dialog."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-neon": {
+  "name": "Neon Postgres",
+  "tagline": "Manage Neon projects and branches, run SQL queries, and apply migrations.",
+  "description": "Official Neon MCP server. Lets the agent create projects and branches, run SQL queries, apply migrations, and explore Neon database schemas.",
+  "whatYouGet": [
+   "Neon projects and branches",
+   "SQL queries and migrations",
+   "Database schema exploration"
+  ],
+  "tags": [
+   "Neon",
+   "Postgres",
+   "database",
+   "serverless"
+  ],
+  "fields": {
+   "NEON_API_KEY": {
+    "label": "Neon API key",
+    "help": "console.neon.tech → Account settings → API keys → Create new API key."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-postgres": {
+  "name": "PostgreSQL",
+  "tagline": "Read-only access to PostgreSQL schemas and data.",
+  "description": "PostgreSQL reference server. Connects to a database via a connection string and gives the agent a tool to read table schemas and run SELECT queries.",
+  "whatYouGet": [
+   "Viewing table schemas",
+   "Read-only SQL queries",
+   "Exploring data without risk of changes"
+  ],
+  "tags": [
+   "PostgreSQL",
+   "SQL",
+   "database",
+   "read-only"
+  ],
+  "fields": {
+   "DATABASE_URL": {
+    "label": "Connection string",
+    "help": "Database connection string. The server runs in read-only mode."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-mongodb": {
+  "name": "MongoDB",
+  "tagline": "Work with MongoDB and Atlas: collections, aggregations, indexes, and schemas — in read-only mode.",
+  "description": "Official MongoDB MCP server. Connects to a cluster or local database, explores collections and documents, builds aggregations, and offers index suggestions. Installed with the --readOnly flag.",
+  "whatYouGet": [
+   "Viewing collections and documents",
+   "Read-only aggregations and indexes",
+   "Data schema hints"
+  ],
+  "tags": [
+   "MongoDB",
+   "database",
+   "NoSQL",
+   "Atlas"
+  ],
+  "fields": {
+   "MDB_MCP_CONNECTION_STRING": {
+    "label": "Connection string",
+    "help": "Connection string to a MongoDB cluster or local database."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-brave-search": {
+  "name": "Brave Search",
+  "tagline": "Web search, news, images, videos, and local search via the Brave Search API.",
+  "description": "Official Brave Search MCP server. Gives the agent web search tools: results with snippets, news, images, videos, plus page summarization.",
+  "whatYouGet": [
+   "Web search and news",
+   "Image and video search",
+   "Local search and summarization"
+  ],
+  "tags": [
+   "search",
+   "web",
+   "news",
+   "Brave"
+  ],
+  "fields": {
+   "BRAVE_API_KEY": {
+    "label": "Brave Search API key",
+    "help": "api.search.brave.com → subscribe to a plan (there's a free one) and copy the API key."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-tavily": {
+  "name": "Tavily",
+  "tagline": "Web search, extraction, and research built for AI agents.",
+  "description": "Tavily MCP server. Provides tools for web search, page content extraction, and deep research — with results optimized for LLMs.",
+  "whatYouGet": [
+   "AI-focused web search",
+   "Extracting page content",
+   "Research mode"
+  ],
+  "tags": [
+   "search",
+   "research",
+   "web",
+   "Tavily"
+  ],
+  "fields": {
+   "TAVILY_API_KEY": {
+    "label": "Tavily API key",
+    "help": "app.tavily.com → API Keys. There's a free plan with a limited number of requests."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-firecrawl": {
+  "name": "Firecrawl",
+  "tagline": "Scraping, crawling, and searching websites, with pages converted to Markdown.",
+  "description": "Firecrawl MCP server. Scrapes individual pages and entire websites, searches the web, and extracts structured data, returning clean Markdown or JSON.",
+  "whatYouGet": [
+   "Scraping pages to Markdown",
+   "Crawling websites and page maps",
+   "Web search and data extraction"
+  ],
+  "tags": [
+   "search",
+   "scraping",
+   "crawling",
+   "Firecrawl"
+  ],
+  "fields": {
+   "FIRECRAWL_API_KEY": {
+    "label": "Firecrawl API key",
+    "help": "firecrawl.dev → Dashboard → API Keys."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-perplexity": {
+  "name": "Perplexity",
+  "tagline": "Perplexity web search and answers with source citations.",
+  "description": "Official Perplexity MCP server. Gives the agent Perplexity search and chat tools: current, cited answers to questions and deep research.",
+  "whatYouGet": [
+   "Answers with source links",
+   "Searching current events",
+   "Conversational and research modes"
+  ],
+  "tags": [
+   "search",
+   "Perplexity",
+   "research",
+   "sources"
+  ],
+  "fields": {
+   "PERPLEXITY_API_KEY": {
+    "label": "Perplexity API key",
+    "help": "perplexity.ai → Settings → API → Generate API key."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-exa": {
+  "name": "Exa",
+  "tagline": "Neural web search and research: semantic search, pages, companies, and people.",
+  "description": "Exa MCP server. Uses the Exa index for semantic web search: finds pages by meaning, extracts content, researches companies, and runs multi-step research.",
+  "whatYouGet": [
+   "Semantic web search",
+   "Extracting page content",
+   "Researching companies and people"
+  ],
+  "tags": [
+   "search",
+   "semantic",
+   "research",
+   "Exa"
+  ],
+  "fields": {
+   "EXA_API_KEY": {
+    "label": "Exa API key",
+    "help": "dashboard.exa.ai → API Keys."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-airtable": {
+  "name": "Airtable",
+  "tagline": "Read and write Airtable bases: table structure, records, and filtering.",
+  "description": "Airtable MCP server. Lets the agent explore base schemas, read and create records, update cells, and use filters and sorting.",
+  "whatYouGet": [
+   "Base and table structure",
+   "Reading and writing records",
+   "Filters and sorting"
+  ],
+  "tags": [
+   "Airtable",
+   "database",
+   "tables",
+   "no-code"
+  ],
+  "fields": {
+   "AIRTABLE_API_KEY": {
+    "label": "Airtable personal access token",
+    "help": "airtable.com/create/tokens → a token with the schema.bases:read, data.records:read, data.records:write scopes and access to the required bases."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-desktop-commander": {
+  "name": "Desktop Commander",
+  "tagline": "Terminal and files on your computer: long-running commands, processes, file edits, and screenshots.",
+  "description": "Desktop Commander MCP server. Lets the agent work with the terminal and files locally: run commands and background processes, read and make targeted edits to files, and search them.",
+  "whatYouGet": [
+   "Running commands and background processes",
+   "Reading and making targeted file edits",
+   "File search and screenshots"
+  ],
+  "tags": [
+   "terminal",
+   "files",
+   "processes",
+   "desktop"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-browserbase": {
+  "name": "Browserbase",
+  "tagline": "Cloud browser for the agent: navigation, data extraction, and actions on pages.",
+  "description": "Browserbase MCP server. Runs browser sessions in the Browserbase cloud powered by Stagehand: the agent opens sites, extracts data, fills forms, and takes snapshots.",
+  "whatYouGet": [
+   "Cloud browser sessions",
+   "Data extraction and page actions",
+   "Screenshots and debugging"
+  ],
+  "tags": [
+   "browser",
+   "automation",
+   "cloud",
+   "Browserbase"
+  ],
+  "fields": {
+   "BROWSERBASE_API_KEY": {
+    "label": "Browserbase API key",
+    "help": "browserbase.com → Settings → API Keys."
+   },
+   "BROWSERBASE_PROJECT_ID": {
+    "label": "Project ID",
+    "help": "browserbase.com → Settings → Project ID."
+   },
+   "GEMINI_API_KEY": {
+    "label": "Google Gemini API key",
+    "help": "Optional: needed by Stagehand for AI mode. You can get one in Google AI Studio."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Browserbase account"
+  ]
+ },
+ "mcp-everything": {
+  "name": "Test MCP (Everything)",
+  "tagline": "A demo server with every MCP capability — verify that your connection works.",
+  "description": "Everything reference server. Exercises all MCP capabilities: tools, resources, prompts, sampling, and long-running tasks. Handy for checking that the agent sees MCP servers correctly.",
+  "whatYouGet": [
+   "All MCP tool and resource types",
+   "Check that the agent sees the MCP server",
+   "A sandbox for testing"
+  ],
+  "tags": [
+   "test",
+   "verification",
+   "MCP",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-linear-remote": {
+  "name": "Linear (official MCP)",
+  "tagline": "Official Linear MCP server: issues, projects, cycles, comments, and workspace search.",
+  "description": "Remote Linear MCP server. Connects to your workspace via OAuth and gives the agent tools to search and create issues, update statuses, and work with projects, cycles, and comments.",
+  "whatYouGet": [
+   "Linear issues, projects, and cycles",
+   "Creating and updating issues",
+   "Workspace search"
+  ],
+  "tags": [
+   "Linear",
+   "issues",
+   "projects",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Linear account"
+  ]
+ },
+ "mcp-atlassian-remote": {
+  "name": "Atlassian: Jira and Confluence",
+  "tagline": "Official remote Atlassian MCP: Jira, Confluence, and Compass via OAuth.",
+  "description": "Remote Atlassian MCP server. Gives the agent access to Jira, Confluence, and Compass: search and create issues, read and edit pages, and work with team projects and documentation.",
+  "whatYouGet": [
+   "Jira issues and their statuses",
+   "Confluence pages",
+   "Compass components"
+  ],
+  "tags": [
+   "Atlassian",
+   "Jira",
+   "Confluence",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Atlassian account (Jira / Confluence)"
+  ]
+ },
+ "mcp-stripe": {
+  "name": "Stripe (official MCP)",
+  "tagline": "Stripe docs, API, and account: payments, customers, invoices, and error troubleshooting.",
+  "description": "Official Stripe MCP server. Works with Stripe documentation and API: helps build and debug payment integrations and manage customers, invoices, and subscriptions in your account within its permissions.",
+  "whatYouGet": [
+   "Access to Stripe documentation",
+   "Working with payments and customers",
+   "Account-wide search and debugging"
+  ],
+  "tags": [
+   "Stripe",
+   "payments",
+   "API",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Stripe account"
+  ]
+ },
+ "mcp-vercel-remote": {
+  "name": "Vercel (official MCP)",
+  "tagline": "Vercel projects, deployments, logs, and documentation via the official remote MCP.",
+  "description": "Official Vercel MCP server. Lets the agent view projects and deployments, read build and function logs, search Vercel documentation, and perform common account operations.",
+  "whatYouGet": [
+   "Vercel projects and deployments",
+   "Build and function logs",
+   "Vercel documentation search"
+  ],
+  "tags": [
+   "Vercel",
+   "deployment",
+   "logs",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Vercel account"
+  ]
+ },
+ "mcp-figma-remote": {
+  "name": "Figma (official remote MCP)",
+  "tagline": "Figma design context for code: Design → Code, Code → Design, screenshots, and variables.",
+  "description": "Official remote Figma MCP server. Gives the agent design context for generating code, pushing code back to design, selection screenshots, variables, and component search — with OAuth access to your files.",
+  "whatYouGet": [
+   "Design to code and code to design",
+   "Figma screenshots and variables",
+   "Component and style search"
+  ],
+  "tags": [
+   "Figma",
+   "design",
+   "code",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Figma account"
+  ]
+ },
+ "mcp-cloudflare-docs": {
+  "name": "Cloudflare Docs",
+  "tagline": "Fast search across up-to-date Cloudflare documentation right from the agent — no authorization required.",
+  "description": "Remote Cloudflare documentation MCP server. The agent finds answers about Workers, Pages, R2, D1, AI services, and other Cloudflare products in current docs, without signing in.",
+  "whatYouGet": [
+   "Cloudflare documentation search",
+   "Current examples and APIs",
+   "No authorization required"
+  ],
+  "tags": [
+   "Cloudflare",
+   "documentation",
+   "search"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-deepwiki": {
+  "name": "DeepWiki: Repository Wiki",
+  "tagline": "Answers about any public GitHub repository: architecture, modules, and connections from its DeepWiki wiki.",
+  "description": "Remote DeepWiki MCP server by Cognition. Given a public GitHub repository link, the agent reads generated documentation, asks questions about architecture and how the code is organized, and gets answers with source links.",
+  "whatYouGet": [
+   "Documentation for public repositories",
+   "Answers about architecture and modules",
+   "No setup or authorization"
+  ],
+  "tags": [
+   "DeepWiki",
+   "GitHub",
+   "documentation",
+   "search"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-microsoft-learn": {
+  "name": "Microsoft Learn",
+  "tagline": "Official Microsoft Learn knowledge: Azure, .NET, Microsoft 365, Copilot, and more.",
+  "description": "Remote Microsoft Learn MCP server. Searches and cites current Microsoft learning materials and documentation for Azure, .NET, Microsoft 365, Copilot, Power Platform, and other products — without authorization.",
+  "whatYouGet": [
+   "Microsoft documentation and tutorials",
+   "Azure, .NET, Microsoft 365, and Copilot",
+   "Links to primary sources"
+  ],
+  "tags": [
+   "Microsoft",
+   "Azure",
+   "documentation",
+   "search"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-grep-app": {
+  "name": "grep.app: Code Search",
+  "tagline": "Search code across hundreds of thousands of open-source repositories: regular expressions and live examples.",
+  "description": "Remote grep.app MCP server. Lets the agent search code snippets in public GitHub repositories with regular expressions, filter by language and repository, and find real-world API usage examples.",
+  "whatYouGet": [
+   "Code search across public repositories",
+   "Regex queries and filters",
+   "Live API usage examples"
+  ],
+  "tags": [
+   "grep.app",
+   "code search",
+   "GitHub",
+   "regex"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-huggingface": {
+  "name": "Hugging Face: Models and Datasets",
+  "tagline": "Hugging Face model and dataset catalog, documentation, and ecosystem via the official MCP.",
+  "description": "Official remote Hugging Face MCP server. The agent searches models, datasets, and Spaces, reads documentation and model cards, and, when signed in via OAuth, gets access to your account features.",
+  "whatYouGet": [
+   "Model and dataset search",
+   "Documentation and model cards",
+   "Hugging Face ecosystem tools"
+  ],
+  "tags": [
+   "Hugging Face",
+   "models",
+   "datasets",
+   "ML"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)"
+  ]
+ },
+ "mcp-netlify": {
+  "name": "Netlify",
+  "tagline": "Netlify sites, deployments, forms, and functions: manage projects and read documentation.",
+  "description": "Official Netlify MCP server. Helps create and deploy sites, view logs and project status, manage environment variables and forms, and search Netlify documentation for answers.",
+  "whatYouGet": [
+   "Creating and deploying sites",
+   "Projects, forms, and environment variables",
+   "Netlify documentation"
+  ],
+  "tags": [
+   "Netlify",
+   "deployment",
+   "hosting",
+   "web"
+  ],
+  "fields": {
+   "NETLIFY_PERSONAL_ACCESS_TOKEN": {
+    "label": "Netlify personal access token",
+    "help": "Optional: without a token, documentation and creating a new site are available; with a token, you can manage your sites. Create one: app.netlify.com → User settings → Applications → Personal access tokens."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Netlify account"
+  ]
+ },
+ "mcp-browsermcp": {
+  "name": "Browser MCP",
+  "tagline": "Control your real Chrome through an extension: clicks, typing, navigation, and reading tabs.",
+  "description": "Browser MCP server. Connects to the Chrome browser through an extension and lets the agent control your current tabs with your sessions and logins: click, type, follow links, and read page snapshots.",
+  "whatYouGet": [
+   "Actions in your Chrome with your sessions",
+   "Clicks, typing, and navigation",
+   "Chrome extension and local server"
+  ],
+  "tags": [
+   "browser",
+   "Chrome",
+   "automation",
+   "extension"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Chrome and the Browser MCP extension"
+  ]
+ },
+ "mcp-gitlab": {
+  "name": "GitLab",
+  "tagline": "GitLab via MCP: repositories, merge requests, issues, pipelines, and wikis.",
+  "description": "GitLab MCP server. Gives the agent tools for GitLab.com and self-hosted installations: reading and creating files, merge requests, issues, comments, pipelines, branches, and project search.",
+  "whatYouGet": [
+   "Merge requests, issues, and branches",
+   "Files, commits, and pipelines",
+   "Self-hosted GitLab support"
+  ],
+  "tags": [
+   "GitLab",
+   "git",
+   "CI/CD",
+   "merge requests"
+  ],
+  "fields": {
+   "GITLAB_PERSONAL_ACCESS_TOKEN": {
+    "label": "GitLab personal access token",
+    "help": "GitLab → Preferences → Access tokens. Requires the api scope (or read_api for read-only) and access to the required projects."
+   },
+   "GITLAB_API_URL": {
+    "label": "GitLab API URL",
+    "help": "For self-hosted GitLab, specify https://gitlab.example.com/api/v4."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "GitLab account and token"
+  ]
+ },
+ "mcp-azure-devops": {
+  "name": "Azure DevOps",
+  "tagline": "Azure DevOps for the agent: work items, repositories, pipelines, test plans, and wikis.",
+  "description": "Official Microsoft MCP server for Azure DevOps. Lets you work with work items and sprints, search and read code in repositories, view pipelines and releases, test plans, and wiki pages.",
+  "whatYouGet": [
+   "Work items and sprints",
+   "Repositories, PRs, and pipelines",
+   "Test plans and wikis"
+  ],
+  "tags": [
+   "Azure DevOps",
+   "Microsoft",
+   "work items",
+   "CI/CD"
+  ],
+  "fields": {
+   "ORGANIZATION": {
+    "label": "Azure DevOps organization",
+    "help": "Organization name from https://dev.azure.com/<org>. On the first request, the server will ask you to sign in through the browser."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Azure DevOps organization"
+  ]
+ },
+ "mcp-kubernetes": {
+  "name": "Kubernetes",
+  "tagline": "Manage a Kubernetes cluster: pods, deployments, services, logs, and Helm releases.",
+  "description": "Kubernetes MCP server. Works with the current kubectl context: list and describe resources, view pod logs, scale workloads, apply manifests, delete resources, and run Helm operations.",
+  "whatYouGet": [
+   "Pods, deployments, and services",
+   "Logs, events, and resource descriptions",
+   "Manifests and Helm releases"
+  ],
+  "tags": [
+   "Kubernetes",
+   "kubectl",
+   "DevOps",
+   "containers"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "kubectl and cluster access"
+  ]
+ },
+ "mcp-apify": {
+  "name": "Apify: Actors and Scraping",
+  "tagline": "Thousands of ready-made Apify Actors for scraping and automation — from the agent via dynamic tools.",
+  "description": "Official Apify MCP server. Finds suitable Actors in Apify Store on request, runs them, tracks progress, and returns structured results — from website and map parsing to social media and documents.",
+  "whatYouGet": [
+   "Searching Apify Store and running Actors",
+   "Scraping websites and services",
+   "Structured results and datasets"
+  ],
+  "tags": [
+   "Apify",
+   "scraping",
+   "actors",
+   "automation"
+  ],
+  "fields": {
+   "APIFY_TOKEN": {
+    "label": "Apify API token",
+    "help": "console.apify.com → Settings → API & Integrations → Personal API token."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Apify account"
+  ]
+ },
+ "mcp-resend": {
+  "name": "Resend: Email Sending",
+  "tagline": "Transactional and marketing emails via Resend: sending, templates, domains, and contacts.",
+  "description": "Official Resend MCP server. Lets the agent send emails and work with the service: templates, domains, and API keys, contacts and audiences, plus delivery status checks.",
+  "whatYouGet": [
+   "Sending emails via Resend",
+   "Templates, domains, and contacts",
+   "Checking delivery status"
+  ],
+  "tags": [
+   "Resend",
+   "email",
+   "emails",
+   "API"
+  ],
+  "fields": {
+   "RESEND_API_KEY": {
+    "label": "Resend API key",
+    "help": "resend.com → API Keys. To send emails from your own domain, you need to verify it first."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Resend account and verified domain"
+  ]
+ },
+ "mcp-elasticsearch": {
+  "name": "Elasticsearch",
+  "tagline": "Search and analytics across an Elasticsearch cluster in natural language: indexes, mappings, and queries.",
+  "description": "Official Elastic MCP server. Gives the agent access to your Elasticsearch cluster: view indexes and their mappings, run search queries and aggregations, and explore data without writing DSL by hand.",
+  "whatYouGet": [
+   "Index and mapping listings",
+   "Search and aggregations on your data",
+   "Works with your Elasticsearch cluster"
+  ],
+  "tags": [
+   "Elasticsearch",
+   "search",
+   "indexes",
+   "data"
+  ],
+  "fields": {
+   "ES_URL": {
+    "label": "Elasticsearch cluster URL",
+    "help": "Elasticsearch address — cloud or local. For Elastic Cloud, use the Elasticsearch endpoint from the console."
+   },
+   "ES_API_KEY": {
+    "label": "Elasticsearch API key",
+    "help": "Create the key in Kibana → Stack Management → API Keys. If the cluster has no authorization, you can leave this field empty."
+   }
+  },
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Elasticsearch 8.x or 9.x cluster"
+  ]
+ },
+ "mcp-qdrant": {
+  "name": "Qdrant: Vector Search",
+  "tagline": "Storing and semantically searching agent memory in the Qdrant vector database.",
+  "description": "Official Qdrant MCP server. Stores facts and snippets in a Qdrant collection and retrieves them by semantic query — a ready-made long-term memory layer for the agent on top of local or cloud Qdrant.",
+  "whatYouGet": [
+   "Semantic memory in Qdrant",
+   "Saving and searching memories",
+   "Local Qdrant or Qdrant Cloud"
+  ],
+  "tags": [
+   "Qdrant",
+   "vector search",
+   "memory",
+   "RAG"
+  ],
+  "fields": {
+   "QDRANT_URL": {
+    "label": "Qdrant URL",
+    "help": "Local server: docker run -p 6333:6333 qdrant/qdrant. For Qdrant Cloud, specify the cluster URL."
+   },
+   "QDRANT_API_KEY": {
+    "label": "Qdrant API key",
+    "help": "Needed for Qdrant Cloud or a secured local server. For local without a key, leave this field empty."
+   },
+   "COLLECTION_NAME": {
+    "label": "Collection name",
+    "help": "Optional. If not set, the collection can be specified in each tool call."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)",
+   "Qdrant server (local or Cloud)"
+  ]
+ },
+ "mcp-duckdb": {
+  "name": "DuckDB and MotherDuck",
+  "tagline": "SQL analytics in DuckDB and MotherDuck: queries, schemas, and tables right from the agent.",
+  "description": "Official MotherDuck MCP server. Connects to a local DuckDB file, an in-memory database, or MotherDuck cloud and gives the agent SQL query execution, schema exploration, and table creation.",
+  "whatYouGet": [
+   "SQL queries against DuckDB and MotherDuck",
+   "Exploring schemas and tables",
+   "Local files, :memory:, or md:"
+  ],
+  "tags": [
+   "DuckDB",
+   "MotherDuck",
+   "SQL",
+   "analytics"
+  ],
+  "fields": {
+   "DB_PATH": {
+    "label": "DuckDB database",
+    "help": "Path to a .duckdb file, :memory: for a temporary database, or md: for MotherDuck (for example, md:my_db)."
+   },
+   "motherduck_token": {
+    "label": "MotherDuck token",
+    "help": "Only needed for cloud md: databases. Get one at app.motherduck.com → Settings → Access Tokens."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-clickhouse": {
+  "name": "ClickHouse",
+  "tagline": "Analytics on a ClickHouse cluster: list databases and tables and run SELECT queries.",
+  "description": "Official ClickHouse MCP server. Lets the agent explore databases and tables, view schemas, and run analytical SELECT queries against a ClickHouse cluster.",
+  "whatYouGet": [
+   "Database, table, and schema listings",
+   "Analytical SELECT queries",
+   "ClickHouse Cloud and self-hosted"
+  ],
+  "tags": [
+   "ClickHouse",
+   "SQL",
+   "analytics",
+   "OLAP"
+  ],
+  "fields": {
+   "CLICKHOUSE_HOST": {
+    "label": "ClickHouse host",
+    "help": "Address of the ClickHouse Cloud server or your cluster (without https://)."
+   },
+   "CLICKHOUSE_PORT": {
+    "label": "Port",
+    "help": "Usually 8443 for a secure connection or 8123 for HTTP."
+   },
+   "CLICKHOUSE_USER": {
+    "label": "User",
+    "help": "ClickHouse username."
+   },
+   "CLICKHOUSE_PASSWORD": {
+    "label": "Password",
+    "help": "ClickHouse user password. For some demo and local clusters, the password may be empty."
+   },
+   "CLICKHOUSE_SECURE": {
+    "label": "Secure connection (true/false)",
+    "help": "true — HTTPS (usually for ClickHouse Cloud), false — HTTP for a local server."
+   },
+   "CLICKHOUSE_VERIFY": {
+    "label": "Verify TLS certificate (true/false)",
+    "help": "Keep true for production; use false only for local self-signed certificates."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)",
+   "ClickHouse cluster"
+  ]
+ },
+ "mcp-markitdown": {
+  "name": "MarkItDown: Files to Markdown",
+  "tagline": "Converts PDF, Word, Excel, PowerPoint, HTML, and other files into clean Markdown for the agent.",
+  "description": "Official Microsoft MarkItDown MCP server. Turns documents and files of various formats into structured Markdown the agent can read directly: PDFs, Office documents, spreadsheets, presentations, HTML, and more.",
+  "whatYouGet": [
+   "PDF, Word, Excel, PowerPoint → Markdown",
+   "Reading files by URL and local path",
+   "Clean text for the agent's context"
+  ],
+  "tags": [
+   "Markdown",
+   "PDF",
+   "documents",
+   "Microsoft"
+  ],
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-aws-docs": {
+  "name": "AWS Documentation",
+  "tagline": "Search and read official AWS documentation: services, APIs, guides, and recommendations.",
+  "description": "Official AWS Labs MCP server for documentation. Helps find the right AWS documentation section, read the full page, and get recommendations and answers for specific services and APIs.",
+  "whatYouGet": [
+   "AWS documentation search",
+   "Reading full pages and sections",
+   "Recommendations and API answers"
+  ],
+  "tags": [
+   "AWS",
+   "documentation",
+   "search",
+   "cloud"
+  ],
+  "fields": {
+   "AWS_DOCUMENTATION_PARTITION": {
+    "label": "Documentation partition",
+    "help": "aws — the commercial AWS cloud; aws-cn — the China region."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-aws": {
+  "name": "AWS MCP Server",
+  "tagline": "Managed AWS MCP server: run AWS API scripts and calls, search documentation, and audit in CloudTrail.",
+  "description": "Official managed AWS MCP Server (successor to AWS API MCP Server). Only the lightweight mcp-proxy-for-aws proxy runs locally: it signs requests with your AWS credentials and lets the agent run scripts with AWS API calls, read current documentation, and load ready-made procedures.",
+  "whatYouGet": [
+   "AWS API scripts and calls from the agent",
+   "Searching and reading current AWS documentation",
+   "Call auditing in CloudTrail and CloudWatch metrics"
+  ],
+  "tags": [
+   "AWS",
+   "cloud",
+   "API",
+   "DevOps"
+  ],
+  "fields": {
+   "AWS_PROFILE": {
+    "label": "AWS CLI profile",
+    "help": "Optional: profile name from ~/.aws/config. If not set, standard AWS credentials are used (environment variables, SSO, or IAM role)."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)",
+   "AWS account and configured credentials"
+  ]
+ },
+ "mcp-excel": {
+  "name": "Excel: Spreadsheets",
+  "tagline": "Create and edit Excel workbooks: sheets, formulas, formatting, charts, and pivot tables.",
+  "description": "Excel MCP server. Lets the agent create and modify Excel workbooks without Office installed: sheets and ranges, formulas, formatting, charts, pivot tables, data validation, and sheet protection.",
+  "whatYouGet": [
+   "Creating and editing sheets and ranges",
+   "Formulas, formatting, and charts",
+   "Pivot tables and data validation"
+  ],
+  "tags": [
+   "Excel",
+   "spreadsheets",
+   "xlsx",
+   "reports"
+  ],
+  "fields": {
+   "ALLOW_DIR": {
+    "label": "Allowed folder",
+    "help": "Optional: the folder where the server is allowed to work with files. If not set, any absolute paths are allowed, along with the default excel_files folder."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)"
+  ]
+ },
+ "mcp-obsidian": {
+  "name": "Obsidian: Notes via Local REST API",
+  "tagline": "Search, read, and edit Obsidian notes through the Local REST API plugin.",
+  "description": "Obsidian MCP server. Connects to Obsidian via the Local REST API plugin and lets the agent read, search, create, and append notes, work with vault files, and run Obsidian commands.",
+  "whatYouGet": [
+   "Reading and searching notes",
+   "Creating and appending vault files",
+   "Obsidian commands via Local REST API"
+  ],
+  "tags": [
+   "Obsidian",
+   "notes",
+   "Local REST API",
+   "knowledge base"
+  ],
+  "fields": {
+   "OBSIDIAN_API_KEY": {
+    "label": "Local REST API plugin API key",
+    "help": "Obsidian → Settings → Community plugins → Local REST API: copy the API key and enable the plugin."
+   },
+   "OBSIDIAN_HOST": {
+    "label": "Obsidian host",
+    "help": "Usually 127.0.0.1 — Obsidian is running on the same computer."
+   },
+   "OBSIDIAN_PORT": {
+    "label": "HTTPS port",
+    "help": "The HTTPS port from the Local REST API plugin settings (default 27124)."
+   }
+  },
+  "dependencies": [
+   "uv (uvx)",
+   "Obsidian and the Local REST API plugin"
+  ]
+ },
+ "plugin-openai-codex-auth": {
+  "name": "OpenAI Codex Subscription Sign-In",
+  "tagline": "Lets OpenCode use your ChatGPT Plus/Pro subscription through OAuth sign-in to Codex.",
+  "description": "The openai-codex-auth plugin. Adds OAuth authorization to the OpenAI Codex backend so you can use GPT-5 models in OpenCode with a ChatGPT Plus/Pro subscription instead of an API key.",
+  "whatYouGet": [
+   "Browser sign-in with a ChatGPT subscription",
+   "GPT-5 / Codex models in OpenCode",
+   "No pay-per-token API charges"
+  ],
+  "tags": [
+   "OpenAI",
+   "Codex",
+   "ChatGPT",
+   "authorization",
+   "OAuth"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-gemini-auth": {
+  "name": "Google Gemini Sign-In",
+  "tagline": "Google Gemini authorization via OAuth — use your Google AI Pro/Ultra quotas in OpenCode.",
+  "description": "The opencode-gemini-auth plugin. Connects Gemini through your Google account so you can use Google AI Pro/Ultra quotas or the free tier without an API key.",
+  "whatYouGet": [
+   "OAuth sign-in with your Google account",
+   "Gemini models in OpenCode",
+   "AI Pro / Ultra quotas and free-tier access"
+  ],
+  "tags": [
+   "Gemini",
+   "Google",
+   "OAuth",
+   "authorization"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-antigravity-auth": {
+  "name": "Antigravity OAuth for Gemini",
+  "tagline": "Adds Google Antigravity OAuth so you can use Gemini models in OpenCode.",
+  "description": "The opencode-google-antigravity-auth plugin. An Antigravity authorization provider for Gemini models in OpenCode.",
+  "whatYouGet": [
+   "Google Antigravity OAuth",
+   "Gemini models",
+   "Authorization provider for OpenCode"
+  ],
+  "tags": [
+   "Gemini",
+   "Antigravity",
+   "Google",
+   "OAuth"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-notifier": {
+  "name": "Notifications and Sounds",
+  "tagline": "System notifications and sounds when the agent needs permission or asks a question, or when a task is complete.",
+  "description": "The OpenCode Notifier plugin. Sends system notifications and plays a sound when permission is requested, the user is asked a question, or a task finishes.",
+  "whatYouGet": [
+   "System notifications for events",
+   "Sound alerts",
+   "Configurable event types"
+  ],
+  "tags": [
+   "notifications",
+   "sound",
+   "notifications"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-wakatime": {
+  "name": "WakaTime: Time Tracking",
+  "tagline": "Tracks OpenCode activity and time spent in WakaTime.",
+  "description": "The opencode-wakatime plugin. Sends OpenCode heartbeat events to WakaTime so you can see how much time you spend with the AI agent.",
+  "whatYouGet": [
+   "Automatic heartbeats to WakaTime",
+   "Time statistics for OpenCode",
+   "Per-project tracking"
+  ],
+  "tags": [
+   "WakaTime",
+   "statistics",
+   "time",
+   "metrics"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-token-usage": {
+  "name": "Token Usage and Cost",
+  "tagline": "Shows per-session token usage in the sidebar: input, output, reasoning, cache, and cost.",
+  "description": "The opencode-token-usage plugin. Counts tokens for each session (input, output, reasoning, cache) and estimates cost, showing a summary right in the OpenCode interface.",
+  "whatYouGet": [
+   "Per-session token counter",
+   "Estimated request cost",
+   "Summary in the sidebar"
+  ],
+  "tags": [
+   "tokens",
+   "cost",
+   "spending",
+   "statistics"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-supermemory": {
+  "name": "Supermemory Long-Term Memory",
+  "tagline": "Persistent memory for the agent: keeps project context and preferences across sessions.",
+  "description": "The opencode-supermemory plugin. Connects Supermemory so OpenCode remembers facts about the project and the user across sessions and applies them to new tasks.",
+  "whatYouGet": [
+   "Memory across sessions",
+   "Remembers preferences and project conventions",
+   "Works through the Supermemory service"
+  ],
+  "tags": [
+   "memory",
+   "Supermemory",
+   "context"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-mem": {
+  "name": "Local Memory with Vector Search",
+  "tagline": "Persistent memory on a local Turso database with vector search — no cloud.",
+  "description": "The opencode-mem plugin. Stores the agent's memories locally in Turso and searches them with vector search to bring the right context back for new tasks.",
+  "whatYouGet": [
+   "Local memory storage",
+   "Vector search across memories",
+   "No external services"
+  ],
+  "tags": [
+   "memory",
+   "Turso",
+   "vector search",
+   "local"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-rules": {
+  "name": "Project Rules from Markdown",
+  "tagline": "Finds markdown rule files and weaves them into the agent's system prompt.",
+  "description": "The opencode-rules plugin. Automatically finds rules in the project's markdown files and injects them into the system prompt so the agent follows conventions.",
+  "whatYouGet": [
+   "Markdown rules in the prompt",
+   "Consistent conventions for the team",
+   "No manual copying of instructions"
+  ],
+  "tags": [
+   "rules",
+   "prompt",
+   "conventions",
+   "markdown"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-dcp": {
+  "name": "Dynamic Context Pruning",
+  "tagline": "Saves tokens by pruning stale tool outputs from the conversation history.",
+  "description": "The Dynamic Context Pruning plugin (@tarquinen/opencode-dcp). Removes outdated and duplicate tool outputs from context, reducing token usage while keeping what matters.",
+  "whatYouGet": [
+   "Prunes stale tool outputs",
+   "Lower token usage",
+   "Longer productive sessions"
+  ],
+  "tags": [
+   "context",
+   "tokens",
+   "pruning",
+   "savings"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-rag": {
+  "name": "Local RAG Code Search",
+  "tagline": "Semantic search across your codebase using local embeddings.",
+  "description": "The opencode-rag-plugin. Builds a local index of the codebase and gives the agent semantic search to find the right files and code snippets faster.",
+  "whatYouGet": [
+   "Semantic code search",
+   "Local index with no cloud",
+   "Fast discovery of the right files"
+  ],
+  "tags": [
+   "RAG",
+   "search",
+   "code",
+   "embeddings"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-auto-resume": {
+  "name": "Automatic Session Resume",
+  "tagline": "Automatically resumes stalled sessions when the model's stream is interrupted.",
+  "description": "The opencode-auto-resume plugin. Watches for sessions that stop receiving responses and automatically sends a continuation when the model stalls.",
+  "whatYouGet": [
+   "Detects stalled sessions",
+   "Automatic continuation",
+   "Fewer manual \"continue\" prompts"
+  ],
+  "tags": [
+   "sessions",
+   "automation",
+   "reliability"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-models-discovery": {
+  "name": "Automatic Compatible Model Discovery",
+  "tagline": "Finds OpenAI-compatible models at the provider and adds them to the OpenCode configuration.",
+  "description": "The opencode-models-discovery plugin. Queries an OpenAI-compatible endpoint and automatically adds discovered models with dynamic provider configuration.",
+  "whatYouGet": [
+   "Automatic model discovery",
+   "Dynamic providers",
+   "Less manual model setup"
+  ],
+  "tags": [
+   "models",
+   "providers",
+   "OpenAI-compatible"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-pty": {
+  "name": "Interactive PTY Processes",
+  "tagline": "Runs background processes in a pseudoterminal: input, output, and control.",
+  "description": "The opencode-pty plugin. Gives the agent interactive PTY sessions: launch background processes, send input, and read output.",
+  "whatYouGet": [
+   "Background PTY processes",
+   "Send input and read output",
+   "Interactive CLI tools"
+  ],
+  "tags": [
+   "terminal",
+   "PTY",
+   "processes"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-command-hooks": {
+  "name": "Agent Event Hooks",
+  "tagline": "Binds shell commands to tool, subagent, and session events.",
+  "description": "The opencode-command-hooks plugin. Lets you declaratively run shell commands in response to tool, subagent, and session events.",
+  "whatYouGet": [
+   "Shell commands on events",
+   "Tool and session hooks",
+   "Declarative configuration"
+  ],
+  "tags": [
+   "hooks",
+   "automation",
+   "events",
+   "shell"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-lazy-loader": {
+  "name": "Lazy-Load MCP from Skills",
+  "tagline": "Loads MCP servers described inside skills only when the skill is actually needed.",
+  "description": "The opencode-lazy-loader plugin. Reads MCP servers embedded in skills and loads them on demand, without bloating context up front.",
+  "whatYouGet": [
+   "MCP servers from skills on demand",
+   "Fewer unnecessary tools in context",
+   "Compatible with Agent Skills"
+  ],
+  "tags": [
+   "MCP",
+   "skills",
+   "lazy loading"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-plannotator": {
+  "name": "Plannotator: Plan Review",
+  "tagline": "Interactive plan and diff review in the browser: highlight, comment, and approve before work begins.",
+  "description": "The Plannotator plugin (@plannotator/opencode). Opens the agent's plan in the browser for visual markup: block comments, deletion notes, and edits are returned to the agent before it starts writing code.",
+  "whatYouGet": [
+   "Visual plan review in the browser",
+   "Comments and notes on plan blocks",
+   "Agreed edits before implementation starts"
+  ],
+  "tags": [
+   "planning",
+   "review",
+   "UI",
+   "Plannotator"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-oh-my-opencode": {
+  "name": "Oh My OpenCode: Agent Orchestration",
+  "tagline": "Batteries included for OpenCode: multi-model orchestration, parallel background agents, LSP/AST tools.",
+  "description": "The oh-my-opencode plugin. Extends OpenCode with ready-made orchestration: distributes tasks across models and specialized agents, runs background agents in parallel, and adds LSP and AST tools.",
+  "whatYouGet": [
+   "Multi-model task orchestration",
+   "Parallel background agents",
+   "LSP and AST tools for code"
+  ],
+  "tags": [
+   "orchestration",
+   "agents",
+   "LSP",
+   "AST"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-magic-context": {
+  "name": "Magic Context: Memory and Context",
+  "tagline": "Cross-session memory and thoughtful context management for long-running projects.",
+  "description": "The Magic Context plugin (@cortexkit/opencode-magic-context). Remembers what matters across sessions and carefully manages conversation context so the agent never loses the thread on long projects.",
+  "whatYouGet": [
+   "Memory across sessions",
+   "Context management for long conversations",
+   "Fewer repeated explanations"
+  ],
+  "tags": [
+   "memory",
+   "context",
+   "sessions"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-gitlab-auth": {
+  "name": "GitLab Sign-In",
+  "tagline": "GitLab authorization in OpenCode: OAuth and personal tokens for corporate GitLab.",
+  "description": "The opencode-gitlab-auth plugin. Adds a GitLab authorization provider via OAuth or personal access token so you can use OpenCode with corporate and self-hosted GitLab.",
+  "whatYouGet": [
+   "OAuth sign-in to GitLab",
+   "Personal access token support",
+   "Self-hosted GitLab"
+  ],
+  "tags": [
+   "GitLab",
+   "OAuth",
+   "authorization",
+   "enterprise"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-quota": {
+  "name": "Provider Quotas and Limits",
+  "tagline": "Shows subscription and API-key quotas, limits, and spending right in OpenCode (for OpenCode 2.x).",
+  "description": "The opencode-quota plugin (@slkiser/opencode-quota). Tracks remaining quotas, limit reset rates, and spending for connected providers (GitHub Copilot, OpenAI, Z.ai, and others) so you don't hit limits unexpectedly.",
+  "whatYouGet": [
+   "Remaining quotas and limits",
+   "Spending and cost estimates",
+   "Alerts as you approach a limit"
+  ],
+  "tags": [
+   "quotas",
+   "limits",
+   "spending",
+   "providers"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-rate-limit-fallback": {
+  "name": "Rate-Limit Fallback",
+  "tagline": "Automatically switches models when a provider returns 429 or 5xx, then switches back.",
+  "description": "The opencode-rate-limit-fallback plugin. On rate-limit errors (429/5xx), temporarily switches the session to a fallback model from a configured list, then restores the primary model once the provider recovers.",
+  "whatYouGet": [
+   "Automatic switch to a fallback model",
+   "Handles 429 and 5xx",
+   "Returns to the primary model"
+  ],
+  "tags": [
+   "fallback",
+   "rate limits",
+   "reliability",
+   "models"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-otel": {
+  "name": "OpenTelemetry Telemetry",
+  "tagline": "Exports OpenCode traces, metrics, and logs to any OTLP-compatible collector.",
+  "description": "The OpenTelemetry plugin (@devtheops/opencode-plugin-otel). Sends OpenCode V2 telemetry (traces, metrics, logs) via OTLP to your observability stack — Grafana, Honeycomb, Datadog, or your own collector.",
+  "whatYouGet": [
+   "Traces, metrics, and logs over OTLP",
+   "OpenCode V2 compatible",
+   "Works with any OTLP collector"
+  ],
+  "tags": [
+   "OpenTelemetry",
+   "OTLP",
+   "observability",
+   "telemetry"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-langfuse": {
+  "name": "Langfuse: Session Observability",
+  "tagline": "Sends session turns, tool calls, and token usage to Langfuse for analysis and debugging.",
+  "description": "The official Langfuse plugin (@langfuse/opencode-observability-plugin). Exports OpenCode sessions, agent steps, tool calls, and token usage to Langfuse so you can analyze agent quality, cost, and behavior.",
+  "whatYouGet": [
+   "Traces for sessions and agent steps",
+   "Token and cost accounting",
+   "Analytics in Langfuse"
+  ],
+  "tags": [
+   "Langfuse",
+   "LLM observability",
+   "tracing",
+   "analytics"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-browser": {
+  "name": "Playwright Browser for the Agent",
+  "tagline": "Full-featured Playwright browser tools: tabs, snapshots, clicks, typing, and profiles.",
+  "description": "The opencode-browser-plugin. Embeds Playwright browser automation in OpenCode: open tabs, capture snapshots and element refs, click and type, run headless or visibly with a persistent profile.",
+  "whatYouGet": [
+   "Tabs, snapshots, and element refs",
+   "Clicks, typing, and navigation",
+   "Headless and visible modes with profiles"
+  ],
+  "tags": [
+   "browser",
+   "Playwright",
+   "automation",
+   "web"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-voice-dictation": {
+  "name": "Voice Input and Speech",
+  "tagline": "Offline dictation and read-aloud responses for OpenCode Desktop and TUI on Windows, Linux, and macOS.",
+  "description": "The opencode-voice-dictation plugin. Adds local speech recognition for voice prompt input and speaks agent responses aloud — works offline on Windows, Linux, and macOS, in Desktop 2.6.1+ and TUI.",
+  "whatYouGet": [
+   "Offline prompt dictation",
+   "Read-aloud responses",
+   "Windows, Linux, and macOS"
+  ],
+  "tags": [
+   "voice",
+   "dictation",
+   "TTS",
+   "offline"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ },
+ "plugin-telegram": {
+  "name": "Telegram Notifications and Replies",
+  "tagline": "Sends session events to Telegram and lets you answer permission requests right from the chat.",
+  "description": "The opencode-telegram plugin. Sends notifications about completed tasks and permission requests to a Telegram bot and relays chat replies back to the agent — just provide the bot token and chat id.",
+  "whatYouGet": [
+   "Event notifications in Telegram",
+   "Answer permission requests from chat",
+   "Works with a bot token and chat id"
+  ],
+  "tags": [
+   "Telegram",
+   "notifications",
+   "bot",
+   "remote"
+  ],
+  "dependencies": [
+   "OpenCode (npm or bun)"
+  ]
+ }
+}

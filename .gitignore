@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+artifacts/
+launcher/bin/
+scripts/_tmp-*
+*.log
+.DS_Store
+Thumbs.db

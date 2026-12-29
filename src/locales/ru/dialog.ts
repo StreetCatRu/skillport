@@ -1,0 +1,172 @@
+export const ruDialog = {
+  'dialog.stage.starting': 'Подготовка…',
+  'dialog.stage.download': 'Загружаем репозиторий с GitHub…',
+  'dialog.stage.unpack': 'Распаковываем архив…',
+  'dialog.stage.mcp': 'Обновляем конфигурацию…',
+  'dialog.stage.plugin': 'Обновляем opencode.json…',
+  'dialog.stage.skill': 'Записываем навык…',
+
+  'dialog.placement.skill': 'Папка навыков → {slug}',
+  'dialog.placement.skillFallback': 'навык',
+
+  'dialog.field.required': 'Заполните поле «{label}»',
+  'dialog.feedback.requiredFields':
+    'Заполните обязательные поля — без них сервер не запустится.',
+  'dialog.feedback.installedOne': '«{name}» установлен в {target}.',
+  'dialog.feedback.installedMany.one': '«{name}» установлен в {n} агента: {list}.',
+  'dialog.feedback.installedMany.few': '«{name}» установлен в {n} агента: {list}.',
+  'dialog.feedback.installedMany.many': '«{name}» установлен в {n} агентов: {list}.',
+  'dialog.feedback.installedMany.other': '«{name}» установлен в {n} агентов: {list}.',
+  'dialog.feedback.partial': '«{name}» установлен в {okList}. Не удалось: {failedList}.',
+  'dialog.feedback.failedEntry': '{target} — {error}',
+  'dialog.feedback.uninstalled': '«{name}» удалён из {target}.',
+  'dialog.feedback.noAgents': 'Отметьте хотя бы одного агента для установки.',
+
+  'dialog.foot.kindSkill': 'Навык будет скопирован в папку навыков агента',
+  'dialog.foot.kindMcp': 'Запись будет добавлена в конфигурацию агента',
+  'dialog.foot.kindPlugin': 'Плагин будет добавлен в opencode.json',
+  'dialog.foot.noAgents': 'Отметьте хотя бы одного агента для установки',
+  'dialog.foot.installedIn': 'Установлено в {name}',
+  'dialog.foot.willInstallIn': 'Будет установлено в {name}',
+  'dialog.foot.willInstallInMany.one': 'Будет установлено в {n} агент: {list}',
+  'dialog.foot.willInstallInMany.few': 'Будет установлено в {n} агента: {list}',
+  'dialog.foot.willInstallInMany.many': 'Будет установлено в {n} агентов: {list}',
+  'dialog.foot.willInstallInMany.other': 'Будет установлено в {n} агентов: {list}',
+
+  'dialog.agents.count.one': 'агент',
+  'dialog.agents.count.few': 'агента',
+  'dialog.agents.count.many': 'агентов',
+  'dialog.agents.count.other': 'агентов',
+  'dialog.agents.selected.one': 'Выбрано: {n} агент',
+  'dialog.agents.selected.few': 'Выбрано: {n} агента',
+  'dialog.agents.selected.many': 'Выбрано: {n} агентов',
+  'dialog.agents.selected.other': 'Выбрано: {n} агентов',
+
+  'dialog.install.into': 'Установить в {target}',
+  'dialog.installing': 'Устанавливаем…',
+  'dialog.selectAgent': 'Выберите агента',
+  'dialog.reinstall': 'Переустановить',
+  'dialog.reinstallInto': 'Переустановить в {target}',
+  'dialog.installIntoMany.one': 'Установить в {n} агент',
+  'dialog.installIntoMany.few': 'Установить в {n} агента',
+  'dialog.installIntoMany.many': 'Установить в {n} агентов',
+  'dialog.installIntoMany.other': 'Установить в {n} агентов',
+  'dialog.reinstallIntoMany.one': 'Переустановить в {n} агент',
+  'dialog.reinstallIntoMany.few': 'Переустановить в {n} агента',
+  'dialog.reinstallIntoMany.many': 'Переустановить в {n} агентов',
+  'dialog.reinstallIntoMany.other': 'Переустановить в {n} агентов',
+
+  'dialog.closeAria': 'Закрыть окно расширения',
+  'dialog.installedInHeading': 'Установлено в {target}',
+  'dialog.reveal': 'Показать',
+  'dialog.security.title': 'MCP-серверы и плагины исполняют код на вашем ПК.',
+  'dialog.security.verify': 'Проверяйте источник.',
+  'dialog.security.official': 'Источник отмечен как официальный репозиторий автора.',
+  'dialog.security.unofficial': 'Источник не отмечен как официальный.',
+  'dialog.whatYouGet': 'Что умеет',
+
+  'dialog.incompatible.pluginTitle': 'Плагин работает только с OpenCode.',
+  'dialog.incompatible.onlyTitle': 'Работает только с {list}.',
+  'dialog.incompatible.pluginText':
+    'Плагины добавляются в массив plugins в opencode.json, поэтому в {target} установить его нельзя.',
+  'dialog.incompatible.text': 'В {target} установка этого расширения недоступна.',
+  'dialog.incompatible.switch': 'Переключиться на {target}',
+
+  'dialog.targetMissing.title': '{target} не обнаружен на этом компьютере.',
+  'dialog.targetMissing.before': 'Skillport всё равно создаст нужные папки и файлы в ',
+  'dialog.targetMissing.after': ' — агент подхватит их после установки.',
+
+  'dialog.missingTools.title.one': '{tools} не найден в PATH.',
+  'dialog.missingTools.title.few': '{tools} не найдены в PATH.',
+  'dialog.missingTools.title.many': '{tools} не найдены в PATH.',
+  'dialog.missingTools.title.other': '{tools} не найдены в PATH.',
+  'dialog.missingTools.text':
+    'Конфигурацию записать можно, но сервер не запустится, пока инструмент не появится в системе.',
+
+  'dialog.fields.title': 'Параметры подключения',
+  'dialog.fields.uvxNote':
+    'Сервер запускается через uvx и подходит для любых агентов. Значения ниже сохраняются только в конфигурации агента.',
+  'dialog.fields.optional': 'необязательно',
+  'dialog.fields.hideValue': 'Скрыть значение',
+  'dialog.fields.showValue': 'Показать значение',
+  'dialog.fields.hide': 'Скрыть',
+  'dialog.fields.show': 'Показать',
+
+  'dialog.agents.title': 'Куда установить',
+  'dialog.agents.none': 'Никого не выбрано',
+  'dialog.agents.note':
+    'Отметьте одного или нескольких агентов — Skillport установит расширение в каждого по очереди.',
+  'dialog.agents.groupAria': 'Агенты для установки',
+  'dialog.agents.optionFound': '{name}: среда найдена',
+  'dialog.agents.optionMissing': '{name}: среда не найдена — файлы всё равно будут созданы',
+  'dialog.agents.optionUnsupported': 'Не поддерживается',
+  'dialog.agents.stateUnavailable': 'недоступно',
+  'dialog.agents.stateInstalled': 'установлено',
+  'dialog.agents.envFound': 'Среда найдена',
+  'dialog.agents.envMissing': 'Среда не найдена',
+  'dialog.agents.queueHint': 'Установим по очереди: {list}.',
+
+  'dialog.where.title': 'Что изменится',
+  'dialog.where.target': 'Цель',
+  'dialog.where.whereSkill': 'Куда',
+  'dialog.where.whereAdd': 'Куда добавится',
+  'dialog.where.run': 'Запуск',
+  'dialog.where.compat': 'Совместимость',
+  'dialog.where.check': 'Проверка',
+  'dialog.where.verifyOfficial':
+    'Официальный репозиторий автора · это не аудит безопасности',
+  'dialog.where.verifyUnofficial': 'Источник не отмечен как официальный',
+  'dialog.where.repo': 'Репозиторий',
+  'dialog.where.commit': 'Коммит',
+  'dialog.where.package': 'Пакет',
+  'dialog.where.updated': 'Обновлено',
+  'dialog.where.license': 'Лицензия',
+  'dialog.where.popularity': 'Популярность',
+  'dialog.where.allAgents': 'Все агенты',
+
+  'dialog.note.mcp':
+    'Сервер запускается через {runner}. У некоторых агентов (Claude Code, Codex и др.) впервые запуская сервер, агент может запросить подтверждение доверия.',
+  'dialog.note.plugin.before':
+    'OpenCode установит npm-пакет при следующем запуске. Перед правкой конфигурации Skillport сохранит резервную копию ',
+  'dialog.note.plugin.after': '.',
+  'dialog.note.skill':
+    'Файлы навыка копируются в папку навыков выбранного агента. Ничего кроме этой папки Skillport не меняет.',
+
+  'dialog.requirements.title': 'Что нужно для работы',
+  'dialog.requirements.extension': 'Расширение',
+  'dialog.requirements.runtime': 'Среда',
+  'dialog.requirements.installed': 'установлено',
+  'dialog.requirements.notInstalled': 'не установлено',
+  'dialog.requirements.open': 'Открыть карточку',
+  'dialog.requirements.install': 'Установить',
+  'dialog.requirements.missingNote':
+    'Сначала установите {list} в текущего агента — без этого расширение не заработает.',
+
+  'dialog.preview.title': 'Предпросмотр до установки',
+  'dialog.preview.branch': 'SKILL.md · ветка {ref}',
+  'dialog.preview.copyConfig': 'Скопировать конфиг',
+  'dialog.preview.loadingAria': 'Загружаем SKILL.md с GitHub',
+  'dialog.preview.fallbackWithError':
+    'Не удалось загрузить оригинальный SKILL.md ({error}) — показан черновик из описания каталога.',
+  'dialog.preview.fallback':
+    'Не удалось загрузить оригинальный SKILL.md — показан черновик из описания каталога.',
+  'dialog.preview.originalLink': 'Оригинал SKILL.md на GitHub',
+  'dialog.preview.configNote':
+    'Фрагмент конфигурации для {target} с учётом введённых параметров. При установке Skillport добавит его в существующий файл, сохранив остальные настройки.',
+
+  'dialog.matrix.title': 'Агенты и установка',
+  'dialog.matrix.note':
+    'Ключевые агенты — сразу видно, работает ли расширение. Раскройте агента, чтобы посмотреть install-сниппет для него.',
+  'dialog.matrix.badgesAria': 'Совместимость с ключевыми агентами',
+  'dialog.matrix.works': 'работает',
+  'dialog.matrix.notSupported': 'не поддерживается',
+  'dialog.matrix.worksTitle': '{name}: работает',
+  'dialog.matrix.currentBadge': 'цель',
+  'dialog.matrix.makeCurrent': 'Сделать целью установки',
+  'dialog.matrix.currentHint': 'Сниппет для текущей цели',
+  'dialog.matrix.cannotInstall': 'В {name} это расширение установить нельзя.',
+
+  'dialog.remove.removing': 'Удаляем…',
+  'dialog.remove.armed': 'Нажмите ещё раз, чтобы удалить',
+  'dialog.remove.label': 'Удалить',
+} as const;

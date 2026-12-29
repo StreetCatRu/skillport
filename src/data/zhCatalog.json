@@ -1,0 +1,5056 @@
+{
+ "anthropic-frontend-design": {
+  "name": "前端设计",
+  "tagline": "为新界面塑造大胆的视觉风格：配色、排版与构图拒绝千篇一律的模板方案。",
+  "description": "Anthropic 官方技能（frontend-design）。帮助智能体设计富有表现力的界面：有意识地选择视觉方向，精心处理排版与色彩，避开一眼可辨的模板套路。",
+  "whatYouGet": [
+   "精心确立的视觉方向，而非模板化方案",
+   "与产品气质相符的排版、配色与构图",
+   "将现有界面打磨为协调统一的风格"
+  ],
+  "tags": [
+   "frontend-design",
+   "设计",
+   "UI",
+   "布局",
+   "排版"
+  ]
+ },
+ "anthropic-canvas-design": {
+  "name": "平面设计",
+  "tagline": "原创海报与静态图像，支持 PNG 和 PDF 格式，植根于深思熟虑的设计理念。",
+  "description": "Anthropic 官方技能（canvas-design）。先确立设计理念，再将其呈现为静态作品：海报、插画，或其他 PNG 或 PDF 格式的视觉作品。",
+  "whatYouGet": [
+   "PNG 和 PDF 格式的海报、传单与插画",
+   "先构思设计理念，再进行视觉呈现",
+   "运用网格、排版与色彩进行创作"
+  ],
+  "tags": [
+   "canvas-design",
+   "设计",
+   "图形",
+   "海报",
+   "PDF"
+  ]
+ },
+ "anthropic-algorithmic-art": {
+  "name": "生成艺术",
+  "tagline": "基于 p5.js 的生成图形：由代码驱动的艺术，具备可复现的随机种子与交互式参数。",
+  "description": "Anthropic 官方技能（algorithmic-art）。使用 p5.js 创作算法艺术作品：设定随机种子以确保可复现，通过交互面板开放参数，并帮助探索不同变体。",
+  "whatYouGet": [
+   "可复现随机种子、由代码驱动的 p5.js 艺术",
+   "通过交互式参数探索多种变体",
+   "可直接在浏览器中打开的成品"
+  ],
+  "tags": [
+   "algorithmic-art",
+   "p5.js",
+   "生成艺术",
+   "创意",
+   "代码"
+  ]
+ },
+ "anthropic-theme-factory": {
+  "name": "主题工厂",
+  "tagline": "十套即用主题（配色、字体、强调色），适用于幻灯片、文档、报告和 HTML 页面。",
+  "description": "Anthropic 官方技能（theme-factory）。内含十套精选设计主题：智能体会挑选契合任务的一套，为演示文稿、文档、报告与落地页应用统一风格。",
+  "whatYouGet": [
+   "10 套现成的配色方案与字体搭配",
+   "让幻灯片、文档和 HTML 保持统一风格",
+   "快速让作品更精致、更协调"
+  ],
+  "tags": [
+   "theme-factory",
+   "主题",
+   "样式",
+   "字体",
+   "色彩"
+  ]
+ },
+ "anthropic-web-artifacts-builder": {
+  "name": "Web 交互作品",
+  "tagline": "使用 React、Tailwind 和 shadcn/ui 构建复杂的交互式 HTML 作品——从构思到成品页面。",
+  "description": "Anthropic 官方技能（web-artifacts-builder）。使用 React、Tailwind CSS 和 shadcn/ui 构建多模块交互式 Web 作品，并提供项目初始化及打包为单个 HTML 文件的帮助。",
+  "whatYouGet": [
+   "多屏交互原型",
+   "无需手动配置即可使用 React + Tailwind + shadcn/ui",
+   "将作品打包为单个自包含的 HTML 文件"
+  ],
+  "tags": [
+   "web-artifacts-builder",
+   "React",
+   "Tailwind",
+   "原型",
+   "HTML"
+  ]
+ },
+ "anthropic-docx": {
+  "name": "Word 文档",
+  "tagline": "创建、读取和编辑 .docx 与 .dotx 文件：报告、信函，以及带目录和表格的模板。",
+  "description": "Anthropic 官方技能（docx），用于处理 Word 文档：使用 docx-js 创建文件、编辑现有文档、提取内容，以及处理图片、修订记录和批注。",
+  "whatYouGet": [
+   "创建和编辑 .docx 与 .dotx 文件",
+   "表格、图片、目录以及页眉与页脚",
+   "读取批注与修订记录并提取文本"
+  ],
+  "tags": [
+   "docx",
+   "Word",
+   "文档",
+   "办公"
+  ],
+  "dependencies": [
+   "Python 3（技能脚本）"
+  ]
+ },
+ "anthropic-pdf": {
+  "name": "PDF 文档",
+  "tagline": "提取文本和表格、合并与拆分 PDF、填写表单、添加水印，以及执行 OCR。",
+  "description": "Anthropic 官方技能（pdf），适用于各类 PDF 操作：读取并提取数据、合并与拆分文件、旋转页面、添加水印、加密、处理表单，以及对扫描件执行 OCR。",
+  "whatYouGet": [
+   "从 PDF 中提取文本和表格",
+   "合并、拆分、旋转页面及添加水印",
+   "填写表单、加密，以及对扫描件执行 OCR"
+  ],
+  "tags": [
+   "pdf",
+   "文档",
+   "OCR",
+   "表单"
+  ],
+  "dependencies": [
+   "Python 3（技能脚本）"
+  ]
+ },
+ "anthropic-pptx": {
+  "name": "PowerPoint 演示文稿",
+  "tagline": "创建和编辑 .pptx 演示文稿：幻灯片组、模板、演讲者备注与统一风格。",
+  "description": "Anthropic 官方技能（pptx），用于处理演示文稿：使用 pptxgenjs 制作新的幻灯片组、编辑现有文件与模板，以及读取幻灯片文本、备注和批注。",
+  "whatYouGet": [
+   "使用 pptxgenjs 制作幻灯片组",
+   "编辑现有演示文稿与模板",
+   "幻灯片文本、演讲者备注和批注"
+  ],
+  "tags": [
+   "pptx",
+   "PowerPoint",
+   "演示文稿",
+   "办公"
+  ],
+  "dependencies": [
+   "Python 3（技能脚本）"
+  ]
+ },
+ "anthropic-xlsx": {
+  "name": "Excel 电子表格",
+  "tagline": "处理 .xlsx 和 .csv 文件：公式、格式设置、图表，以及清洗和重构表格数据。",
+  "description": "Anthropic 官方技能（xlsx），用于处理电子表格：读取和编辑 .xlsx、.xlsm 与 .csv，通过 openpyxl 处理公式和格式，并通过 pandas 执行批量数据操作。",
+  "whatYouGet": [
+   "读取和编辑 .xlsx、.xlsm 与 .csv 文件",
+   "通过 openpyxl 处理公式、格式和图表",
+   "通过 pandas 执行批量数据操作"
+  ],
+  "tags": [
+   "xlsx",
+   "Excel",
+   "电子表格",
+   "CSV",
+   "办公"
+  ],
+  "dependencies": [
+   "Python 3（技能脚本）"
+  ]
+ },
+ "anthropic-doc-coauthoring": {
+  "name": "文档协作撰写",
+  "tagline": "撰写文档、规格说明和 RFC 的分步流程：梳理上下文、打磨结构，并以读者视角检验。",
+  "description": "Anthropic 官方技能（doc-coauthoring）。带你完成文档协作的三个阶段：收集上下文、完善结构，以及让全新读者试读检验。",
+  "whatYouGet": [
+   "收集上下文与文档需求",
+   "打磨结构与措辞",
+   "让全新读者试读并检验文本"
+  ],
+  "tags": [
+   "doc-coauthoring",
+   "文档",
+   "规格说明",
+   "RFC",
+   "写作"
+  ]
+ },
+ "anthropic-internal-comms": {
+  "name": "内部沟通",
+  "tagline": "帮助以统一的企业口吻撰写状态更新、简报、公告和摘要。",
+  "description": "Anthropic 官方技能（internal-comms）。提供内部沟通的模板与指导：状态更新、新闻摘要、公告和团队邮件。",
+  "whatYouGet": [
+   "状态更新与摘要的模板",
+   "统一简报的语气与结构",
+   "快速撰写公告和团队邮件"
+  ],
+  "tags": [
+   "internal-comms",
+   "沟通",
+   "简报",
+   "状态更新",
+   "写作"
+  ]
+ },
+ "anthropic-slack-gif-creator": {
+  "name": "Slack GIF",
+  "tagline": "针对 Slack 的大小与风格限制优化的动态 GIF。",
+  "description": "Anthropic 官方技能（slack-gif-creator）。帮助构思并制作适用于 Slack 的动态 GIF：兼顾大小与分辨率限制，提供动画创意，并附校验工具。",
+  "whatYouGet": [
+   "围绕 Slack 限制设计的动画",
+   "检查 GIF 大小与参数",
+   "表情符号 GIF 的创意与模板"
+  ],
+  "tags": [
+   "slack-gif-creator",
+   "GIF",
+   "Slack",
+   "动画",
+   "表情符号"
+  ]
+ },
+ "anthropic-skill-creator": {
+  "name": "技能创建器",
+  "tagline": "从零创建新技能、改进现有技能，并衡量其触发的可靠性。",
+  "description": "Anthropic 官方技能（skill-creator）。帮助设计新技能、编辑并优化现有技能、运行评估并对比结果，以及打磨描述以确保可靠触发。",
+  "whatYouGet": [
+   "从零设计新技能",
+   "改进 SKILL.md 的描述与结构",
+   "评估并比较技能效果"
+  ],
+  "tags": [
+   "skill-creator",
+   "技能",
+   "SKILL.md",
+   "元技能"
+  ]
+ },
+ "anthropic-mcp-builder": {
+  "name": "MCP 服务器开发",
+  "tagline": "使用 Python（FastMCP）或 TypeScript 设计和构建高质量的 MCP 服务器。",
+  "description": "Anthropic 官方技能（mcp-builder）。分步指导构建 MCP 服务器，为 LLM 提供便捷工具以对接外部 API 和服务。",
+  "whatYouGet": [
+   "设计 MCP 服务器工具",
+   "使用 Python（FastMCP）或 TypeScript 实现",
+   "关于描述、Schema 与测试的指导"
+  ],
+  "tags": [
+   "mcp-builder",
+   "MCP",
+   "API",
+   "Python",
+   "TypeScript"
+  ]
+ },
+ "anthropic-webapp-testing": {
+  "name": "Web 应用测试",
+  "tagline": "使用 Playwright 测试本地 Web 应用：测试场景、屏幕截图、UI 调试与浏览器日志。",
+  "description": "Anthropic 官方技能（webapp-testing），用于与本地 Web 应用交互：验证前端功能、调试 UI 行为、截取屏幕截图并查看浏览器日志。",
+  "whatYouGet": [
+   "本地 Web 应用的测试场景",
+   "屏幕截图与 UI 行为调试",
+   "通过 Playwright 查看浏览器日志"
+  ],
+  "tags": [
+   "webapp-testing",
+   "Playwright",
+   "测试",
+   "浏览器"
+  ]
+ },
+ "anthropic-claude-api": {
+  "name": "Claude API 参考",
+  "tagline": "紧跟最新变化的 Claude API 参考：模型、工具调用、提示缓存与智能体模式。",
+  "description": "Anthropic 官方技能（claude-api）。为智能体提供经过核实的 Claude API 知识：模型选择、工具调用、提示缓存、流式传输、批处理以及其他平台能力。",
+  "whatYouGet": [
+   "当前模型名称与调用参数",
+   "工具调用、提示缓存与流式传输",
+   "基于 Claude 构建智能体应用的模式"
+  ],
+  "tags": [
+   "claude-api",
+   "Claude",
+   "API",
+   "Anthropic",
+   "SDK"
+  ]
+ },
+ "vercel-web-design-guidelines": {
+  "name": "UI 审查",
+  "tagline": "对照 Web Interface Guidelines 审查 UI 代码：无障碍、UX、响应式与最佳实践。",
+  "description": "Vercel 技能（web-design-guidelines），用于对照 Web Interface Guidelines 检查界面：帮助在发布前发现无障碍、易用性和视觉层级方面的问题。",
+  "whatYouGet": [
+   "无障碍与键盘导航检查",
+   "UX、响应式与视觉层级审查",
+   "具体且可落地的 UI 代码反馈"
+  ],
+  "tags": [
+   "web-design-guidelines",
+   "UI",
+   "无障碍",
+   "UX",
+   "评审"
+  ]
+ },
+ "vercel-react-best-practices": {
+  "name": "React 与 Next.js 性能优化",
+  "tagline": "Vercel Engineering 的 70 条 React 与 Next.js 应用优化规则，按影响程度排序。",
+  "description": "Vercel 技能（vercel-react-best-practices），包含 8 个类别共 70 条 React 与 Next.js 性能规则。智能体在编写、评审和重构组件、加载数据以及处理打包产物时会应用这些规则。",
+  "whatYouGet": [
+   "8 个类别共 70 条规则，按对速度的影响排序",
+   "优化渲染、数据获取与打包产物",
+   "在编写、评审和重构时直接应用"
+  ],
+  "tags": [
+   "vercel-react-best-practices",
+   "React",
+   "Next.js",
+   "性能",
+   "前端"
+  ]
+ },
+ "vercel-composition-patterns": {
+  "name": "React 组件组合",
+  "tagline": "可扩展的 React 组件组合模式：用显式变体与插槽取代布尔标志。",
+  "description": "Vercel 技能（vercel-composition-patterns）。帮助重构臃肿的组件：用组合、插槽和显式变体取代布尔属性与条件逻辑。",
+  "whatYouGet": [
+   "重构依赖布尔标志的组件",
+   "显式变体、插槽与复合组件",
+   "耦合更低，维护更轻松"
+  ],
+  "tags": [
+   "vercel-composition-patterns",
+   "React",
+   "组件组合",
+   "重构",
+   "模式"
+  ]
+ },
+ "vercel-react-view-transitions": {
+  "name": "React 流畅过渡",
+  "tagline": "使用 View Transition API 实现导航与列表动画：ViewTransition、addTransitionType 与 CSS 伪元素。",
+  "description": "Vercel 技能（vercel-react-view-transitions）。讲解如何使用 React View Transitions 与 CSS View Transitions API，为页面、状态和列表之间打造原生质感的过渡动画。",
+  "whatYouGet": [
+   "ViewTransition 组件与 addTransitionType",
+   "页面与状态之间的过渡动画",
+   "处理 prefers-reduced-motion"
+  ],
+  "tags": [
+   "vercel-react-view-transitions",
+   "React",
+   "动画",
+   "View Transitions",
+   "CSS"
+  ]
+ },
+ "vercel-react-native-skills": {
+  "name": "React Native 与 Expo",
+  "tagline": "打造快速、稳定的移动应用：React Native 与 Expo 最佳实践。",
+  "description": "Vercel 技能（vercel-react-native-skills）。汇集使用 React Native 与 Expo 构建移动应用时的架构、导航、列表、动画和性能指导。",
+  "whatYouGet": [
+   "列表与渲染性能实践",
+   "导航、动画与平台集成",
+   "Expo 项目结构"
+  ],
+  "tags": [
+   "vercel-react-native-skills",
+   "React Native",
+   "Expo",
+   "移动端",
+   "性能"
+  ]
+ },
+ "vercel-deploy-to-vercel": {
+  "name": "部署到 Vercel",
+  "tagline": "将应用和网站部署到 Vercel：预览、生产、链接与结果验证。",
+  "description": "Vercel 技能（deploy-to-vercel）。引导智能体完成项目部署到 Vercel 的全过程：选择部署方式（CLI、Git、API）、创建预览与生产部署、检查状态并获取链接。",
+  "whatYouGet": [
+   "直接在对话中发起预览与生产部署",
+   "部署后校验状态与链接",
+   "项目配置建议"
+  ],
+  "tags": [
+   "deploy-to-vercel",
+   "Vercel",
+   "部署",
+   "预览",
+   "CI/CD"
+  ]
+ },
+ "vercel-cli-with-tokens": {
+  "name": "使用令牌的 Vercel CLI",
+  "tagline": "借助访问令牌通过 CLI 管理 Vercel 项目——无需交互式登录。",
+  "description": "Vercel 技能（vercel-cli-with-tokens）。帮助在以令牌而非交互式登录进行认证时使用 Vercel CLI：部署、环境变量、域名与日志。",
+  "whatYouGet": [
+   "无需交互式登录即可部署和管理项目",
+   "使用令牌、环境变量和域名",
+   "适用于 CI 与自动化的安全流程"
+  ],
+  "tags": [
+   "vercel-cli-with-tokens",
+   "Vercel",
+   "CLI",
+   "令牌",
+   "自动化"
+  ]
+ },
+ "vercel-optimize": {
+  "name": "Vercel 优化",
+  "tagline": "降低 Vercel 项目成本并提升速度：指标、配置与针对性改进。",
+  "description": "Vercel 技能（vercel-optimize）。收集 Vercel 项目的用量与性能指标，找出开销大、速度慢的环节，并给出配置与代码修改建议。",
+  "whatYouGet": [
+   "项目成本与指标分析",
+   "缓存与基础设施建议",
+   "面向 Next.js、SvelteKit、Nuxt 和 Astro 的优化"
+  ],
+  "tags": [
+   "vercel-optimize",
+   "Vercel",
+   "优化",
+   "成本",
+   "性能"
+  ]
+ },
+ "vercel-writing-guidelines": {
+  "name": "写作与文档编辑",
+  "tagline": "依据 Writing Guidelines 审校文档与文章：清晰度、语气与结构。",
+  "description": "Vercel 技能（writing-guidelines）。帮助审校文档、文章和界面文案：找出官腔套话、冗余虚词和前后不一致的语气，并给出修改建议。",
+  "whatYouGet": [
+   "按统一规则审校文本",
+   "围绕语气、清晰度与结构的修改",
+   "文档与界面文案检查"
+  ],
+  "tags": [
+   "writing-guidelines",
+   "编辑",
+   "文档",
+   "写作",
+   "风格"
+  ]
+ },
+ "vercel-find-skills": {
+  "name": "查找技能",
+  "tagline": "帮助智能体从开放的 Agent Skills 生态中查找并安装合适的技能。",
+  "description": "Vercel 技能（find-skills）。教会智能体在开放生态中搜索相关技能，并在用户询问是否有适合某项任务的能力时安装这些技能。",
+  "whatYouGet": [
+   "在开放生态中搜索技能",
+   "关于如何安装已找到技能的建议",
+   "回答“这项任务有对应的技能吗？”"
+  ],
+  "tags": [
+   "find-skills",
+   "搜索",
+   "安装",
+   "技能"
+  ]
+ },
+ "superpowers-brainstorming": {
+  "name": "头脑风暴",
+  "tagline": "把原始想法转化为达成共识的方案：动手前先提问、比较备选方案并形成规格说明。",
+  "description": "来自 Superpowers 方法论的技能（brainstorming）。帮助智能体在编写代码前弄清用户的真实需求：通过提问探索问题，并记录达成的共识。",
+  "whatYouGet": [
+   "澄清真实目标的问题",
+   "动手前比较不同备选方案",
+   "记录在案的共识与规格说明"
+  ],
+  "tags": [
+   "brainstorming",
+   "规划",
+   "需求",
+   "superpowers"
+  ]
+ },
+ "superpowers-writing-plans": {
+  "name": "实施规划",
+  "tagline": "在智能体动手写代码之前，将需求转化为分步骤的工作计划。",
+  "description": "源自 Superpowers 方法论（writing-plans）的技能。教智能体把规格说明拆解为清晰的步骤，并明确检查项、涉及文件和完成标准。",
+  "whatYouGet": [
+   "一份包含步骤与完成标准的工作计划",
+   "明确的依赖关系与检查点",
+   "为后续执行打下基础"
+  ],
+  "tags": [
+   "writing-plans",
+   "规划",
+   "计划",
+   "superpowers"
+  ]
+ },
+ "superpowers-executing-plans": {
+  "name": "执行计划",
+  "tagline": "在当前会话中严谨执行计划：按步骤推进，在检查和评审处暂停。",
+  "description": "Superpowers 技能（executing-plans）。规范就绪计划的执行顺序：按步骤依次推进，每完成一步验证结果，并记录偏离计划之处。",
+  "whatYouGet": [
+   "按顺序执行计划步骤",
+   "每个阶段完成后进行验证",
+   "跟踪与计划的偏差"
+  ],
+  "tags": [
+   "executing-plans",
+   "规划",
+   "执行",
+   "superpowers"
+  ]
+ },
+ "superpowers-subagent-driven-development": {
+  "name": "子智能体驱动开发",
+  "tagline": "用子智能体协调计划实施：任务隔离、评审和结果整合。",
+  "description": "Superpowers 技能（subagent-driven-development）。将计划中的独立任务分配给子智能体，提供必要上下文，随后验证并整合结果。",
+  "whatYouGet": [
+   "将任务分配给多个子智能体",
+   "隔离的上下文与明确的标准",
+   "审查并整合结果"
+  ],
+  "tags": [
+   "subagent-driven-development",
+   "子智能体",
+   "规划",
+   "superpowers"
+  ]
+ },
+ "superpowers-dispatching-parallel-agents": {
+  "name": "并行智能体",
+  "tagline": "当有两项或更多独立任务时，并行运行它们，而不是逐个串行处理。",
+  "description": "Superpowers 技能（dispatching-parallel-agents）。帮助识别相互独立的子任务并同时启动，避免混用上下文与状态。",
+  "whatYouGet": [
+   "识别独立的子任务",
+   "在不共享文件的情况下并发启动任务",
+   "收集并验证结果"
+  ],
+  "tags": [
+   "dispatching-parallel-agents",
+   "子智能体",
+   "并行",
+   "superpowers"
+  ]
+ },
+ "superpowers-systematic-debugging": {
+  "name": "系统化调试",
+  "tagline": "追查根因的纪律：先假设和验证，再修复——绝不只处理表面症状。",
+  "description": "源自 Superpowers 方法论（systematic-debugging）的技能。要求智能体在提出修复方案前先找到缺陷的根本原因，并用事实证实假设。",
+  "whatYouGet": [
+   "修复前先找到根本原因",
+   "用事实和日志验证假设",
+   "避免只处理表面症状"
+  ],
+  "tags": [
+   "systematic-debugging",
+   "调试",
+   "缺陷",
+   "superpowers"
+  ]
+ },
+ "superpowers-test-driven-development": {
+  "name": "测试驱动开发",
+  "tagline": "TDD 循环：先写一个会失败的测试，再编写最小实现并重构。",
+  "description": "源自 Superpowers 方法论（test-driven-development）的技能。提醒智能体恪守铁律：在编写并运行到失败的测试之前，不要编写实现代码。",
+  "whatYouGet": [
+   "红—绿—重构循环",
+   "没有失败的测试就不写代码",
+   "将测试作为行为规格说明"
+  ],
+  "tags": [
+   "test-driven-development",
+   "TDD",
+   "测试",
+   "superpowers"
+  ]
+ },
+ "superpowers-requesting-code-review": {
+  "name": "请求代码审查",
+  "tagline": "帮助准备审查请求：检查什么、关注什么，以及如何验证结果。",
+  "description": "Superpowers 技能（requesting-code-review）。说明在完成任务后或合并前如何正确发起审查请求：提供上下文、需求以及审查重点。",
+  "whatYouGet": [
+   "向审查者清晰描述改动内容",
+   "对照需求核对结果",
+   "列出需要重点留意之处"
+  ],
+  "tags": [
+   "requesting-code-review",
+   "审查",
+   "代码审查",
+   "superpowers"
+  ]
+ },
+ "superpowers-receiving-code-review": {
+  "name": "处理审查反馈",
+  "tagline": "如何回应代码审查意见：核实事实、理解要点，不要盲目认同。",
+  "description": "Superpowers 技能（receiving-code-review）。教智能体以严谨的技术态度对待反馈：有疑问就追问，先核实说法，然后再动手修改。",
+  "whatYouGet": [
+   "修改前先核实审查意见",
+   "用澄清式提问代替猜测",
+   "对有争议的反馈给出有理有据的回应"
+  ],
+  "tags": [
+   "receiving-code-review",
+   "审查",
+   "反馈",
+   "superpowers"
+  ]
+ },
+ "superpowers-verification-before-completion": {
+  "name": "完成前验证",
+  "tagline": "在运行检查并确认结果之前，绝不宣布工作完成。",
+  "description": "Superpowers 技能（verification-before-completion）。要求在说出“完成”“已修复”或“通过”之前，先运行验证命令并亲眼确认结果。",
+  "whatYouGet": [
+   "汇报前必须运行验证命令",
+   "对照原始需求进行核对",
+   "给出真实状态，而不是“应该能行”"
+  ],
+  "tags": [
+   "verification-before-completion",
+   "验证",
+   "测试",
+   "superpowers"
+  ]
+ },
+ "superpowers-using-git-worktrees": {
+  "name": "隔离的 Git 工作树",
+  "tagline": "为任务创建独立的工作树，让实验不会影响主工作目录。",
+  "description": "Superpowers 技能（using-git-worktrees）。帮助在开始开发功能前，通过 git worktree 或智能体的原生工具创建隔离的工作区。",
+  "whatYouGet": [
+   "为功能开发或实验准备独立的工作树",
+   "保持主目录整洁",
+   "完成后妥善清理"
+  ],
+  "tags": [
+   "using-git-worktrees",
+   "git",
+   "工作树",
+   "隔离",
+   "superpowers"
+  ]
+ },
+ "superpowers-finishing-a-development-branch": {
+  "name": "分支收尾",
+  "tagline": "工作完成且测试通过后该做什么：合并、发起 PR 或清理。",
+  "description": "Superpowers 技能（finishing-a-development-branch）。帮助将分支推进到收尾阶段：验证测试、选择集成方式，并干净利落地结束工作。",
+  "whatYouGet": [
+   "检查分支是否已具备合并条件",
+   "在合并、PR 与清理之间做出选择",
+   "干净利落地完成工作"
+  ],
+  "tags": [
+   "finishing-a-development-branch",
+   "git",
+   "分支",
+   "PR",
+   "superpowers"
+  ]
+ },
+ "superpowers-writing-skills": {
+  "name": "编写技能",
+  "tagline": "如何编写、编辑并测试 Agent Skills，让它们可靠触发。",
+  "description": "Superpowers 技能（writing-skills）。打造高质量技能的指南：SKILL.md 的结构、措辞、测试与发布前检查。",
+  "whatYouGet": [
+   "SKILL.md 的结构与风格",
+   "测试技能触发",
+   "发布前检查清单"
+  ],
+  "tags": [
+   "writing-skills",
+   "技能",
+   "SKILL.md",
+   "元技能",
+   "superpowers"
+  ]
+ },
+ "mattpocock-grilling": {
+  "name": "想法压力测试",
+  "tagline": "针对你的计划或决策进行一场犀利的访谈：以问题树展开，并给出推荐答案。",
+  "description": "Matt Pocock 技能（grilling）。围绕计划、决策或想法向你提问，直到双方完全理解彼此：在决策树的“前沿”进行多轮提问，每个问题都附有推荐答案。",
+  "whatYouGet": [
+   "围绕计划或决策的多轮犀利提问",
+   "每个问题都提供推荐答案",
+   "开始工作前达成充分共识"
+  ],
+  "tags": [
+   "grilling",
+   "grill-me",
+   "规划",
+   "提问",
+   "审查"
+  ]
+ },
+ "mattpocock-code-review": {
+  "name": "标准与规格代码审查",
+  "tagline": "从固定起点出发，从两个维度审查改动：是否符合仓库标准与规格说明。",
+  "description": "Matt Pocock 技能（code-review）。查看自指定提交、分支或标签以来的改动，并从两方面检查：仓库编码标准，以及与任务的一致性。",
+  "whatYouGet": [
+   "同时对照标准与规格说明进行审查",
+   "以提交、分支或标签为固定起点",
+   "结构化的反馈"
+  ],
+  "tags": [
+   "code-review",
+   "审查",
+   "标准",
+   "规格说明"
+  ]
+ },
+ "mattpocock-diagnosing-bugs": {
+  "name": "疑难缺陷诊断",
+  "tagline": "针对疑难缺陷和性能回归的诊断循环：提出假设、观察现象、逐步缩小排查范围。",
+  "description": "Matt Pocock 技能（diagnosing-bugs）。针对疑难错误、异常和性能变慢运行诊断循环：从复现问题一直到确认根本原因。",
+  "whatYouGet": [
+   "复现问题并缩小排查范围",
+   "可验证的假设，而非凭空猜测",
+   "排查性能回归"
+  ],
+  "tags": [
+   "diagnosing-bugs",
+   "调试",
+   "缺陷",
+   "性能"
+  ]
+ },
+ "mattpocock-codebase-design": {
+  "name": "模块设计",
+  "tagline": "设计“深”模块的词汇与技巧：接口、接缝和边界。",
+  "description": "Matt Pocock 技能（codebase-design）。帮助设计和改进模块接口：接缝画在哪里、如何隐藏复杂度，以及如何让代码易于修改。",
+  "whatYouGet": [
+   "设计深模块",
+   "为各部分选择边界与接缝",
+   "改进现有接口"
+  ],
+  "tags": [
+   "codebase-design",
+   "架构",
+   "模块",
+   "接口"
+  ]
+ },
+ "mattpocock-domain-modeling": {
+  "name": "领域建模与术语表",
+  "tagline": "项目术语、GLOSSARY.md 与 ADR：团队与智能体共用的统一语言。",
+  "description": "Matt Pocock 技能（domain-modeling）。帮助构建项目的领域模型：打磨术语、维护术语表，并用 ADR 记录架构决策。",
+  "whatYouGet": [
+   "一份共享的项目术语表",
+   "记录架构决策（ADR）",
+   "厘清领域语言"
+  ],
+  "tags": [
+   "domain-modeling",
+   "DDD",
+   "术语表",
+   "ADR"
+  ]
+ },
+ "mattpocock-improve-codebase-architecture": {
+  "name": "改进代码库架构",
+  "tagline": "扫描代码库，寻找可以深化模块的机会，并生成一份 HTML 报告。",
+  "description": "Matt Pocock 技能（improve-codebase-architecture）。寻找架构可以简化和深化的地方，以可视化 HTML 报告呈现发现，并帮助推进选定的方向。",
+  "whatYouGet": [
+   "发现深化模块的机会",
+   "以可视化 HTML 报告呈现发现",
+   "落实选定的方向"
+  ],
+  "tags": [
+   "improve-codebase-architecture",
+   "架构",
+   "重构",
+   "HTML 报告"
+  ]
+ },
+ "mattpocock-prototype": {
+  "name": "快速原型",
+  "tagline": "在正式实现之前，用一次性原型验证状态模型或界面手感。",
+  "description": "Matt Pocock 技能（prototype）。帮助搭建用完即弃的原型，用来回答关于逻辑或 UI 的特定问题，而不会变成生产代码。",
+  "whatYouGet": [
+   "用于验证特定想法的原型",
+   "快速验证状态模型或 UI",
+   "边界清晰：回答完问题即可丢弃"
+  ],
+  "tags": [
+   "prototype",
+   "原型设计",
+   "研究",
+   "UI"
+  ]
+ },
+ "mattpocock-tdd": {
+  "name": "TDD：红—绿—重构",
+  "tagline": "Matt Pocock 风格的测试驱动开发：先写失败的测试，再做最小实现并重构。",
+  "description": "Matt Pocock 技能（tdd）。带领智能体走完测试驱动开发循环（包括集成测试），并防止在测试失败之前编写实现代码。",
+  "whatYouGet": [
+   "红—绿—重构循环",
+   "针对新功能与缺陷修复的集成测试",
+   "满足测试所需的最小实现"
+  ],
+  "tags": [
+   "tdd",
+   "测试",
+   "red-green-refactor"
+  ]
+ },
+ "mattpocock-to-spec": {
+  "name": "对话 → 规格说明",
+  "tagline": "将已有对话综合整理成规格说明，并发布到问题跟踪器。",
+  "description": "Matt Pocock 的技能（to-spec）。无需重新访谈，直接把讨论整理成结构化规格说明，并发布到已配置的问题跟踪器。",
+  "whatYouGet": [
+   "根据当前对话生成的规格说明",
+   "发布到问题跟踪器",
+   "不问多余的问题——只做综合整理"
+  ],
+  "tags": [
+   "to-spec",
+   "规格说明",
+   "问题跟踪器"
+  ]
+ },
+ "mattpocock-to-tickets": {
+  "name": "工单拆解",
+  "tagline": "把计划或规格说明拆解为带有明确依赖关系的小型工单。",
+  "description": "Matt Pocock 的技能（to-tickets）。把计划或规格说明转化为一组带阻塞依赖的小型曳光弹任务，并发布到跟踪器。",
+  "whatYouGet": [
+   "小而独立的工单",
+   "明确的阻塞依赖关系",
+   "发布到已配置的跟踪器"
+  ],
+  "tags": [
+   "to-tickets",
+   "工单",
+   "拆解",
+   "规划"
+  ]
+ },
+ "mattpocock-implement-spec": {
+  "name": "规格实现",
+  "tagline": "按照计划，用代码实现规格说明及其工单。",
+  "description": "Matt Pocock 的技能（implement-spec）。落实 to-spec 与 to-tickets 的成果：领取工单、编写代码并跟踪进度。",
+  "whatYouGet": [
+   "按工单逐项稳定推进实现",
+   "以规格说明和计划为依据",
+   "进度跟踪"
+  ],
+  "tags": [
+   "implement-spec",
+   "实现",
+   "规格说明"
+  ]
+ },
+ "mattpocock-pr": {
+  "name": "PR 描述",
+  "tagline": "帮助写出清晰的 PR 描述：为什么改、改了什么，以及审查者该重点看哪里。",
+  "description": "Matt Pocock 的技能（pr）。根据分支改动起草拉取请求描述：背景、要点，以及审查者关心的细节。",
+  "whatYouGet": [
+   "结构化的 PR 描述",
+   "改动的背景与理由",
+   "给审查者的提示"
+  ],
+  "tags": [
+   "pr",
+   "拉取请求",
+   "描述"
+  ]
+ },
+ "mattpocock-research": {
+  "name": "一手资料调研",
+  "tagline": "利用可靠的一手资料调研问题，并将结论保存为仓库中的 Markdown 文件。",
+  "description": "Matt Pocock 的技能（research）。利用文档、规格说明及其他可信来源开展调研，并将结果记录在项目文件中。",
+  "whatYouGet": [
+   "对照一手资料核实事实",
+   "记录调研结论的 Markdown 文件",
+   "所引用来源的链接"
+  ],
+  "tags": [
+   "research",
+   "调查",
+   "文档"
+  ]
+ },
+ "mattpocock-handoff": {
+  "name": "智能体交接",
+  "tagline": "将当前对话压缩成一份交接文档，以便另一个智能体接手工作。",
+  "description": "Matt Pocock 的技能（handoff）。把关键决策、工作状态和后续步骤浓缩成一份简洁文档，用于移交给另一个智能体或会话。",
+  "whatYouGet": [
+   "当前工作的简要总结",
+   "决策、待定问题与后续步骤",
+   "可直接用于新会话的现成文档"
+  ],
+  "tags": [
+   "handoff",
+   "上下文",
+   "交接",
+   "会话"
+  ]
+ },
+ "mattpocock-writing-for-agents": {
+  "name": "面向智能体写作",
+  "tagline": "如何编写 SKILL.md、AGENTS.md 和 CLAUDE.md，让智能体一次就能理解到位。",
+  "description": "Matt Pocock 的技能（writing-for-agents）。教你如何为智能体编写指令——技能、AGENTS.md 和 CLAUDE.md——做到简洁、无歧义且可验证。",
+  "whatYouGet": [
+   "编写智能体指令的规则",
+   "编辑 AGENTS.md 和 CLAUDE.md",
+   "创建并改进技能"
+  ],
+  "tags": [
+   "writing-for-agents",
+   "AGENTS.md",
+   "CLAUDE.md",
+   "技能"
+  ]
+ },
+ "mattpocock-grill-with-docs": {
+  "name": "基于文档的计划压力测试",
+  "tagline": "围绕计划展开的犀利提问环节，以项目现有的领域模型、术语表和已做出的决策为依据。",
+  "description": "Matt Pocock 的技能（grill-with-docs）。对照现有领域模型和文档对计划进行全面检验：打磨术语与边界，并随着决策的做出同步更新 CONTEXT.md 和 ADR。",
+  "whatYouGet": [
+   "揭示计划漏洞的问题",
+   "厘清领域术语与边界",
+   "随着讨论推进，同步更新 CONTEXT.md 和 ADR"
+  ],
+  "tags": [
+   "grill-with-docs",
+   "规划",
+   "文档",
+   "ADR",
+   "计划评审"
+  ]
+ },
+ "mattpocock-implement": {
+  "name": "计划驱动实现",
+  "tagline": "把商定的计划或规格说明转化为代码，对照完成定义逐项检查并逐个关闭任务。",
+  "description": "Matt Pocock 的技能（implement）。拿过准备好的计划或规格说明逐步实现：修改代码、运行检查与测试，并标记验收标准已完成，同时不偏离商定的范围。",
+  "whatYouGet": [
+   "按步骤实现商定的计划",
+   "每个阶段结束后进行检查与测试",
+   "对照完成定义进行验证"
+  ],
+  "tags": [
+   "implement",
+   "实现",
+   "计划",
+   "代码",
+   "工作流"
+  ]
+ },
+ "mattpocock-retro": {
+  "name": "会话复盘",
+  "tagline": "复盘过去的会话或任务：哪些做法有效、智能体卡在哪里，以及下次如何改进。",
+  "description": "Matt Pocock 的技能（retro）。帮助对工作开展复盘：记录做得好的与不足之处，发现反复出现的错误和流程摩擦，并将复盘结论转化为面向后续任务的具体改进。",
+  "whatYouGet": [
+   "梳理做对与做错的决策",
+   "找出反复出现的摩擦点",
+   "面向下次的具体改进"
+  ],
+  "tags": [
+   "复盘",
+   "回顾",
+   "反思",
+   "流程",
+   "改进"
+  ]
+ },
+ "mattpocock-triage": {
+  "name": "任务与 Issue 分诊",
+  "tagline": "帮助梳理新收到的 Issue：厘清问题、评估重要程度，并决定下一步如何处理。",
+  "description": "Matt Pocock 的技能（triage）。整理新收到的任务与 Issue：补齐缺失的上下文、复现问题、确定优先级，并给出下一步建议（修复、澄清、暂缓或关闭）。",
+  "whatYouGet": [
+   "结构化的 Issue 拆解",
+   "重要性与紧急程度评估",
+   "明确的下一步决策"
+  ],
+  "tags": [
+   "分诊",
+   "Issue 分诊",
+   "Issue",
+   "优先级",
+   "支持"
+  ]
+ },
+ "mattpocock-wayfinder": {
+  "name": "通往目标的路线图",
+  "tagline": "将庞大而充满不确定性的目标拆解为清晰的阶段与决策点。",
+  "description": "Matt Pocock 的技能（wayfinder）。适用于目标遥远、路径不明的情形：帮助规划各阶段，识别未知项与依赖关系，选定第一步，并明确路线中需要重新审视的环节。",
+  "whatYouGet": [
+   "从现状到目标的路线",
+   "识别未知项与依赖关系",
+   "切实可行的起步步骤与检查点"
+  ],
+  "tags": [
+   "寻路",
+   "规划",
+   "策略",
+   "拆解",
+   "路线图"
+  ]
+ },
+ "openai-gh-fix-ci": {
+  "name": "修复 GitHub Actions 中的 CI",
+  "tagline": "分析 GitHub Actions 中失败的 PR 检查，定位根本原因并提出修复方案。",
+  "description": "OpenAI 的技能（gh-fix-ci）。通过 gh CLI 查看失败的 PR 检查、阅读日志、拟定修复计划，并在确认后实施修改。",
+  "whatYouGet": [
+   "分析失败的 PR 检查",
+   "通过 gh 读取 GitHub Actions 日志",
+   "修复计划与确认后的修复实施"
+  ],
+  "tags": [
+   "gh-fix-ci",
+   "GitHub Actions",
+   "CI",
+   "gh"
+  ]
+ },
+ "openai-gh-address-comments": {
+  "name": "处理评审意见",
+  "tagline": "使用 gh CLI 处理 GitHub PR 上的评论与反馈。",
+  "description": "OpenAI 的技能（gh-address-comments）。帮助逐条处理处于打开状态的 PR 中的评审评论与 Issue 评论：检查 gh 认证状态、阅读反馈并落实修改。",
+  "whatYouGet": [
+   "收集当前 PR 的评审评论",
+   "检查 gh CLI 认证状态",
+   "根据反馈落实修改"
+  ],
+  "tags": [
+   "gh-address-comments",
+   "GitHub",
+   "PR",
+   "代码审查"
+  ]
+ },
+ "openai-yeet": {
+  "name": "一条命令完成提交、推送与 PR",
+  "tagline": "快捷流程：通过 GitHub CLI 暂存、提交、推送并创建 PR。",
+  "description": "OpenAI 的技能（yeet）。当用户明确要求通过 gh CLI 一步完成提交、推送并创建 PR 时触发。",
+  "whatYouGet": [
+   "处理提交与推送",
+   "通过 gh 创建 PR",
+   "无需手动输入命令的一站式顺畅流程"
+  ],
+  "tags": [
+   "yeet",
+   "git",
+   "提交",
+   "推送",
+   "PR"
+  ]
+ },
+ "openai-security-best-practices": {
+  "name": "代码安全审计",
+  "tagline": "结合语言与框架的安全审查：常见漏洞及其修复方法。",
+  "description": "OpenAI 的技能（security-best-practices）。对照特定语言与框架的安全最佳实践检查代码，并提出改进建议。",
+  "whatYouGet": [
+   "针对你的技术栈的漏洞检查清单",
+   "针对具体文件的审查说明",
+   "修复建议"
+  ],
+  "tags": [
+   "security-best-practices",
+   "安全",
+   "审计",
+   "代码审查"
+  ]
+ },
+ "openai-security-threat-model": {
+  "name": "威胁建模",
+  "tagline": "为仓库构建威胁模型：信任边界、资产、攻击场景与缓解措施。",
+  "description": "OpenAI 的技能（security-threat-model）。基于仓库的代码与架构，描述信任边界、资产、攻击者能力与攻击路径，并以 Markdown 输出结果。",
+  "whatYouGet": [
+   "信任边界与系统资产",
+   "攻击场景与防御措施",
+   "可直接使用的 Markdown 威胁模型文档"
+  ],
+  "tags": [
+   "security-threat-model",
+   "安全",
+   "威胁",
+   "架构"
+  ]
+ },
+ "openai-jupyter-notebook": {
+  "name": "Jupyter 笔记本",
+  "tagline": "创建和编辑 .ipynb 文件，用于实验、研究与教学材料。",
+  "description": "OpenAI 的技能（jupyter-notebook）。借助现成模板，帮助创建、编辑和运行用于实验与教程的 Jupyter 笔记本。",
+  "whatYouGet": [
+   "基于模板新建笔记本",
+   "编辑现有 .ipynb 文件",
+   "实验与教程的结构框架"
+  ],
+  "tags": [
+   "jupyter-notebook",
+   "Jupyter",
+   "Python",
+   "数据"
+  ],
+  "dependencies": [
+   "Jupyter Notebook"
+  ]
+ },
+ "openai-speech": {
+  "name": "文本转语音",
+  "tagline": "通过 OpenAI Audio API 将文本转为语音：旁白解说、无障碍语音提示与批量生成。",
+  "description": "OpenAI 的技能（speech）。借助 OpenAI Audio API 与内置 CLI 将文本转为音频：支持选择音色、格式以及批量生成配音。",
+  "whatYouGet": [
+   "通过 OpenAI Audio API 实现文本转语音",
+   "可选音色、语速与格式",
+   "批量生成音频文件"
+  ],
+  "tags": [
+   "语音",
+   "TTS",
+   "音频",
+   "配音"
+  ],
+  "dependencies": [
+   "OpenAI API 密钥"
+  ]
+ },
+ "openai-transcribe": {
+  "name": "音频转录",
+  "tagline": "将音频和视频转为文本，可选说话人分离并提供说话人提示。",
+  "description": "OpenAI 的技能（transcribe）。转写会议、访谈与视频的录音，可区分不同说话人，并支持提供参与者姓名提示。",
+  "whatYouGet": [
+   "从音频和视频中提取文本",
+   "说话人分离与说话人提示",
+   "访谈与会议的文字记录"
+  ],
+  "tags": [
+   "转写",
+   "转录",
+   "音频",
+   "说话人"
+  ],
+  "dependencies": [
+   "OpenAI API 密钥"
+  ]
+ },
+ "openai-cli-creator": {
+  "name": "从 API 构建 CLI",
+  "tagline": "基于 OpenAPI 规范、curl 示例、SDK 或 Web 应用，构建实用的命令行工具。",
+  "description": "OpenAI 的技能（cli-creator）。帮助智能体依据文档、OpenAPI 与现有脚本，为 API 或服务设计并构建可组合的 CLI。",
+  "whatYouGet": [
+   "命令与参数设计",
+   "根据 OpenAPI 或 curl 生成 CLI",
+   "对现有 API 或脚本的封装"
+  ],
+  "tags": [
+   "cli-creator",
+   "CLI",
+   "OpenAPI",
+   "API"
+  ]
+ },
+ "openai-winui-app": {
+  "name": "WinUI 3 应用",
+  "tagline": "使用 C# 搭配 WinUI 3 与 Windows App SDK 构建现代 Windows 桌面应用。",
+  "description": "OpenAI 的技能（winui-app）。帮助创建并演进 WinUI 3 应用：项目模板、WinUI Gallery 模式、Windows App SDK 与 Community Toolkit。",
+  "whatYouGet": [
+   "用 C# 创建 WinUI 3 项目",
+   "源自 WinUI Gallery 的 UI 模式",
+   "使用 Windows App SDK 与 Community Toolkit"
+  ],
+  "tags": [
+   "winui-app",
+   "WinUI 3",
+   "C#",
+   "Windows"
+  ],
+  "dependencies": [
+   "Windows 10/11 与 Visual Studio"
+  ]
+ },
+ "openai-aspnet-core": {
+  "name": "ASP.NET Core",
+  "tagline": "遵循最新官方指南，在 ASP.NET Core 上构建 Web 应用。",
+  "description": "OpenAI 的技能（aspnet-core）。帮助编写与审查 ASP.NET Core 应用：Blazor、Razor Pages、MVC、Minimal API、控制器与 Web API。",
+  "whatYouGet": [
+   "Blazor、Razor Pages、MVC 与 Minimal API",
+   "Web 应用架构与审查",
+   "最新的 .NET 官方指南"
+  ],
+  "tags": [
+   "aspnet-core",
+   "ASP.NET Core",
+   "C#",
+   ".NET"
+  ],
+  "dependencies": [
+   ".NET SDK 8+"
+  ]
+ },
+ "openai-openai-docs": {
+  "name": "OpenAI 文档",
+  "tagline": "关于 OpenAI 产品、API 与 Codex 的最新解答，并附官方文档链接。",
+  "description": "OpenAI 的技能（openai-docs）。帮助智能体依据最新的官方文档回答有关 OpenAI 平台与 Codex 的问题，并注明来源。",
+  "whatYouGet": [
+   "OpenAI API 与模型的最新信息",
+   "关于 Codex 及其能力的解答",
+   "官方文档链接"
+  ],
+  "tags": [
+   "openai-docs",
+   "OpenAI",
+   "文档",
+   "API"
+  ]
+ },
+ "openai-playwright": {
+  "name": "浏览器自动化",
+  "tagline": "借助 Playwright CLI 在终端中自动化操作真实浏览器：页面导航、表单填写、屏幕截图。",
+  "description": "OpenAI 的技能（playwright）。通过 playwright-cli 或内置封装控制浏览器：页面导航、表单填写、截图、数据提取与 UI 流程调试。",
+  "whatYouGet": [
+   "在真实浏览器中导航并执行场景",
+   "截图与数据提取",
+   "调试 UI 流程"
+  ],
+  "tags": [
+   "playwright",
+   "Playwright",
+   "浏览器",
+   "自动化",
+   "测试"
+  ]
+ },
+ "openai-chatgpt-apps": {
+  "name": "ChatGPT 应用",
+  "tagline": "构建带交互式界面、MCP 服务器与小组件的 ChatGPT 应用，并在本地测试后发布。",
+  "description": "OpenAI 的技能（chatgpt-apps）。帮助构建 ChatGPT 应用：带工具的 MCP 服务器、交互式 UI 与小组件、本地运行测试，以及准备将应用上传至 ChatGPT。",
+  "whatYouGet": [
+   "带 MCP 服务器的 ChatGPT 应用脚手架",
+   "交互式 UI 与小组件",
+   "发布前的本地测试"
+  ],
+  "tags": [
+   "chatgpt-apps",
+   "ChatGPT",
+   "Apps SDK",
+   "MCP",
+   "OpenAI"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "openai-figma-implement-design": {
+  "name": "Figma 设计稿转代码",
+  "tagline": "将选定的 Figma 设计稿逐像素转换为生产级代码：设计令牌、布局、组件与视觉验收。",
+  "description": "OpenAI 的技能（figma-implement-design）。通过 Figma MCP 获取设计上下文，解析图层树、变量与样式，在项目代码中实现界面，并对照设计稿核对结果。",
+  "whatYouGet": [
+   "将 Figma 设计稿像素级精准还原为代码",
+   "运用设计令牌、变量与组件",
+   "对完成后的界面进行视觉核对"
+  ],
+  "tags": [
+   "figma-implement-design",
+   "Figma",
+   "布局",
+   "设计",
+   "MCP"
+  ]
+ },
+ "openai-linear": {
+  "name": "Linear：Issue 与项目",
+  "tagline": "通过 MCP 在 Linear 中管理工作：项目、Issue、状态、评论与周期。",
+  "description": "OpenAI 的技能（linear）。帮助智能体通过 MCP 服务器使用 Linear：搜索和创建 Issue、将其归入项目与周期、更新状态、发表评论并汇总工作摘要。",
+  "whatYouGet": [
+   "搜索、创建和更新 Issue",
+   "项目、周期与状态",
+   "评论与工作摘要"
+  ],
+  "tags": [
+   "linear",
+   "Linear",
+   "Issue",
+   "项目",
+   "MCP"
+  ]
+ },
+ "openai-notion-knowledge-capture": {
+  "name": "在 Notion 中沉淀知识",
+  "tagline": "将讨论、调研与决策转化为结构化的 Notion 知识库页面。",
+  "description": "OpenAI 的技能（notion-knowledge-capture）。帮助将聊天成果、调研与决策保存到 Notion：选择合适的数据库、将信息映射到属性，并规范页面格式，方便日后查找。",
+  "whatYouGet": [
+   "Notion 数据库中的结构化条目",
+   "将决策与发现从聊天记录中整理出来",
+   "统一的知识库页面格式"
+  ],
+  "tags": [
+   "notion-knowledge-capture",
+   "Notion",
+   "知识库",
+   "笔记",
+   "MCP"
+  ]
+ },
+ "openai-notion-spec-to-implementation": {
+  "name": "Notion 规格说明转代码",
+  "tagline": "在 Notion 中找到规格说明，将需求拆分为任务，并在实现过程中跟踪进度。",
+  "description": "OpenAI 的技能（notion-spec-to-implementation）。通过 MCP 读取 Notion 中的规格说明或 PRD，制定实施计划、创建任务，并逐步将需求转化为代码，同时跟踪进度。",
+  "whatYouGet": [
+   "从 Notion 读取规格说明与需求",
+   "实施计划与任务拆解",
+   "分步执行并跟踪进度"
+  ],
+  "tags": [
+   "notion-spec-to-implementation",
+   "Notion",
+   "规格说明",
+   "PRD",
+   "实现"
+  ]
+ },
+ "openai-sentry": {
+  "name": "Sentry：错误分诊",
+  "tagline": "通过 CLI 读取 Sentry 中的错误与追踪数据，定位根本原因并提出修复方案。",
+  "description": "OpenAI 的技能（sentry）。使用 Sentry CLI 获取近期错误，分析堆栈跟踪、标签与出现频率，帮助精准定位并修复代码中的问题。",
+  "whatYouGet": [
+   "Sentry 中的近期错误列表",
+   "堆栈跟踪与上下文分析",
+   "精准定位并修复根本原因"
+  ],
+  "tags": [
+   "sentry",
+   "Sentry",
+   "错误",
+   "监控",
+   "CLI"
+  ],
+  "dependencies": [
+   "Sentry CLI 与 Sentry 账号"
+  ]
+ },
+ "openai-vercel-deploy": {
+  "name": "部署到 Vercel",
+  "tagline": "将应用或网站部署到 Vercel，并返回预览链接。",
+  "description": "OpenAI 的技能（vercel-deploy）。将当前文件夹中的项目部署到 Vercel，跟踪构建状态，并返回线上或预览 URL 以便验证。",
+  "whatYouGet": [
+   "将项目部署到 Vercel",
+   "跟踪构建状态",
+   "用于验证的预览链接"
+  ],
+  "tags": [
+   "vercel-deploy",
+   "Vercel",
+   "部署",
+   "预览",
+   "托管"
+  ],
+  "dependencies": [
+   "Vercel CLI 与 Vercel 账号"
+  ]
+ },
+ "openai-security-ownership-map": {
+  "name": "代码归属与风险图谱",
+  "tagline": "分析 git 历史，梳理文件归属、bus factor 与敏感代码区域。",
+  "description": "OpenAI 的技能（security-ownership-map）。分析仓库历史，展示各文件分别由谁负责、bus factor 风险集中在何处，以及哪些敏感代码区域仅依赖一人。",
+  "whatYouGet": [
+   "文件与模块归属图谱",
+   "bus factor 与风险区域评估",
+   "识别缺乏备份人选的敏感代码"
+  ],
+  "tags": [
+   "security-ownership-map",
+   "git",
+   "代码归属",
+   "bus-factor",
+   "安全"
+  ]
+ },
+ "remotion-best-practices": {
+  "name": "用 React 制作视频",
+  "tagline": "用于以编程方式制作视频的 Remotion 技能：项目搭建、画面布局、动画、元素、地图与渲染。",
+  "description": "Remotion 官方技能（remotion-best-practices）——用 React 制作视频的导航入口：新建项目、编排合成、动画、媒体、地图与渲染。",
+  "whatYouGet": [
+   "Remotion 全主题导航",
+   "项目搭建、布局与动画",
+   "渲染、媒体、地图与交互"
+  ],
+  "tags": [
+   "remotion-best-practices",
+   "Remotion",
+   "React",
+   "视频",
+   "动画"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-create": {
+  "name": "新建 Remotion 项目",
+  "tagline": "创建新的 Remotion 视频项目，搭好结构与合成。",
+  "description": "Remotion 技能（remotion-create）。帮助在 React 中启动新的视频项目：初始化、合成结构与首批画面。",
+  "whatYouGet": [
+   "初始化新的 Remotion 项目",
+   "合成结构",
+   "用 React 制作视频的上手入门"
+  ],
+  "tags": [
+   "remotion-create",
+   "Remotion",
+   "视频",
+   "React"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-render": {
+  "name": "视频渲染",
+  "tagline": "将 Remotion 合成导出为视频、音频或单帧画面。",
+  "description": "Remotion 技能（remotion-render）。讲解如何从 Remotion 合成渲染视频、音频或图像，包括通过 CLI 与云端渲染。",
+  "whatYouGet": [
+   "渲染为 MP4、音频或单帧画面",
+   "渲染命令与参数",
+   "画质与格式实用建议"
+  ],
+  "tags": [
+   "remotion-render",
+   "Remotion",
+   "渲染",
+   "导出"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-captions": {
+  "name": "视频字幕",
+  "tagline": "在 Remotion 视频中添加并设置字幕样式。",
+  "description": "Remotion 技能（remotion-captions）。帮助在 Remotion 合成中添加、同步并设置字幕与说明文字的样式。",
+  "whatYouGet": [
+   "添加字幕",
+   "样式与时间控制",
+   "现成的标题组件"
+  ],
+  "tags": [
+   "remotion-captions",
+   "Remotion",
+   "字幕",
+   "视频"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-maps": {
+  "name": "视频中的地图",
+  "tagline": "在 Remotion 中制作地图视频：路线、标记、地理数据与 3D 飞越效果。",
+  "description": "Remotion 技能（remotion-maps）。帮助制作带地图的视频：静态地图、动态路线与标记，以及 Mapbox、MapLibre 与 GeoJSON。",
+  "whatYouGet": [
+   "静态与动态地图",
+   "路线、标记与地理数据",
+   "集成 Mapbox 与 MapLibre"
+  ],
+  "tags": [
+   "remotion-maps",
+   "Remotion",
+   "地图",
+   "地理数据"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-markup": {
+  "name": "Remotion 中的文本、形状与测量",
+  "tagline": "Remotion 中的视频布局：文本、形状、渐变、尺寸、定位与响应式布局。",
+  "description": "Remotion 技能（remotion-markup）。帮助你构建合成的视觉布局：标题与文本、形状、渐变、精确的尺寸与定位、文本测量，以及适配不同的画幅格式。",
+  "whatYouGet": [
+   "画面中的文本、形状与渐变",
+   "精确的尺寸与定位",
+   "让布局适配不同视频格式"
+  ],
+  "tags": [
+   "remotion-markup",
+   "Remotion",
+   "文本",
+   "布局",
+   "视频"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-interactivity": {
+  "name": "Remotion 中的交互性",
+  "tagline": "交互式 Remotion 合成：input props、Studio 控件与播放器行为。",
+  "description": "Remotion 技能（remotion-interactivity）。帮助你让合成具备交互性：通过 input props 传递参数、在 Remotion Studio 中配置参数、处理事件，以及使用内置播放器的功能。",
+  "whatYouGet": [
+   "通过 input props 配置合成参数",
+   "在 Remotion Studio 中配置属性",
+   "播放器中的交互行为"
+  ],
+  "tags": [
+   "remotion-interactivity",
+   "Remotion",
+   "交互性",
+   "props",
+   "Studio"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-multimedia": {
+  "name": "Remotion 中的视频、音频与图像",
+  "tagline": "在 Remotion 中处理媒体：视频与音频、图像、剪辑、音量、速度与同步。",
+  "description": "Remotion 技能（remotion-multimedia）。帮助你在 Remotion 合成中编辑媒体：插入视频和音频、裁剪与序列、音量与速度控制、图像以及轨道同步。",
+  "whatYouGet": [
+   "在 Remotion 中剪辑视频与音频",
+   "裁剪、速度与音量",
+   "同步轨道与图像"
+  ],
+  "tags": [
+   "remotion-multimedia",
+   "Remotion",
+   "视频",
+   "音频",
+   "剪辑"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "remotion-studio": {
+  "name": "Remotion Studio",
+  "tagline": "使用 Remotion Studio：预览合成、调试、渲染并验证结果。",
+  "description": "Remotion 技能（remotion-studio）。帮助你启动并使用 Remotion Studio：在浏览器中打开合成、管理预览与属性、调试时序，以及渲染视频以验证结果。",
+  "whatYouGet": [
+   "启动并浏览 Remotion Studio",
+   "调试合成与时序",
+   "渲染视频以检查结果"
+  ],
+  "tags": [
+   "remotion-studio",
+   "Remotion",
+   "Studio",
+   "预览",
+   "渲染"
+  ],
+  "dependencies": [
+   "Node.js 20+（Remotion）"
+  ]
+ },
+ "cloudflare-workers-best-practices": {
+  "name": "Cloudflare Workers：最佳实践",
+  "tagline": "Workers 的生产环境最佳实践：配置、限制与性能。",
+  "description": "Cloudflare 技能（workers-best-practices）。为 Cloudflare Workers 上的生产应用提供指导：项目结构、配置、限制与常见陷阱。",
+  "whatYouGet": [
+   "Workers 的生产环境配置",
+   "兼顾限制与常见陷阱",
+   "性能优化建议"
+  ],
+  "tags": [
+   "workers-best-practices",
+   "Cloudflare",
+   "Workers",
+   "无服务器"
+  ]
+ },
+ "cloudflare-wrangler": {
+  "name": "Wrangler CLI",
+  "tagline": "在现有项目中使用 Wrangler：本地开发、预览与部署。",
+  "description": "Cloudflare 技能（wrangler）。帮助你在包含 wrangler.jsonc、wrangler.json 或 wrangler.toml 的项目中运行和调试 Wrangler 命令。",
+  "whatYouGet": [
+   "本地开发与预览",
+   "部署与环境管理",
+   "诊断 Wrangler 错误"
+  ],
+  "tags": [
+   "wrangler",
+   "Cloudflare",
+   "CLI",
+   "部署"
+  ],
+  "dependencies": [
+   "Node.js 20+ 与 Wrangler CLI"
+  ]
+ },
+ "cloudflare-web-perf": {
+  "name": "网站性能审计",
+  "tagline": "诊断加载与交互性能：Core Web Vitals 与 Lighthouse 评分。",
+  "description": "Cloudflare 技能（web-perf）。帮助审计网站并提升速度：分析 Core Web Vitals 与 Lighthouse 评分，定位加载和交互中的瓶颈。",
+  "whatYouGet": [
+   "Core Web Vitals 分析",
+   "诊断页面加载缓慢",
+   "加速优化建议"
+  ],
+  "tags": [
+   "web-perf",
+   "性能",
+   "Core Web Vitals",
+   "Lighthouse",
+   "Cloudflare"
+  ]
+ },
+ "cloudflare-agents-sdk": {
+  "name": "Cloudflare Agents SDK",
+  "tagline": "使用 Cloudflare Agents SDK 构建与调试应用。",
+  "description": "Cloudflare 技能（agents-sdk）。帮助你编写、审查和调试基于 agents 包构建的应用：有状态智能体、工具与集成。",
+  "whatYouGet": [
+   "基于 agents 包构建的应用",
+   "智能体状态与工具",
+   "调试与代码审查"
+  ],
+  "tags": [
+   "agents-sdk",
+   "Cloudflare",
+   "Agents",
+   "SDK"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-durable-objects": {
+  "name": "Durable Objects",
+  "tagline": "使用 Durable Objects 在 Workers 中实现持久状态与协调。",
+  "description": "Cloudflare 技能（durable-objects）。帮助你设计、编写和调试用于状态存储与请求协调的 Durable Objects。",
+  "whatYouGet": [
+   "在 Durable Objects 中存储状态",
+   "协调与加锁",
+   "调试与代码审查"
+  ],
+  "tags": [
+   "durable-objects",
+   "Cloudflare",
+   "Workers",
+   "状态"
+  ]
+ },
+ "cloudflare-nextjs-on-cloudflare": {
+  "name": "Cloudflare 上的 Next.js",
+  "tagline": "使用 vinext 在 Cloudflare Workers 上迁移并运行 Next.js 应用。",
+  "description": "Cloudflare 技能（nextjs-on-cloudflare）。帮助你通过 vinext 在 Workers 上运行 Next.js：新建项目、迁移现有应用，以及选择合适的方式。",
+  "whatYouGet": [
+   "在 Cloudflare Workers 上运行 Next.js",
+   "迁移现有应用",
+   "在受支持的方式之间做出选择"
+  ],
+  "tags": [
+   "nextjs-on-cloudflare",
+   "Next.js",
+   "Cloudflare",
+   "Workers",
+   "vinext"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-cloudflare": {
+  "name": "Cloudflare：产品选择",
+  "tagline": "帮你为任务挑选合适的 Cloudflare 产品：Workers、存储、AI、网络与安全。",
+  "description": "Cloudflare 技能（cloudflare）。判断任务需要哪款平台产品——Workers、KV、D1、R2、Durable Objects、AI 服务等——并指引你前往相关的专项技能。",
+  "whatYouGet": [
+   "为任务匹配 Cloudflare 产品",
+   "了解平台能力",
+   "指向对应专项技能的路径"
+  ],
+  "tags": [
+   "cloudflare",
+   "Cloudflare",
+   "产品选择",
+   "平台"
+  ],
+  "dependencies": [
+   "Cloudflare 账户"
+  ]
+ },
+ "cloudflare-workers-development": {
+  "name": "Cloudflare Workers 开发",
+  "tagline": "使用 Wrangler 和 Vite 插件构建、测试并部署 Workers：配置、绑定、密钥与测试。",
+  "description": "Cloudflare 技能（workers-development）。帮助你在 Workers 上开展开发：配置 Wrangler 与 Vite 插件、绑定与密钥、本地调试、测试，以及部署到生产环境。",
+  "whatYouGet": [
+   "配置 Wrangler 与 Vite 插件",
+   "绑定、密钥与环境",
+   "Worker 测试与部署"
+  ],
+  "tags": [
+   "workers-development",
+   "Cloudflare",
+   "Workers",
+   "Wrangler",
+   "Vite"
+  ],
+  "dependencies": [
+   "Node.js 20+ 与 Wrangler"
+  ]
+ },
+ "cloudflare-frameworks-on-cloudflare": {
+  "name": "Cloudflare 上的框架",
+  "tagline": "在 Cloudflare Workers 上运行 Next.js、Astro、SvelteKit、React Router、TanStack 及其他框架。",
+  "description": "Cloudflare 技能（frameworks-on-cloudflare）。帮助你在 Workers 上部署流行的 Web 框架：选择适配器与配置、静态资源、服务端渲染与路由。",
+  "whatYouGet": [
+   "选择适配器与框架配置",
+   "在 Workers 上实现 SSR 与静态资源",
+   "将框架应用部署到 Cloudflare"
+  ],
+  "tags": [
+   "frameworks-on-cloudflare",
+   "Cloudflare",
+   "Next.js",
+   "Astro",
+   "SvelteKit",
+   "框架"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "cloudflare-workers-profiling": {
+  "name": "Workers 性能剖析",
+  "tagline": "诊断缓慢且高成本的 Workers：CPU 性能剖析、高开销调用与性能优化。",
+  "description": "Cloudflare 技能（workers-profiling）。帮助你找出 Workers 性能缓慢与成本高昂的原因：对执行过程进行剖析、计算成本，并识别高开销调用与不必要的操作。",
+  "whatYouGet": [
+   "剖析 Worker 的 CPU 耗时",
+   "发现高开销调用与瓶颈",
+   "降低延迟与成本"
+  ],
+  "tags": [
+   "workers-profiling",
+   "Cloudflare",
+   "Workers",
+   "性能",
+   "性能剖析"
+  ],
+  "dependencies": [
+   "Wrangler 与 Cloudflare 账户"
+  ]
+ },
+ "cloudflare-cf-cli": {
+  "name": "Cloudflare CLI（cf）",
+  "tagline": "使用 cf CLI 从终端管理 Cloudflare：账户、资源、API 请求与运维自动化。",
+  "description": "Cloudflare 技能（cf-cli）。教你使用 Cloudflare CLI（cf）：在终端中执行常见操作和 API 请求、管理账户资源，以及自动化日常任务。",
+  "whatYouGet": [
+   "面向日常任务的 Cloudflare CLI 命令",
+   "资源管理与 API 请求",
+   "从终端自动化运维操作"
+  ],
+  "tags": [
+   "cf-cli",
+   "Cloudflare",
+   "CLI",
+   "cf",
+   "API"
+  ],
+  "dependencies": [
+   "Cloudflare CLI（cf）与 Cloudflare 账户"
+  ]
+ },
+ "cloudflare-email-service": {
+  "name": "Cloudflare Email Service",
+  "tagline": "在 Cloudflare 上发送与处理邮件：Email Service、路由、邮件处理程序与投递状态。",
+  "description": "Cloudflare 技能（cloudflare-email-service）。帮助你在 Cloudflare 上搭建邮件功能：通过 Email Service 发送邮件、借助 Email Workers 路由并处理收件、验证以及投递状态。",
+  "whatYouGet": [
+   "通过 Cloudflare 发送邮件",
+   "在 Email Workers 中处理收件",
+   "路由与投递状态"
+  ],
+  "tags": [
+   "cloudflare-email-service",
+   "Cloudflare",
+   "电子邮件",
+   "邮件",
+   "Workers"
+  ],
+  "dependencies": [
+   "Cloudflare 账户和域名"
+  ]
+ },
+ "emil-design-eng": {
+  "name": "设计工程与 UI 打磨",
+  "tagline": "Emil Kowalski 的设计工程法则：什么时候该有动效，以及如何让界面细节呈现出品质感。",
+  "description": "Emil Kowalski 的技能（emil-design-eng）。帮助你设计和打磨界面：判断元素是否应该有动画、挑选属性、曲线、时长与退场方式，再让动效和视觉细节达到生产级品质。",
+  "whatYouGet": [
+   "有意识地决定是否为元素添加动画",
+   "选择时长、缓动与弹簧参数",
+   "打磨界面中“看不见”的细节"
+  ],
+  "tags": [
+   "emil-design-eng",
+   "UI",
+   "设计",
+   "动画",
+   "Emil Kowalski"
+  ]
+ },
+ "emil-improve-animations": {
+  "name": "动画优化",
+  "tagline": "审查并修复现有动画：消除卡顿、掉帧与错误时序。",
+  "description": "Emil Kowalski 的技能（improve-animations）。审查组件、代码差异或整个应用中的动画：找出卡顿和帧率下降的原因，修复曲线、时长与属性，并解释问题所在。",
+  "whatYouGet": [
+   "诊断卡顿、迟滞的动画",
+   "修复时序与曲线",
+   "按代码差异或全应用范围审查动效"
+  ],
+  "tags": [
+   "improve-animations",
+   "动画",
+   "审查",
+   "性能",
+   "动效"
+  ]
+ },
+ "emil-fix-layout-shift": {
+  "name": "修复布局偏移",
+  "tagline": "发现并消除布局偏移：字体、图片和数据加载时，内容不再跳动。",
+  "description": "Emil Kowalski 的技能（fix-layout-shift）。修复会在光标下“移位”的界面：字体、图片和数据加载时的跳动，按钮漂移，以及文本宽度变化。",
+  "whatYouGet": [
+   "找出布局偏移的成因",
+   "修正尺寸、预留空间与加载方式",
+   "布局稳定、不再跳动"
+  ],
+  "tags": [
+   "fix-layout-shift",
+   "布局",
+   "布局偏移",
+   "CLS",
+   "稳定性"
+  ]
+ },
+ "emil-apple-design": {
+  "name": "Apple 风格的设计与动效",
+  "tagline": "将 Apple 的界面与“物理化”动效理念转译到 Web。",
+  "description": "Emil Kowalski 的技能（apple-design）。拆解 Apple 的界面与动效原则在 Web 上的应用：弹簧动画、惯性、拖拽与滑动、面板与抽屉，以及触控响应。",
+  "whatYouGet": [
+   "弹簧、惯性与动量驱动的动效",
+   "iOS 风格的面板与滑动手势模式",
+   "对照 Apple 原则进行界面审查"
+  ],
+  "tags": [
+   "apple-design",
+   "Apple",
+   "HIG",
+   "弹簧",
+   "设计"
+  ]
+ },
+ "emil-gestures": {
+  "name": "手势、拖拽与面板",
+  "tagline": "拖拽、滑动与底部面板：1:1 跟随手指，并可随时中断。",
+  "description": "Emil Kowalski 的技能（gestures）。教你构建手势交互——拖拽、滑动、面板与长按：元素精确跟随手指、保留速度，并可在任意时刻被中断。",
+  "whatYouGet": [
+   "精准 1:1 跟随指针",
+   "可中断的动画与惯性",
+   "拖拽、滑动、快速甩动与底部面板"
+  ],
+  "tags": [
+   "gestures",
+   "触控手势",
+   "拖拽",
+   "滑动",
+   "底部面板"
+  ]
+ },
+ "emil-mobile-native": {
+  "name": "原生质感的移动端 Web",
+  "tagline": "几处 CSS 与 meta 小调整，让 Web 应用用起来像安装在手机上一样。",
+  "description": "Emil Kowalski 的技能（mobile-native）。消除手机上“浏览器里的网站”那些明显痕迹：粘滞的悬停状态、点击高亮闪烁、异常的滚动、错误的 viewport，以及其他移动端 Web 细节。",
+  "whatYouGet": [
+   "修复触屏设备上粘滞的悬停效果",
+   "配置 viewport、安全区域与文本选择",
+   "在 iOS 和 Android 上获得原生应用般的体验"
+  ],
+  "tags": [
+   "mobile-native",
+   "移动端",
+   "CSS",
+   "iOS",
+   "Android"
+  ]
+ },
+ "emil-pick-ui-library": {
+  "name": "挑选 UI 库",
+  "tagline": "为任务挑选久经考验的库：基础组件、消息提示、面板、命令菜单、图表与拖放。",
+  "description": "Emil Kowalski 的技能（pick-ui-library）。从精选清单中为前端任务挑选库——基础组件、消息提示、抽屉、OTP 输入框、数字、图表、虚拟化、拖放、状态管理与样式。",
+  "whatYouGet": [
+   "针对任务现成可用的成熟库清单",
+   "针对你的技术栈比较各种方案",
+   "减少挑选依赖的时间"
+  ],
+  "tags": [
+   "pick-ui-library",
+   "库",
+   "UI",
+   "React",
+   "选型"
+  ]
+ },
+ "emil-break-ui": {
+  "name": "UI 压力测试",
+  "tagline": "用极端数据尝试把界面弄坏：超长名称、表情符号、空字段和超大数字。",
+  "description": "Emil Kowalski 的技能（break-ui）。让 UI 跑一遍边界场景——超长名称、无法断行的邮箱地址、单字母名称、缺失字段、超大数字、零条目、超长标签、非拉丁文本和表情符号——赶在用户之前找出问题。",
+  "whatYouGet": [
+   "用极端数据测试界面",
+   "发现溢出与布局破损",
+   "发布前的修复清单"
+  ],
+  "tags": [
+   "break-ui",
+   "测试",
+   "UI",
+   "边界场景",
+   "质量"
+  ]
+ },
+ "emil-learn-taste": {
+  "name": "从修改中学习品味",
+  "tagline": "把你的设计修改转化为附带“为什么”解释的规则——可用于 DESIGN.md、技能或代码检查工具。",
+  "description": "Emil Kowalski 的技能（learn-taste）。捕获会话中的设计修改并将其转化为可复用的规则：写入 DESIGN.md、项目技能或代码检查规则，让智能体不再重复同样的错误。",
+  "whatYouGet": [
+   "从你的修改中提炼的设计规则",
+   "写入 DESIGN.md 或项目中的 SKILL.md",
+   "让智能体在各个会话间保持一致的品味"
+  ],
+  "tags": [
+   "learn-taste",
+   "品味",
+   "规则",
+   "DESIGN.md",
+   "记忆"
+  ]
+ },
+ "addyosmani-accessibility-engineering": {
+  "name": "无障碍工程（WCAG 2.2）",
+  "tagline": "依据 WCAG 2.2 AA 审核页面与组件，并修复发现的违规项。",
+  "description": "Addy Osmani 的技能（accessibility-engineering）。检查现有界面是否符合 WCAG 2.2 AA，运行 axe-core 或 pa11y，拆解违规项，并修复语义、键盘导航、对比度与 ARIA。",
+  "whatYouGet": [
+   "WCAG 2.2 AA 无障碍审核",
+   "拆解 axe-core 与 pa11y 的违规项",
+   "修复语义与键盘导航"
+  ],
+  "tags": [
+   "accessibility-engineering",
+   "无障碍",
+   "a11y",
+   "WCAG",
+   "axe-core"
+  ]
+ },
+ "addyosmani-api-and-interface-design": {
+  "name": "API 与接口设计",
+  "tagline": "稳定的 API 与模块边界：REST、GraphQL、类型，以及组件之间的契约。",
+  "description": "Addy Osmani 的技能（api-and-interface-design）。帮助你设计公共接口与模块边界：REST 与 GraphQL 端点、类型化契约、错误处理以及向后兼容性。",
+  "whatYouGet": [
+   "设计 REST 与 GraphQL 端点",
+   "类型化契约与模块边界",
+   "向后兼容性与错误处理"
+  ],
+  "tags": [
+   "api-and-interface-design",
+   "API",
+   "REST",
+   "GraphQL",
+   "架构"
+  ]
+ },
+ "addyosmani-performance-optimization": {
+  "name": "性能优化",
+  "tagline": "全面提升应用各层速度：前端、后端、查询与数据库。",
+  "description": "Addy Osmani 的技能（performance-optimization）。适用于有速度要求或怀疑出现性能回退的场景：分析 Core Web Vitals、加载时间、查询、缓存以及后端瓶颈。",
+  "whatYouGet": [
+   "Core Web Vitals 与加载时间分析",
+   "查询与缓存优化",
+   "定位全栈各层的瓶颈"
+  ],
+  "tags": [
+   "performance-optimization",
+   "性能",
+   "Core Web Vitals",
+   "优化",
+   "后端"
+  ]
+ },
+ "addyosmani-security-and-hardening": {
+  "name": "安全与代码加固",
+  "tagline": "加固代码以抵御漏洞：用户输入、身份认证、数据存储与外部集成。",
+  "description": "Addy Osmani 的技能（security-and-hardening）。帮助你审计输入处理、登录认证、数据存储与外部集成，修复常见漏洞，并建立默认安全的实践。",
+  "whatYouGet": [
+   "审计输入、身份认证与数据存储",
+   "修复常见漏洞",
+   "默认安全的最佳实践"
+  ],
+  "tags": [
+   "security-and-hardening",
+   "安全",
+   "安全",
+   "审计",
+   "加固"
+  ]
+ },
+ "addyosmani-spec-driven-development": {
+  "name": "规范驱动开发",
+  "tagline": "先写规范再写代码：为新功能或新项目明确目标、范围、需求与验收标准。",
+  "description": "Addy Osmani 的技能（spec-driven-development）。适用于项目、功能或重大变更启动之初尚无规范之时：帮助你起草一份 PRD，明确目标、边界、需求与验收标准。",
+  "whatYouGet": [
+   "在编写任何代码前先产出规范与 PRD",
+   "目标、范围与验收标准",
+   "减少因需求模糊导致的返工"
+  ],
+  "tags": [
+   "spec-driven-development",
+   "规范",
+   "PRD",
+   "需求",
+   "规划"
+  ]
+ },
+ "addyosmani-observability-and-instrumentation": {
+  "name": "可观测性与埋点",
+  "tagline": "日志、指标、链路追踪与告警，让生产环境的行为清晰可见、便于诊断。",
+  "description": "Addy Osmani 的技能（observability-and-instrumentation）。在添加日志、指标、追踪与告警时帮助你完成代码埋点——功能上线后，你可以确认它是否正常运行，并快速定位故障原因。",
+  "whatYouGet": [
+   "日志、指标与链路追踪",
+   "关键信号告警",
+   "易于诊断的生产系统"
+  ],
+  "tags": [
+   "observability-and-instrumentation",
+   "可观测性",
+   "日志",
+   "指标",
+   "链路追踪"
+  ]
+ },
+ "addyosmani-shipping-and-launch": {
+  "name": "发布与生产上线",
+  "tagline": "在上线生产前准备好发布前检查清单、监控、分阶段发布与回滚方案。",
+  "description": "Addy Osmani 的技能（shipping-and-launch）。帮助功能或产品做好上线生产的准备：制定部署前检查清单，配置监控与告警，规划分阶段发布以及出现故障时的应对方案。",
+  "whatYouGet": [
+   "发布前检查清单",
+   "监控与分阶段发布",
+   "回滚与事件响应方案"
+  ],
+  "tags": [
+   "shipping-and-launch",
+   "发布",
+   "部署",
+   "生产环境",
+   "检查清单"
+  ]
+ },
+ "marketing-seo-audit": {
+  "name": "网站 SEO 审计",
+  "tagline": "技术 SEO 审计：抓取与索引、元标签、页面结构以及修复优先级。",
+  "description": "来自 marketingskills 技能集（seo-audit）的技能。对照技术与内容层面的 SEO 因素检查网站——robots.txt、站点地图、索引、标题、元描述、速度与结构——并返回按优先级排序的修复清单。",
+  "whatYouGet": [
+   "检查网站索引与抓取",
+   "审计元标签与页面结构",
+   "按优先级排序的修复计划"
+  ],
+  "tags": [
+   "seo-audit",
+   "SEO",
+   "审计",
+   "营销",
+   "索引"
+  ]
+ },
+ "marketing-copywriting": {
+  "name": "落地页文案撰写",
+  "tagline": "落地页与产品页文案：产品主张、标题、利益点与行动号召。",
+  "description": "来自 marketingskills 技能集（copywriting）的技能。帮助你撰写和改写落地页与产品页的说服力文案：提炼价值主张，将利益点融入标题，并强化行动号召。",
+  "whatYouGet": [
+   "吸睛的产品主张与标题",
+   "围绕客户决策构建的页面结构",
+   "以转化为导向的文案修改"
+  ],
+  "tags": [
+   "copywriting",
+   "文案写作",
+   "落地页",
+   "营销",
+   "文案"
+  ]
+ },
+ "marketing-cro": {
+  "name": "转化率优化（CRO）",
+  "tagline": "找出购买路径上的障碍，并针对页面与表单提出改进建议以提升转化率。",
+  "description": "来自 marketingskills 技能集（cro）的技能。梳理访客从首屏到留下线索或完成付款的完整旅程，发现文案、结构与表单中的摩擦点，并提出具体的转化实验方案。",
+  "whatYouGet": [
+   "漏斗与转化障碍分析",
+   "页面与表单优化建议",
+   "可在真实流量中验证的假设"
+  ],
+  "tags": [
+   "cro",
+   "CRO",
+   "转化",
+   "漏斗",
+   "营销"
+  ]
+ },
+ "marketing-emails": {
+  "name": "邮件营销活动与序列",
+  "tagline": "欢迎、培育与销售邮件场景：主题行、邮件结构以及触达序列。",
+  "description": "来自 marketingskills 技能集（emails）的技能。帮助你搭建用于新手引导、客户培育与销售转化的邮件序列：构思每封邮件的主题行与结构，以及各步骤之间的衔接逻辑。",
+  "whatYouGet": [
+   "用于新手引导与销售的邮件序列",
+   "每封邮件的主题行与结构",
+   "触达序列的逻辑与发送时机"
+  ],
+  "tags": [
+   "emails",
+   "邮件",
+   "邮件简报",
+   "营销",
+   "漏斗"
+  ]
+ },
+ "marketing-analytics": {
+  "name": "营销分析",
+  "tagline": "漏斗指标、UTM 标记、仪表盘，以及解读流量、来源与转化数据。",
+  "description": "来自 marketingskills 技能集（analytics）的技能。帮助你搭建并解读营销分析：定义关键指标，为营销活动添加 UTM 标记，构建仪表盘，并从数据中得出结论。",
+  "whatYouGet": [
+   "关键指标与漏斗",
+   "UTM 标记与来源归因",
+   "基于数据的洞察与后续步骤"
+  ],
+  "tags": [
+   "analytics",
+   "分析",
+   "指标",
+   "UTM",
+   "营销"
+  ]
+ },
+ "marketing-pricing": {
+  "name": "定价策略与套餐设计",
+  "tagline": "帮助将价值打包为不同套餐，选择变现模式，并为定价提供充分依据。",
+  "description": "来自 marketingskills 技能集（pricing）的技能。帮助你设计套餐与价格：将价值映射到不同层级，在订阅、用量限额与一次性付费之间做出选择，并向客户清晰解释定价。",
+  "whatYouGet": [
+   "套餐与限额设计",
+   "选择变现模式",
+   "向客户论证定价的合理性"
+  ],
+  "tags": [
+   "pricing",
+   "价格",
+   "套餐",
+   "变现"
+  ]
+ },
+ "marketing-ai-seo": {
+  "name": "面向 AI 搜索的 SEO（AEO/GEO）",
+  "tagline": "针对 AI 搜索引擎与 LLM 回答优化内容：结构、可引用性与实体。",
+  "description": "来自 marketingskills 技能集（ai-seo）的技能。帮助你调整网站与内容，以适配 AI 搜索引擎和语言模型的回答方式：清晰的答案、结构化数据、实体，以及易于引用的来源。",
+  "whatYouGet": [
+   "面向 LLM 回答的页面结构",
+   "实体与可引用性优化",
+   "检查品牌在 AI 搜索中的可见度"
+  ],
+  "tags": [
+   "ai-seo",
+   "AI SEO",
+   "AEO",
+   "GEO",
+   "LLM",
+   "搜索"
+  ]
+ },
+ "marketing-ab-testing": {
+  "name": "A/B 测试规划",
+  "tagline": "假设、指标、样本量，以及正确解读实验结果。",
+  "description": "来自 marketingskills 技能集（ab-testing）的技能。帮助你规划实验：提出假设与主要指标，计算所需样本量，跟踪时间进度，并说明何时可以认为结果具有统计显著性。",
+  "whatYouGet": [
+   "实验假设与指标",
+   "样本量与实验时长计算",
+   "正确解读实验结果"
+  ],
+  "tags": [
+   "ab-testing",
+   "A/B 测试",
+   "实验",
+   "统计",
+   "营销"
+  ]
+ },
+ "deepmind-alphafold-database": {
+  "name": "AlphaFold 结构",
+  "tagline": "从 AlphaFold DB 获取并分析预测的蛋白质结构：pLDDT、结构域与无序区域。",
+  "description": "Google DeepMind 的技能（alphafold-database-fetch-and-analyze）。根据 UniProt ID 从 AlphaFold Database 获取预测结构（mmCIF）与 PAE 矩阵，随后通过 pLDDT 评估模型置信度，找出内在无序区域，并识别刚性结构域边界。",
+  "whatYouGet": [
+   "从 AlphaFold DB 获取结构与 PAE",
+   "基于 pLDDT 的置信度评估",
+   "识别无序区域与结构域边界"
+  ],
+  "tags": [
+   "alphafold-database-fetch-and-analyze",
+   "科学",
+   "蛋白质",
+   "AlphaFold",
+   "结构生物学"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "deepmind-alphagenome-variants": {
+  "name": "AlphaGenome 中的变异",
+  "tagline": "通过 AlphaGenome API 评估遗传变异对表达、染色质、组蛋白修饰与剪接的影响。",
+  "description": "Google DeepMind 的技能（alphagenome-single-variant-analysis）。使用 AlphaGenome API 分析 chr:pos:ref>alt 格式的单变异：预测其对表达（RNA-seq）、染色质可及性（DNase）、组蛋白修饰（ChIP）以及转录因子的影响；协助处理 UBERON/CL 术语，并需要配置 ALPHAGENOME_API_KEY。",
+  "whatYouGet": [
+   "分析非编码与调控变异",
+   "对表达、染色质与剪接的影响",
+   "处理组织与细胞类型本体"
+  ],
+  "tags": [
+   "alphagenome-single-variant-analysis",
+   "科学",
+   "基因组学",
+   "变异",
+   "AlphaGenome"
+  ],
+  "dependencies": [
+   "uv、Python 3 和 ALPHAGENOME_API_KEY"
+  ]
+ },
+ "deepmind-pdb-database": {
+  "name": "PDB 结构数据库",
+  "tagline": "从 RCSB Protein Data Bank 搜索并下载蛋白质、核酸与配体的实验测定 3D 结构。",
+  "description": "Google DeepMind 的技能（pdb-database）。在 RCSB PDB 中按序列与结构相似性、化学及其他属性搜索实验测定的生物分子结构，并获取实验元数据、下载坐标数据。",
+  "whatYouGet": [
+   "按相似性与属性搜索结构",
+   "PDB 实验元数据",
+   "下载生物分子坐标"
+  ],
+  "tags": [
+   "pdb-database",
+   "科学",
+   "PDB",
+   "结构",
+   "生物信息学"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "deepmind-uniprot-database": {
+  "name": "UniProt 数据库",
+  "tagline": "在 UniProtKB、UniParc 与 UniRef 中搜索蛋白质、功能注释、分类学信息与序列。",
+  "description": "Google DeepMind 的技能（uniprot-database）。让智能体可以访问 UniProt Knowledgebase、UniParc 序列归档库与 UniRef 聚类：搜索蛋白质、映射标识符，并获取功能注释、分类学信息、文献与序列。",
+  "whatYouGet": [
+   "蛋白质搜索与 ID 映射",
+   "功能注释与分类学信息",
+   "来自 UniProtKB、UniParc 与 UniRef 的序列"
+  ],
+  "tags": [
+   "uniprot-database",
+   "科学",
+   "UniProt",
+   "蛋白质",
+   "生物信息学"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "deepmind-chembl-database": {
+  "name": "ChEMBL 数据库",
+  "tagline": "来自 ChEMBL 的生物活性分子、药物、靶点与生物活性数据（IC50/Ki）。",
+  "description": "Google DeepMind 的技能（chembl-database）。查询 ChEMBL 以查找生物活性分子、药物靶点、已批准药物与化学结构，以及生物活性与作用机制数据。",
+  "whatYouGet": [
+   "搜索分子与药物",
+   "生物活性与靶点数据",
+   "作用机制与化合物结构"
+  ],
+  "tags": [
+   "chembl-database",
+   "科学",
+   "化学",
+   "ChEMBL",
+   "药物"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "deepmind-protein-msa": {
+  "name": "蛋白质多序列比对",
+  "tagline": "使用 Clustal Omega（EBI）比对蛋白质序列：保守结构域与关键残基。",
+  "description": "Google DeepMind 的技能（protein-sequence-msa）。通过 EBI Clustal Omega 服务执行蛋白质多序列比对，以评估序列相似性以及结构域和关键残基的保守性。",
+  "whatYouGet": [
+   "最多可比对 4,000 条序列",
+   "评估结构域与残基的保守性",
+   "基于 EBI Clustal Omega 的即用流程"
+  ],
+  "tags": [
+   "protein-sequence-msa",
+   "科学",
+   "蛋白质",
+   "比对",
+   "Clustal Omega"
+  ],
+  "dependencies": [
+   "uv 和用于 EBI Clustal Omega 的 USER_EMAIL"
+  ]
+ },
+ "deepmind-literature-arxiv": {
+  "name": "arXiv 论文搜索",
+  "tagline": "在 arXiv 上搜索预印本与论文：元数据、摘要，以及 PDF 或 HTML 格式的全文下载。",
+  "description": "Google DeepMind 的技能（literature-search-arxiv）。按关键词或 arXiv ID 在 arXiv 上搜索论文与预印本，提取元数据与摘要，并在遵守 API 速率限制的前提下下载 PDF 或 HTML 格式的全文。",
+  "whatYouGet": [
+   "在 arXiv 上搜索论文与预印本",
+   "元数据与摘要",
+   "PDF 或 HTML 格式的全文下载"
+  ],
+  "tags": [
+   "literature-search-arxiv",
+   "科学",
+   "arXiv",
+   "搜索",
+   "论文"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "deepmind-pubmed": {
+  "name": "PubMed 搜索",
+  "tagline": "在 PubMed 与 PMC 中搜索生物医学文献：摘要、全文，以及指向基因、蛋白质与化合物的链接。",
+  "description": "Google DeepMind 的技能（pubmed-database）。通过 NCBI E-utilities 在 PubMed 中搜索科学出版物与临床研究，获取摘要与 PMC 全文，将文章关联到生物数据库（基因、蛋白质、核苷酸、PubChem），并缓存结果以便批量处理。",
+  "whatYouGet": [
+   "跨 PubMed 与 PMC 搜索",
+   "文章摘要与全文",
+   "文章与基因、蛋白质及化合物的关联链接"
+  ],
+  "tags": [
+   "pubmed-database",
+   "科学",
+   "PubMed",
+   "搜索",
+   "医学"
+  ],
+  "dependencies": [
+   "uv；NCBI_API_KEY 为可选项"
+  ]
+ },
+ "deepmind-pymol": {
+  "name": "使用 PyMOL 进行分子可视化",
+  "tagline": "在 PyMOL 中渲染并分析蛋白质结构：比对、接触分析、结合位点，以及按 pLDDT 或 B-factor 着色。",
+  "description": "Google DeepMind 的技能（pymol）。通过 uv 运行 PyMOL，并使用 OSMesa 软件渲染（无需 GPU 或显示器）：渲染结构图像，执行叠合与结构比对，测量距离与接触，突出显示结合位点，并分析蛋白质–配体相互作用。",
+  "whatYouGet": [
+   "高质量的蛋白质结构图像",
+   "结构比对与叠合",
+   "接触与结合位点分析"
+  ],
+  "tags": [
+   "pymol",
+   "科学",
+   "PyMOL",
+   "可视化",
+   "结构"
+  ],
+  "dependencies": [
+   "uv（PyMOL 会自动安装）"
+  ]
+ },
+ "deepmind-clinical-trials": {
+  "name": "临床试验",
+  "tagline": "在 ClinicalTrials.gov 上搜索临床试验：疾病、药物、分期、状态、申办方与入组标准。",
+  "description": "Google DeepMind 的技能（clinical-trials-database）。通过 API v2 查询 ClinicalTrials.gov：按疾病、药物、地点、状态与分期搜索研究，按 NCT ID 获取详情，核查入组标准，按疾病与时间段统计研究数量，并为患者招募寻找正在进行的研究。",
+  "whatYouGet": [
+   "按疾病与药物搜索研究",
+   "按 NCT ID 查看详情与入组标准",
+   "为患者匹配进行中的研究"
+  ],
+  "tags": [
+   "clinical-trials-database",
+   "科学",
+   "临床试验",
+   "医学",
+   "ClinicalTrials.gov"
+  ],
+  "dependencies": [
+   "uv 和 Python 3"
+  ]
+ },
+ "blader-humanizer": {
+  "name": "文本人性化",
+  "tagline": "以自然的人类口吻重写 AI 文本：去除陈词滥调、生硬措辞和典型的生成痕迹。",
+  "description": "人性化技能。通过识别机器文本的典型痕迹——“不是 X，而是 Y”式对比、戛然而止的结尾、刻意的三段式排比、滥用破折号、堆砌清单和营销套话——来编辑和审阅文稿，并在不丢失原意的前提下以作者的口吻重写。",
+  "whatYouGet": [
+   "识别 AI 文本的典型痕迹",
+   "在保留原意与个人风格的前提下重写",
+   "节奏自然，无生硬措辞和陈词滥调"
+  ],
+  "tags": [
+   "人性化",
+   "文本",
+   "编辑",
+   "反 AI"
+  ]
+ },
+ "motion-design": {
+  "name": "UI 动效设计",
+  "tagline": "界面动画原则：时序、缓动曲线、编排，以及应用于 UI 的迪士尼 12 项动画原则。",
+  "description": "LottieFiles 出品的 motion-design 技能。教会智能体像动效导演一样思考：在写下一行动画代码之前，先确定时序、缓动曲线、编排和情绪基调。适用于微动画、页面过渡、加载动画和滚动效果，支持 CSS、Framer Motion、GSAP、Lottie 和 Spring。",
+  "whatYouGet": [
+   "时序、曲线与响应规则",
+   "多元素场景的动画编排",
+   "针对你所用技术栈的动画原则"
+  ],
+  "tags": [
+   "motion-design",
+   "动效设计",
+   "动画",
+   "界面",
+   "Lottie"
+  ]
+ },
+ "flawless-ui-ux": {
+  "name": "完美 UI/UX",
+  "tagline": "基于产品语境设计与审阅界面：先进行产品对话，再着手布局、实现与验证。",
+  "description": "flawless-ui-ux 技能。先从一段关于产品及其受众的简短对话开始，记录上下文，然后设计、重构或审阅 Web、移动端和桌面端界面：保留熟悉的导航、输入和无障碍模式，并评估实现代码的实际行为。",
+  "whatYouGet": [
+   "初始化产品上下文",
+   "围绕受众与内容进行设计与改版",
+   "审阅已实现的界面"
+  ],
+  "tags": [
+   "flawless-ui-ux",
+   "UI/UX",
+   "设计",
+   "评审",
+   "界面"
+  ]
+ },
+ "superdesign": {
+  "name": "Superdesign：画布设计",
+  "tagline": "在 Superdesign 的无限画布上创作 UI、演示文稿与图形：模型选择、方案对比与设计系统。",
+  "description": "superdesign 技能。帮助智能体在 Superdesign 画布上设计并改进界面、演示文稿、海报和营销图形：分析代码库、为任务挑选模型、对比独立的设计方向、提炼设计系统，并迁移参考网站的视觉语言。",
+  "whatYouGet": [
+   "代码库与设计系统分析",
+   "来自不同模型的设计方案",
+   "在画布上制作演示文稿、海报与图形"
+  ],
+  "tags": [
+   "superdesign",
+   "设计",
+   "UI",
+   "画布",
+   "演示文稿"
+  ],
+  "dependencies": [
+   "Node.js 20+ 与 superdesign CLI",
+   "Superdesign 账号"
+  ]
+ },
+ "diagram-design": {
+  "name": "图示与图表设计",
+  "tagline": "绘制简洁且符合品牌风格的图示：架构图、流程图、时序图、ER 图、时间线、漏斗图等。",
+  "description": "diagram-design 技能。帮助你以统一的品牌风格绘制数十种图示：架构图及其变更、流程图、时序图与状态机、ER 模型、时间线、泳道图、象限图、雷达图、树状图、组织架构图与分层图、漏斗图以及维恩图。",
+  "whatYouGet": [
+   "20 多种图示类型，按需选用",
+   "统一品牌风格的图示",
+   "可直接放入文档与演示文稿"
+  ],
+  "tags": [
+   "diagram-design",
+   "图示",
+   "图表",
+   "架构",
+   "可视化"
+  ]
+ },
+ "i-have-adhd": {
+  "name": "ADHD 友好回复模式",
+  "tagline": "为 ADHD 读者重构智能体的回复：行动先行、编号步骤、不跑题。",
+  "description": "i-have-adhd 技能。改变输出格式：先给出下一步行动，为多步骤工作编号，在轮次之间提醒当前状态，抑制干扰信息，给出切合实际的时间估计，并让进度清晰可见。通过 /i-have-adhd 命令启用。",
+  "whatYouGet": [
+   "以具体行动开篇的回答",
+   "编号步骤与清晰的状态",
+   "更少废话、更少跑题、更少过载"
+  ],
+  "tags": [
+   "i-have-adhd",
+   "ADHD",
+   "ADHD",
+   "回复格式",
+   "效率"
+  ]
+ },
+ "planning-with-files": {
+  "name": "基于文件的规划",
+  "tagline": "将多步骤任务的长期规划落实到文件：磁盘上的 task_plan.md、findings.md 和 progress.md。",
+  "description": "planning-with-files 技能。采用 Manus 方法：将计划、发现记录和进度保存在项目文件中，并通过生命周期钩子向新会话注入恰当的上下文，使长时间运行的任务在上下文压缩和智能体重启后仍能延续。",
+  "whatYouGet": [
+   "计划、发现记录与进度保存在项目文件中",
+   "跨会话恢复上下文",
+   "可靠执行耗时较长的多步骤任务"
+  ],
+  "tags": [
+   "planning-with-files",
+   "规划",
+   "上下文",
+   "文件",
+   "Manus"
+  ]
+ },
+ "supabase": {
+  "name": "Supabase：项目工作流",
+  "tagline": "通过 CLI 和 MCP 处理 Supabase 项目：数据库、Auth、Edge Functions、Storage 与访问策略。",
+  "description": "Supabase 官方技能（supabase）。帮助智能体运行 Supabase 项目：本地与云端环境、Postgres 表与迁移、身份认证、Edge Functions、文件存储以及 RLS 策略。",
+  "whatYouGet": [
+   "连接 Supabase CLI 与 MCP 服务器",
+   "数据库 Schema、迁移与 RLS 策略",
+   "打通 Auth、Edge Functions 与 Storage 全流程"
+  ],
+  "tags": [
+   "supabase",
+   "Supabase",
+   "Postgres",
+   "BaaS",
+   "RLS"
+  ]
+ },
+ "supabase-postgres-best-practices": {
+  "name": "Supabase Postgres 最佳实践",
+  "tagline": "在 Supabase 上设计与优化 Postgres 的准则：索引、RLS、查询与迁移。",
+  "description": "Supabase 官方技能（supabase-postgres-best-practices）。汇集在 Supabase 上高效使用 Postgres 的建议：以查询为驱动的索引、RLS 性能、执行计划、安全迁移以及常见陷阱。",
+  "whatYouGet": [
+   "索引与查询优化",
+   "高性能 RLS 策略",
+   "安全的 Schema 迁移"
+  ],
+  "tags": [
+   "supabase-postgres-best-practices",
+   "Postgres",
+   "Supabase",
+   "SQL",
+   "优化"
+  ]
+ },
+ "neon": {
+  "name": "Neon：平台概览",
+  "tagline": "围绕 Lakebase Postgres 的 Neon 后端平台概览：Auth、Storage、Functions、AI Gateway 与 Realtime。",
+  "description": "Neon 官方技能（neon）。平台入口：帮助为登录、文件、API 和 LLM 调用选择合适的服务，配置 CLI 或 MCP 服务器，并在 Neon 上构建时采用分支优先的方法。",
+  "whatYouGet": [
+   "Neon 服务全景及按任务选型",
+   "配置 Neon CLI 或 MCP 服务器",
+   "分支优先的工作流"
+  ],
+  "tags": [
+   "neon",
+   "Neon",
+   "Postgres",
+   "后端",
+   "Lakebase"
+  ]
+ },
+ "neon-postgres": {
+  "name": "Neon 上的 Lakebase Postgres",
+  "tagline": "在 Neon 上使用数据库：连接与连接池、迁移、分支、自动扩缩容、恢复与搜索。",
+  "description": "Neon 官方技能（neon-postgres）。适用于已有 DATABASE_URL 或需要处理 Schema 和 SQL 的场景：连接池与直连、迁移、分支与从父分支重置、自动扩缩容、缩容至零、恢复、副本以及出口流量优化。",
+  "whatYouGet": [
+   "连接池连接与无服务器驱动",
+   "分支、迁移与数据恢复",
+   "出口流量与 Postgres 角色优化"
+  ],
+  "tags": [
+   "neon-postgres",
+   "Neon",
+   "Postgres",
+   "分支",
+   "迁移"
+  ]
+ },
+ "neon-auth": {
+  "name": "Neon Auth 身份认证",
+  "tagline": "在 Neon 应用中实现登录与注册：托管的 Better Auth、会话、OAuth、MFA 与通行密钥。",
+  "description": "Neon 官方技能（neon-auth）。帮助为新的 Neon 应用添加身份认证：注册与登录、密码重置、OTP、魔法链接、组织、OAuth 提供商、MFA，以及通过托管 Better Auth 实现的通行密钥。",
+  "whatYouGet": [
+   "通过托管 Better Auth 提供的现成登录流程",
+   "OAuth、魔法链接、OTP 与通行密钥",
+   "组织、角色与会话保护"
+  ],
+  "tags": [
+   "neon-auth",
+   "Neon",
+   "Auth",
+   "Better Auth",
+   "身份认证"
+  ]
+ },
+ "neon-functions": {
+  "name": "Neon Functions：分支上的后端",
+  "tagline": "Neon 上的无服务器 JavaScript/TypeScript 函数：API、Webhook，以及由定时和上传触发的任务。",
+  "description": "Neon 官方技能（neon-functions）。帮助直接在 Neon 分支上搭建后端：CRUD 端点、Webhook 处理器、长时间运行的请求、流式传输、SSE 与 WebSocket 服务器、MCP 服务器，以及基于 cron 定时计划和对象存储上传的触发器。",
+  "whatYouGet": [
+   "Neon 分支上的 API 与 Webhook",
+   "基于定时与文件上传的触发器",
+   "流式传输、SSE 与 WebSocket 服务器"
+  ],
+  "tags": [
+   "neon-functions",
+   "Neon",
+   "无服务器",
+   "Functions",
+   "TypeScript"
+  ]
+ },
+ "neon-ai-gateway": {
+  "name": "Neon AI Gateway",
+  "tagline": "通过单一 API，从你的 Neon 分支访问 LLM 与嵌入模型：跨提供商路由与日志记录。",
+  "description": "Neon 官方技能（neon-ai-gateway）。用一个 API 密钥即可访问 OpenAI、Anthropic、Google、Meta 等提供商的模型：只需替换 OpenAI SDK、Anthropic SDK 或 Vercel AI SDK 中的 base URL，就能让 LLM 调用和嵌入生成经由你的 Neon 分支。",
+  "whatYouGet": [
+   "一个密钥和基础 URL，调用所有 LLM",
+   "跨模型提供商路由",
+   "嵌入生成与调用日志"
+  ],
+  "tags": [
+   "neon-ai-gateway",
+   "Neon",
+   "LLM",
+   "AI Gateway",
+   "嵌入"
+  ],
+  "dependencies": [
+   "Neon 账号与 AI Gateway 密钥"
+  ]
+ },
+ "neon-object-storage": {
+  "name": "Neon Object Storage",
+  "tagline": "与 Neon 数据库并行的 S3 兼容对象存储：存储桶、上传与文件分发。",
+  "description": "Neon 官方技能（neon-object-storage）。帮助接入 Neon 对象存储以存放应用文件：使用 S3 兼容 API、存储桶、上传与分发文件，并与函数和触发器集成。",
+  "whatYouGet": [
+   "兼容 S3 的存储桶访问",
+   "文件上传、存储与分发",
+   "与 Functions 及分支数据库集成"
+  ],
+  "tags": [
+   "neon-object-storage",
+   "Neon",
+   "S3",
+   "存储",
+   "文件"
+  ]
+ },
+ "firebase-basics": {
+  "name": "Firebase CLI：登录与项目",
+  "tagline": "配置 Firebase CLI：安装、账号登录、创建与选择项目，以及下载应用配置。",
+  "description": "Firebase 官方技能（firebase-basics）。帮助智能体配置 firebase-tools：检查版本、登录账号、创建或选择项目、切换当前项目，并下载 google-services.json 或 GoogleService-Info.plist。",
+  "whatYouGet": [
+   "安装并验证 Firebase CLI",
+   "账号登录与项目选择",
+   "Android 与 iOS 应用配置"
+  ],
+  "tags": [
+   "firebase-basics",
+   "Firebase",
+   "CLI",
+   "firebase-tools",
+   "配置"
+  ],
+  "dependencies": [
+   "Firebase CLI（firebase-tools）"
+  ]
+ },
+ "firebase-firestore": {
+  "name": "Cloud Firestore",
+  "tagline": "设计、查询与配置 Cloud Firestore：数据模型、索引、规则与 SDK。",
+  "description": "Firebase 官方技能（firebase-firestore）。帮助构建和维护 Cloud Firestore 数据库：数据建模、定义索引与安全规则、编写查询，并为 Web、Admin、Python、iOS、Android 和 Flutter 集成 SDK。",
+  "whatYouGet": [
+   "数据建模与索引",
+   "查询与 SDK 集成",
+   "Firestore 安全规则"
+  ],
+  "tags": [
+   "firebase-firestore",
+   "Firebase",
+   "Firestore",
+   "NoSQL",
+   "数据库"
+  ],
+  "dependencies": [
+   "Firebase CLI（firebase-tools）"
+  ]
+ },
+ "firebase-auth-basics": {
+  "name": "Firebase 身份认证",
+  "tagline": "在 Firebase Authentication 中实现登录与用户管理：提供商、会话与数据保护。",
+  "description": "Firebase 官方技能（firebase-auth-basics）。帮助使用 Firebase Authentication 为应用添加登录与用户管理：配置登录提供商、处理会话，并通过访问规则保护数据。",
+  "whatYouGet": [
+   "配置登录提供商",
+   "注册、登录与用户管理",
+   "通过访问规则保护数据"
+  ],
+  "tags": [
+   "firebase-auth-basics",
+   "Firebase",
+   "身份认证",
+   "登录",
+   "用户"
+  ],
+  "dependencies": [
+   "Firebase CLI（firebase-tools）"
+  ]
+ },
+ "firebase-app-hosting-basics": {
+  "name": "Firebase App Hosting（SSR）",
+  "tagline": "在 Firebase App Hosting 上部署支持 SSR 的全栈 Next.js 与 Angular 应用：密钥、CI/CD 与计费。",
+  "description": "Firebase 官方技能（firebase-app-hosting-basics）。帮助在 Firebase App Hosting 上部署服务端渲染应用：配置 apphosting.yaml 和 firebase.json、管理密钥、对接 GitHub CI/CD，并了解 Blaze 套餐要求。",
+  "whatYouGet": [
+   "部署支持 SSR 的 Next.js 与 Angular 应用",
+   "密钥管理与 GitHub CI/CD",
+   "配置 apphosting.yaml 与 firebase.json"
+  ],
+  "tags": [
+   "firebase-app-hosting-basics",
+   "Firebase",
+   "App Hosting",
+   "SSR",
+   "部署"
+  ],
+  "dependencies": [
+   "Firebase CLI（firebase-tools）与 Blaze 套餐"
+  ]
+ },
+ "firebase-security-rules-auditor": {
+  "name": "Firebase 安全规则审计器",
+  "tagline": "审计 Firestore 与 Cloud Storage 规则中的漏洞：权限提升、角色绕过、限制与类型问题。",
+  "description": "Firebase 官方技能（firebase-security-rules-auditor）。审阅并对 Firestore 与 Cloud Storage 安全规则进行红队测试：查找权限提升、角色绕过、创建/更新规则不匹配、资源耗尽，以及类型与大小问题。",
+  "whatYouGet": [
+   "审阅 Firestore 与 Storage 规则",
+   "检测权限提升与角色绕过",
+   "计分红队测试清单"
+  ],
+  "tags": [
+   "firebase-security-rules-auditor",
+   "Firebase",
+   "安全规则",
+   "审计",
+   "安全"
+  ],
+  "dependencies": [
+   "Firebase CLI（firebase-tools）"
+  ]
+ },
+ "wp-block-development": {
+  "name": "WordPress 区块开发",
+  "tagline": "创建 Gutenberg 区块：block.json、属性与序列化、supports、动态渲染与钩子。",
+  "description": "WordPress 官方技能（wp-block-development）。帮助开发 Gutenberg 区块：block.json 元数据、register_block_type、属性与序列化、supports、动态 PHP 渲染、编辑器资源以及钩子。",
+  "whatYouGet": [
+   "block.json 元数据与区块注册",
+   "属性、序列化与 supports",
+   "动态渲染与编辑器资源"
+  ],
+  "tags": [
+   "wp-block-development",
+   "WordPress",
+   "Gutenberg",
+   "区块",
+   "block.json"
+  ],
+  "dependencies": [
+   "Node.js 20+（npm）"
+  ]
+ },
+ "wp-block-themes": {
+  "name": "WordPress 区块主题",
+  "tagline": "构建区块主题：theme.json、模板与模板部件、图案、样式变体以及站点编辑器。",
+  "description": "WordPress 官方技能（wp-block-themes）。帮助创建和自定义区块主题：theme.json 中的全局设置与样式、模板与模板部件、图案、样式变体，以及站点编辑器的使用。",
+  "whatYouGet": [
+   "theme.json：全局样式与设置",
+   "模板、模板部件与图案",
+   "适用于站点编辑器的样式变体"
+  ],
+  "tags": [
+   "wp-block-themes",
+   "WordPress",
+   "主题",
+   "theme.json",
+   "站点编辑器"
+  ]
+ },
+ "wp-plugin-development": {
+  "name": "WordPress 插件开发",
+  "tagline": "WordPress 插件架构：钩子、启用与停用、管理界面、Settings API、cron 与数据。",
+  "description": "WordPress 官方技能（wp-plugin-development）。帮助设计与编写插件：结构与钩子、启用、停用与卸载、管理界面与 Settings API、数据存储、定时任务以及安全性。",
+  "whatYouGet": [
+   "插件架构与 WordPress 钩子",
+   "管理界面与 Settings API",
+   "安全的数据存储与 cron"
+  ],
+  "tags": [
+   "wp-plugin-development",
+   "WordPress",
+   "插件",
+   "PHP",
+   "钩子"
+  ],
+  "dependencies": [
+   "PHP 7.4+ 与 WordPress"
+  ]
+ },
+ "wp-rest-api": {
+  "name": "WordPress REST API",
+  "tagline": "自定义 REST API 端点：register_rest_route、WP_REST_Controller 控制器、参数 Schema 与权限。",
+  "description": "WordPress 官方技能（wp-rest-api）。帮助构建、扩展和调试 WordPress REST 端点：路由注册、控制器、参数 Schema 与校验、权限检查以及响应格式。",
+  "whatYouGet": [
+   "路由注册与控制器",
+   "参数 Schema、校验与清理",
+   "权限检查与响应调试"
+  ],
+  "tags": [
+   "wp-rest-api",
+   "WordPress",
+   "REST API",
+   "PHP",
+   "端点"
+  ],
+  "dependencies": [
+   "PHP 与 WordPress"
+  ]
+ },
+ "wp-performance": {
+  "name": "WordPress 性能优化",
+  "tagline": "分析和加速 WordPress：查询、Server-Timing、WP-CLI doctor、缓存与优化。",
+  "description": "WordPress 官方技能（wp-performance）。帮助发现并修复 WordPress 后端瓶颈：通过 WP-CLI profile 和 doctor、Server-Timing 与 Query Monitor 测量执行时间和查询，并优化查询、缓存与钩子。",
+  "whatYouGet": [
+   "分析查询与钩子",
+   "通过 WP-CLI 与 Server-Timing 进行测量",
+   "缓存与高负载操作优化"
+  ],
+  "tags": [
+   "wp-performance",
+   "WordPress",
+   "性能",
+   "WP-CLI",
+   "缓存"
+  ],
+  "dependencies": [
+   "WP-CLI"
+  ]
+ },
+ "wp-wpcli-and-ops": {
+  "name": "WP-CLI 与 WordPress 运维",
+  "tagline": "通过 WP-CLI 安全运维：search-replace、数据库导出与导入、插件、主题、cron 与缓存。",
+  "description": "WordPress 官方技能（wp-wpcli-and-ops）。帮助通过 wp 执行常规及高风险操作：序列化安全的 search-replace、数据库导出与导入、管理插件、主题、用户与内容、cron 以及清空缓存。",
+  "whatYouGet": [
+   "安全的 search-replace 与 URL 迁移",
+   "数据库导出与导入",
+   "管理插件、主题与 cron"
+  ],
+  "tags": [
+   "wp-wpcli-and-ops",
+   "WordPress",
+   "WP-CLI",
+   "DevOps",
+   "迁移"
+  ],
+  "dependencies": [
+   "WP-CLI 以及 WordPress 访问权限"
+  ]
+ },
+ "wp-playground": {
+  "name": "WordPress Playground",
+  "tagline": "本地与云端 WordPress Playground：通过 @wp-playground/cli 运行、蓝图构建与分享。",
+  "description": "WordPress 官方技能（wp-playground）。帮助无需托管即可启动 WordPress：通过 @wp-playground/cli 本地运行、使用蓝图实现可复现构建、发布到 playground.wordpress.net，以及在文档和测试中嵌入 Playground。",
+  "whatYouGet": [
+   "通过 @wp-playground/cli 在本地运行 WordPress",
+   "用于可复现场景的蓝图构建",
+   "发布与嵌入 Playground"
+  ],
+  "tags": [
+   "wp-playground",
+   "WordPress",
+   "Playground",
+   "蓝图",
+   "测试"
+  ],
+  "dependencies": [
+   "Node.js 20+（@wp-playground/cli）"
+  ]
+ },
+ "expo-router": {
+  "name": "Expo Router：导航",
+  "tagline": "Expo Router 中的路由：基于文件的路由、分组、动态段、带预览的 Link 以及文件夹结构。",
+  "description": "Expo 官方技能（expo-router）。帮助在 Expo Router 中构建导航：基于文件的路由、分组与动态段、文件夹组织、带预览和上下文菜单的 Link 组件、堆栈、标签页以及模态屏幕。",
+  "whatYouGet": [
+   "基于文件的路由、分组与动态段",
+   "带预览与上下文菜单的 Link",
+   "文件夹结构与路由类型"
+  ],
+  "tags": [
+   "expo-router",
+   "Expo",
+   "Expo Router",
+   "React Native",
+   "导航"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-native-ui": {
+  "name": "Expo 原生 UI",
+  "tagline": "原生质感的界面：Apple 设计规范、语义化颜色、原生控件、SF Symbols 与视觉效果。",
+  "description": "Expo 官方技能（expo-native-ui）。帮助打造美观、具有原生质感的 Expo 界面：Apple HIG 样式、语义化颜色与深色模式、原生控件、SF Symbols、媒体处理、视觉效果与渐变。",
+  "whatYouGet": [
+   "Apple HIG 样式与语义化颜色",
+   "原生控件与 SF Symbols",
+   "媒体、渐变与视觉效果"
+  ],
+  "tags": [
+   "expo-native-ui",
+   "Expo",
+   "iOS",
+   "原生 UI",
+   "React Native"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-ui": {
+  "name": "使用 @expo/ui 的原生组件",
+  "tagline": "借助 @expo/ui 包，在 React Native 中直接使用 iOS 上真正的 SwiftUI 和 Android 上的 Jetpack Compose。",
+  "description": "Expo 官方技能（expo-ui）。教你使用 @expo/ui 构建原生元素：底部面板、选择器、开关、上下文菜单，以及在外观和行为上与 iOS 和 Android 系统组件一致的其他控件。",
+  "whatYouGet": [
+   "iOS 上的 SwiftUI 与 Android 上的 Jetpack Compose",
+   "BottomSheet、选择器与系统控件",
+   "原生外观，无需自制的仿制实现"
+  ],
+  "tags": [
+   "expo-ui",
+   "Expo",
+   "@expo/ui",
+   "SwiftUI",
+   "Jetpack Compose"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-design-system": {
+  "name": "Expo 应用设计系统",
+  "tagline": "为 Expo 应用提供主题、设计令牌与可复用组件，避免风格不一致和模板化的界面。",
+  "description": "Expo 官方技能（expo-design-system）。帮助创建或扩展应用的主题、设计令牌与组件约定：修复样式不一致、千篇一律的“AI 界面”以及间距与颜色失控等问题。",
+  "whatYouGet": [
+   "应用主题与设计令牌",
+   "可复用组件的约定",
+   "一致的界面样式与状态"
+  ],
+  "tags": [
+   "expo-design-system",
+   "Expo",
+   "设计系统",
+   "设计令牌",
+   "主题"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-animation": {
+  "name": "React Native 与 Expo 中的动画",
+  "tagline": "Expo 中的动画：是否该使用动画、在哪个线程运行，以及如何在 Reanimated、Gesture Handler 与 Layout Animation 之间做选择。",
+  "description": "Expo 官方技能（expo-animation）。帮助按正确的顺序做出动画决策：是否真的需要动画、工作应运行在哪个线程、该选用哪些 API——Reanimated、Gesture Handler、Layout Animation——以及如何避免卡顿。",
+  "whatYouGet": [
+   "为动画选择合适的工具与线程",
+   "流畅的手势与布局动画",
+   "React Native 性能实践"
+  ],
+  "tags": [
+   "expo-animation",
+   "Expo",
+   "Reanimated",
+   "动画",
+   "React Native"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-data-fetching": {
+  "name": "Expo 中的数据获取",
+  "tagline": "Expo 中的 API 请求：fetch、React Query 与 SWR、身份验证、缓存、重试、离线模式与乐观更新。",
+  "description": "Expo 官方技能（expo-data-fetching）。帮助在 Expo 应用中实现和调试数据获取：fetch 调用、React Query 或 SWR、带身份验证的请求、缓存、重试、离线模式与乐观更新。",
+  "whatYouGet": [
+   "基于 React Query 或 SWR 的数据层",
+   "带身份验证的请求与缓存",
+   "重试、离线模式与乐观更新"
+  ],
+  "tags": [
+   "expo-data-fetching",
+   "Expo",
+   "React Query",
+   "fetch",
+   "数据"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "expo-module": {
+  "name": "Expo 原生模块",
+  "tagline": "使用 Expo Modules API 构建原生模块与原生视图：Swift、Kotlin、TypeScript 与 DSL。",
+  "description": "Expo 官方技能（expo-module）。帮助使用 Expo Modules API 为 Expo 编写自定义原生模块和视图：通过 DSL 定义模块、原生视图、事件、Swift 与 Kotlin 绑定以及 TypeScript 类型标注。",
+  "whatYouGet": [
+   "使用 Swift 与 Kotlin 编写原生模块",
+   "原生视图与事件",
+   "TypeScript 封装与 Expo Modules API"
+  ],
+  "tags": [
+   "expo-module",
+   "Expo",
+   "Expo Modules",
+   "Swift",
+   "Kotlin"
+  ],
+  "dependencies": [
+   "Node.js 20+ 以及 Xcode / Android Studio"
+  ]
+ },
+ "expo-web-to-native": {
+  "name": "使用 Expo 将 Web 应用迁移为原生应用",
+  "tagline": "使用 Expo 将 React Web 应用迁移到 iOS 和 Android 原生：路由、导航与平台 API。",
+  "description": "Expo 官方技能（expo-web-to-native）。帮助将现有的 Next.js 或 Vite Web 应用移植为移动端 Expo 应用：调整路由与导航，用原生 API 替换 Web API，并接入平台能力。",
+  "whatYouGet": [
+   "从 React Web 到 Expo 的迁移方案",
+   "用原生导航和 API 替换 Web 实现",
+   "调用 iOS 与 Android 平台能力"
+  ],
+  "tags": [
+   "expo-web-to-native",
+   "Expo",
+   "迁移",
+   "React Native",
+   "web-to-native"
+  ],
+  "dependencies": [
+   "Node.js 20+ 以及 Expo CLI"
+  ]
+ },
+ "eas-update": {
+  "name": "EAS Update：OTA 更新",
+  "tagline": "通过 expo-updates 和 EAS CLI 配置并发布 JavaScript 与资源的 OTA 更新。",
+  "description": "Expo 官方技能（eas-update）。帮助搭建 OTA 更新：配置 expo-updates 与通道、通过 EAS CLI 发布更新、检查与原生构建的兼容性，并回滚有问题的发布版本。",
+  "whatYouGet": [
+   "配置 expo-updates 与通道",
+   "通过 EAS CLI 发布 OTA 更新",
+   "兼容性检查与回滚"
+  ],
+  "tags": [
+   "eas-update",
+   "Expo",
+   "EAS Update",
+   "OTA",
+   "更新"
+  ],
+  "dependencies": [
+   "EAS CLI 与 Expo 账户"
+  ]
+ },
+ "eas-app-stores": {
+  "name": "EAS：构建并发布到应用商店",
+  "tagline": "通过 EAS 构建 iOS 和 Android 应用，并发布到 TestFlight、App Store 与 Google Play。",
+  "description": "Expo 官方技能（eas-app-stores）。帮助使用 EAS 构建并发布应用：为 Expo 和 React Native 项目配置构建配置文件、签名证书与密钥，上传到 TestFlight 和 App Store，并提交至 Google Play。",
+  "whatYouGet": [
+   "适用于 iOS 与 Android 的 EAS 构建配置文件",
+   "签名证书与密钥",
+   "发布到 TestFlight、App Store 与 Google Play"
+  ],
+  "tags": [
+   "eas-app-stores",
+   "Expo",
+   "EAS",
+   "App Store",
+   "Google Play"
+  ],
+  "dependencies": [
+   "EAS CLI 以及 App Store / Google Play 账户"
+  ]
+ },
+ "prisma-orm-setup": {
+  "name": "Prisma ORM 配置",
+  "tagline": "安装 Prisma ORM 并连接数据库：Prisma 6、7 和 8、DATABASE_URL、客户端生成与诊断。",
+  "description": "Prisma 官方技能（prisma-orm-setup）。帮助在应用中配置 Prisma ORM，或修复 Prisma 6、7 或 8 现有项目的连接问题：schema、DATABASE_URL、客户端生成、驱动以及常见连接错误。",
+  "whatYouGet": [
+   "将 Prisma 连接到数据库",
+   "Schema、客户端生成与迁移",
+   "诊断连接问题"
+  ],
+  "tags": [
+   "prisma-orm-setup",
+   "Prisma",
+   "ORM",
+   "数据库",
+   "配置"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-client-api": {
+  "name": "Prisma Client API",
+  "tagline": "Prisma Client 参考：查询、筛选、运算符、CRUD 方法、关联与字段选择。",
+  "description": "Prisma 官方技能（prisma-client-api）。帮助使用 Prisma Client 编写数据库查询：查询与筛选模式、运算符、CRUD 操作、关联、嵌套选择、事务以及客户端方法。",
+  "whatYouGet": [
+   "筛选、运算符与排序",
+   "CRUD、关联与嵌套选择",
+   "事务与 Prisma Client 方法"
+  ],
+  "tags": [
+   "prisma-client-api",
+   "Prisma",
+   "Prisma Client",
+   "查询",
+   "TypeScript"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-cli": {
+  "name": "Prisma CLI",
+  "tagline": "适用于 Prisma 7 的 Prisma CLI 命令：init、generate、migrate、db push 及其他日常工作流。",
+  "description": "Prisma 官方技能（prisma-cli）。面向现有 Prisma 7 项目的 Prisma 命令行参考：初始化、客户端生成、迁移、schema 同步与数据库操作。",
+  "whatYouGet": [
+   "init、generate 与 migrate 命令",
+   "在终端中操作 schema 与数据库",
+   "Prisma 7 工作流"
+  ],
+  "tags": [
+   "prisma-cli",
+   "Prisma",
+   "CLI",
+   "迁移",
+   "终端"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "prisma-postgres-setup": {
+  "name": "Prisma Postgres",
+  "tagline": "在尚无数据库时，创建或复用 Prisma Postgres 数据库并连接你的应用。",
+  "description": "Prisma 官方技能（prisma-postgres-setup）。适用于项目需要数据库的场景：帮助创建或复用 Prisma Postgres、获取连接字符串，并配置应用与之对接。",
+  "whatYouGet": [
+   "创建或复用 Prisma Postgres",
+   "连接字符串与环境配置",
+   "为新项目快速配置数据库并上手"
+  ],
+  "tags": [
+   "prisma-postgres-setup",
+   "Prisma",
+   "Postgres",
+   "数据库",
+   "快速上手"
+  ],
+  "dependencies": [
+   "Node.js 20+"
+  ]
+ },
+ "obsidian-markdown": {
+  "name": "Obsidian 风格 Markdown",
+  "tagline": "以 Obsidian 格式创建和编辑笔记：Wiki 链接、嵌入、标注块、属性及其他语法。",
+  "description": "Obsidian 官方技能（obsidian-markdown）。教智能体运用 Obsidian 特性编写和编辑笔记库中的 Markdown 文件：Wiki 链接 [[...]]、嵌入、标注块、属性（frontmatter）以及 Obsidian 专属语法扩展。",
+  "whatYouGet": [
+   "Wiki 链接、嵌入与标注",
+   "笔记属性与合法的 frontmatter",
+   "Obsidian 能够识别的语法"
+  ],
+  "tags": [
+   "obsidian-markdown",
+   "Obsidian",
+   "Markdown",
+   "笔记",
+   "Wiki 链接"
+  ]
+ },
+ "obsidian-bases": {
+  "name": "Obsidian Bases",
+  "tagline": ".base 文件：在笔记库中构建类数据库表格的视图、筛选、公式与汇总。",
+  "description": "Obsidian 官方技能（obsidian-bases）。帮助创建和编辑 Obsidian Bases（.base）：配置视图、筛选、公式与汇总值，无需插件即可将笔记库中的笔记变为表格和列表。",
+  "whatYouGet": [
+   "表格与列表形式的 .base 文件",
+   "筛选、公式与排序",
+   "跨笔记的汇总值"
+  ],
+  "tags": [
+   "obsidian-bases",
+   "Obsidian",
+   "Bases",
+   "数据库",
+   "笔记"
+  ]
+ },
+ "json-canvas": {
+  "name": "JSON Canvas",
+  "tagline": "可视化 .canvas 画板：采用开放 JSON Canvas 格式的节点、连线、分组与卡片。",
+  "description": "Obsidian 官方技能（json-canvas）。帮助创建和编辑 .canvas 文件：文本与文件节点、卡片、分组、连线，以及在 Obsidian 无限画布上布置元素。",
+  "whatYouGet": [
+   "以 JSON Canvas 格式创建 .canvas 画板",
+   "节点、分组、连线与嵌套卡片",
+   "兼容 Obsidian Canvas"
+  ],
+  "tags": [
+   "json-canvas",
+   "Obsidian",
+   "Canvas",
+   "JSON Canvas",
+   "画板"
+  ]
+ },
+ "obsidian-cli": {
+  "name": "Obsidian CLI",
+  "tagline": "在终端中管理 Obsidian 笔记库：读取、创建和搜索笔记、任务、属性与插件。",
+  "description": "Obsidian 官方技能（obsidian-cli）。帮助通过 Obsidian CLI 操作笔记库：读取、创建和搜索笔记，并管理任务、属性与插件，无需手动打开应用。",
+  "whatYouGet": [
+   "通过 CLI 读取、创建和搜索笔记",
+   "处理任务与属性",
+   "管理插件与笔记库设置"
+  ],
+  "tags": [
+   "obsidian-cli",
+   "Obsidian",
+   "CLI",
+   "笔记",
+   "终端"
+  ],
+  "dependencies": [
+   "Obsidian 与 Obsidian CLI"
+  ]
+ },
+ "defuddle": {
+  "name": "Defuddle：将 HTML 转换为整洁的 Markdown",
+  "tagline": "使用 Defuddle CLI 从网页中提取整洁的 Markdown——不含菜单、广告或杂乱内容。",
+  "description": "Obsidian 官方技能（defuddle）。教智能体使用 Defuddle CLI 提取网页正文并保存为整洁的 Markdown——无论是做笔记、调研，还是将文章存入笔记库都很方便。",
+  "whatYouGet": [
+   "从任意文章提取整洁的 Markdown",
+   "不含导航、广告或冗余标记",
+   "轻松将来源保存为笔记"
+  ],
+  "tags": [
+   "defuddle",
+   "Obsidian",
+   "Defuddle",
+   "Markdown",
+   "网页"
+  ]
+ },
+ "planetscale-postgres": {
+  "name": "PostgreSQL 最佳实践",
+  "tagline": "PostgreSQL 最佳实践：查询优化、连接诊断与性能调优。",
+  "description": "PlanetScale 官方技能（postgres）。汇集实用的 Postgres 指南：分析慢查询、索引、执行计划，处理连接问题，以及诊断常见性能问题。",
+  "whatYouGet": [
+   "查询与索引优化",
+   "诊断连接问题",
+   "Postgres 性能实践"
+  ],
+  "tags": [
+   "postgres",
+   "PostgreSQL",
+   "SQL",
+   "优化",
+   "PlanetScale"
+  ]
+ },
+ "planetscale-mysql": {
+  "name": "MySQL 与 InnoDB",
+  "tagline": "设计与审查 MySQL/InnoDB：schema、索引、查询调优、事务与运维。",
+  "description": "PlanetScale 官方技能（mysql）。帮助规划和审查 MySQL 与 InnoDB 相关工作：创建和修改表、索引、查询优化、事务以及数据库维护操作。",
+  "whatYouGet": [
+   "契合 InnoDB 的 schema 与索引",
+   "查询与事务调优",
+   "MySQL 运维实践"
+  ],
+  "tags": [
+   "mysql",
+   "MySQL",
+   "InnoDB",
+   "SQL",
+   "PlanetScale"
+  ]
+ },
+ "planetscale-vitess": {
+  "name": "Vitess 与 PlanetScale",
+  "tagline": "面向 PlanetScale 数据库的 Vitess 实践：查询优化、连接与分片。",
+  "description": "PlanetScale 官方技能（vitess）。帮助处理 Vitess 数据库相关工作：查询最佳实践、连接诊断、分布式数据库的限制，以及针对 PlanetScale 架构的优化。",
+  "whatYouGet": [
+   "面向 Vitess 的查询优化",
+   "连接诊断",
+   "兼顾分片数据库的特殊性"
+  ],
+  "tags": [
+   "vitess",
+   "Vitess",
+   "PlanetScale",
+   "MySQL",
+   "分片"
+  ]
+ },
+ "planetscale-neki": {
+  "name": "Neki：分布式 Postgres",
+  "tagline": "使用 PlanetScale 的分布式 Postgres——Neki：连接、数据拓扑、分片键与查询。",
+  "description": "PlanetScale 官方技能（neki）。帮助连接 Neki 并为分片 Postgres 设计数据：拓扑与分片键、查询特性，以及分布式数据库的常见限制。",
+  "whatYouGet": [
+   "连接 Neki 并选择分片键",
+   "基于拓扑的数据设计",
+   "针对分布式 Postgres 的查询"
+  ],
+  "tags": [
+   "neki",
+   "Neki",
+   "PlanetScale",
+   "Postgres",
+   "分片"
+  ]
+ },
+ "mcp-context7": {
+  "name": "Context7：库文档",
+  "tagline": "让智能体在上下文中直接获取最新的库与框架文档及代码示例。",
+  "description": "由 Upstash 提供的 Context7 MCP 服务器。按库名查找文档和代码示例，让智能体依据最新 API 编写代码，而不是依赖记忆。",
+  "whatYouGet": [
+   "热门库的最新文档",
+   "对应版本的代码示例",
+   "减少 API 幻觉"
+  ],
+  "tags": [
+   "文档",
+   "库",
+   "Upstash"
+  ],
+  "fields": {
+   "CONTEXT7_API_KEY": {
+    "label": "Context7 API 密钥",
+    "help": "可选：仅在需要更高请求速率限制时使用。前往 context7.com/dashboard 获取密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-playwright": {
+  "name": "Playwright：浏览器自动化",
+  "tagline": "操控真实的浏览器：页面导航、点击、表单填写、截图与页面读取。",
+  "description": "Microsoft 的 Playwright MCP 服务器。通过结构化的页面快照让智能体操作浏览器：页面导航、表单填写、点击、截图与 UI 检查。",
+  "whatYouGet": [
+   "页面导航与操作",
+   "页面快照与截图",
+   "在真实浏览器中测试场景"
+  ],
+  "tags": [
+   "浏览器",
+   "自动化",
+   "测试",
+   "Microsoft"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-chrome-devtools": {
+  "name": "Chrome DevTools",
+  "tagline": "在 Chrome 中调试页面：性能、网络请求、控制台与截图。",
+  "description": "Google 的 Chrome DevTools MCP 服务器。让智能体在 Chrome 中打开页面、录制性能追踪、检查网络请求与控制台，并查看 DOM。",
+  "whatYouGet": [
+   "性能录制与分析",
+   "检查网络请求与控制台",
+   "截图与 DOM 检查"
+  ],
+  "tags": [
+   "Chrome",
+   "DevTools",
+   "调试",
+   "性能"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Google Chrome"
+  ]
+ },
+ "mcp-figma": {
+  "name": "Figma MCP",
+  "tagline": "让智能体读取 Figma 设计稿：图层、样式与布局——据此按设计构建 UI。",
+  "description": "Figma MCP 服务器（Framelink）。通过 API 获取所选 Figma 画框的数据，并为智能体简化整理：布局、字体样式、颜色与变量，让实现更贴近设计。",
+  "whatYouGet": [
+   "读取 Figma 画框与图层",
+   "样式、颜色与布局属性",
+   "首次尝试即可将设计稿转为代码"
+  ],
+  "tags": [
+   "Figma",
+   "设计",
+   "布局",
+   "Framelink"
+  ],
+  "fields": {
+   "FIGMA_API_KEY": {
+    "label": "Figma 个人访问令牌",
+    "help": "Figma → 设置 → 安全 → 个人访问令牌。为该集成授予访问智能体所需文件的权限。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Figma API 令牌"
+  ]
+ },
+ "mcp-github": {
+  "name": "GitHub",
+  "tagline": "在对话中直接使用 GitHub 仓库、议题、拉取请求与代码搜索。",
+  "description": "GitHub 官方参考服务器。让智能体读取仓库与文件、处理议题和拉取请求、搜索代码并发起讨论。",
+  "whatYouGet": [
+   "读取仓库、文件与提交",
+   "议题与拉取请求",
+   "代码与用户搜索"
+  ],
+  "tags": [
+   "GitHub",
+   "git",
+   "议题",
+   "拉取请求"
+  ],
+  "fields": {
+   "GITHUB_PERSONAL_ACCESS_TOKEN": {
+    "label": "GitHub 个人访问令牌",
+    "help": "GitHub → 设置 → 开发者设置 → 个人访问令牌。需要 repo 权限范围（组织则还需 read:org）。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-filesystem": {
+  "name": "文件系统",
+  "tagline": "在允许的文件夹中读取、写入、搜索和编辑文件。",
+  "description": "官方文件系统参考服务器。让智能体访问指定目录中的文件：读取、写入、精准编辑、搜索与元数据。默认使用用户的主文件夹。",
+  "whatYouGet": [
+   "读取与写入文件",
+   "精准编辑与搜索",
+   "目录列表与元数据"
+  ],
+  "tags": [
+   "文件",
+   "文件系统",
+   "本地",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-memory": {
+  "name": "知识图谱",
+  "tagline": "以实体、关系和观测构成的图谱，为智能体提供长期记忆。",
+  "description": "官方记忆参考服务器。将实体、关系和观测存储在本地 JSON 文件中，让智能体跨会话回忆上下文。",
+  "whatYouGet": [
+   "实体、关系与观测",
+   "跨会话回忆",
+   "以 JSON 文件本地存储"
+  ],
+  "tags": [
+   "长期记忆",
+   "记忆",
+   "知识图谱",
+   "Anthropic"
+  ],
+  "fields": {
+   "MEMORY_FILE_PATH": {
+    "label": "知识图谱文件",
+    "help": "知识图谱 JSON 文件的路径。默认为 ~/.skillport/memory.json。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-sequential-thinking": {
+  "name": "顺序思考",
+  "tagline": "面向复杂任务的分步推理，支持分支探索与假设修正。",
+  "description": "官方顺序思考参考服务器。帮助智能体将复杂任务拆解为循序渐进的步骤，探索分支方案并修正结论。",
+  "whatYouGet": [
+   "分步推理",
+   "分支探索与假设修正",
+   "拆解复杂的多步骤任务"
+  ],
+  "tags": [
+   "推理",
+   "思考",
+   "规划",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-time": {
+  "name": "时间与时区",
+  "tagline": "获取当前时间与时区转换——让智能体不再弄错日期。",
+  "description": "Python 时间参考服务器。返回任意时区的当前时间，并支持时区之间的时间换算。通过 uvx 运行。",
+  "whatYouGet": [
+   "任意时区的当前时间",
+   "时区之间换算",
+   "安排会议不再混淆日期"
+  ],
+  "tags": [
+   "时间",
+   "时区",
+   "时间",
+   "Python"
+  ],
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-fetch": {
+  "name": "网页获取",
+  "tagline": "获取网页并将其转换为 Markdown 供智能体阅读。",
+  "description": "Python 抓取参考服务器。按 URL 下载页面，提取正文并以 Markdown 返回——非常适合阅读文档和文章。",
+  "whatYouGet": [
+   "按 URL 获取页面",
+   "HTML 转 Markdown",
+   "阅读文档与文章"
+  ],
+  "tags": [
+   "网页",
+   "抓取",
+   "Markdown",
+   "Python"
+  ],
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-git": {
+  "name": "Git 仓库",
+  "tagline": "操作本地 Git 仓库：状态、历史、差异、提交与分支。",
+  "description": "Python Git 参考服务器。让智能体查看状态与历史、比较分支、搜索提交，并在本地仓库中进行更改。",
+  "whatYouGet": [
+   "状态、差异与提交历史",
+   "分支、标签与检出",
+   "提交与文件查看"
+  ],
+  "tags": [
+   "git",
+   "仓库",
+   "提交",
+   "Python"
+  ],
+  "fields": {
+   "REPOSITORY": {
+    "label": "默认仓库",
+    "help": "可选：默认 Git 仓库的路径。可留空，并在每次请求时指定。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-notion": {
+  "name": "Notion",
+  "tagline": "搜索、读取并创建 Notion 页面和数据库。",
+  "description": "Notion 官方 MCP 服务器。为智能体提供 Notion API 工具：搜索页面、读取内容、创建与更新页面及数据库条目。",
+  "whatYouGet": [
+   "搜索与读取页面",
+   "创建与更新页面",
+   "操作数据库"
+  ],
+  "tags": [
+   "Notion",
+   "笔记",
+   "知识库",
+   "效率"
+  ],
+  "fields": {
+   "NOTION_TOKEN": {
+    "label": "内部集成令牌",
+    "help": "Notion → 设置 → 连接 → 开发或管理集成 → 创建内部集成。然后通过“··· → 连接”授予该集成访问所需页面的权限。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-sentry": {
+  "name": "Sentry",
+  "tagline": "在对话中处理 Sentry 错误、堆栈跟踪、版本发布与项目——快速排查故障。",
+  "description": "Sentry 官方 MCP 服务器。帮助智能体排查错误与性能问题：按项目搜索问题、读取事件与堆栈跟踪，并查看版本发布。",
+  "whatYouGet": [
+   "搜索与查看问题",
+   "堆栈跟踪与事件详情",
+   "版本发布与项目信息"
+  ],
+  "tags": [
+   "Sentry",
+   "错误",
+   "监控",
+   "DevOps"
+  ],
+  "fields": {
+   "SENTRY_AUTH_TOKEN": {
+    "label": "Sentry 认证令牌",
+    "help": "可留空：首次启动时，服务器会提示你通过浏览器登录（npx -y @sentry/mcp-server auth login）。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-supabase": {
+  "name": "Supabase",
+  "tagline": "Supabase 数据库、表、迁移、日志与文档。",
+  "description": "Supabase 官方 MCP 服务器。让智能体访问 Supabase 项目：查看表和迁移列表、执行 SQL、查看日志与安全建议——权限范围取决于令牌。",
+  "whatYouGet": [
+   "表与迁移列表",
+   "SQL 查询与模式变更",
+   "日志与安全建议"
+  ],
+  "tags": [
+   "Supabase",
+   "Postgres",
+   "数据库",
+   "SQL"
+  ],
+  "fields": {
+   "SUPABASE_ACCESS_TOKEN": {
+    "label": "Supabase 个人访问令牌",
+    "help": "supabase.com/dashboard/account/tokens → 生成新令牌。"
+   },
+   "PROJECT_REF": {
+    "label": "项目引用（可选）",
+    "help": "仪表板 URL 中的项目标识符。可省略——省略后将在对话框中选取项目。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-neon": {
+  "name": "Neon Postgres",
+  "tagline": "管理 Neon 项目和分支，运行 SQL 查询并应用迁移。",
+  "description": "Neon 官方 MCP 服务器。让智能体创建项目和分支、运行 SQL 查询、应用迁移，并探索 Neon 数据库模式。",
+  "whatYouGet": [
+   "Neon 项目与分支",
+   "SQL 查询与迁移",
+   "数据库模式探索"
+  ],
+  "tags": [
+   "Neon",
+   "Postgres",
+   "数据库",
+   "无服务器"
+  ],
+  "fields": {
+   "NEON_API_KEY": {
+    "label": "Neon API 密钥",
+    "help": "console.neon.tech → 账户设置 → API 密钥 → 创建新的 API 密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-postgres": {
+  "name": "PostgreSQL",
+  "tagline": "只读访问 PostgreSQL 模式与数据。",
+  "description": "PostgreSQL 参考服务器。通过连接字符串连接数据库，并为智能体提供读取表结构和执行 SELECT 查询的工具。",
+  "whatYouGet": [
+   "查看表结构",
+   "只读 SQL 查询",
+   "探索数据而不必担心造成更改"
+  ],
+  "tags": [
+   "PostgreSQL",
+   "SQL",
+   "数据库",
+   "只读"
+  ],
+  "fields": {
+   "DATABASE_URL": {
+    "label": "连接字符串",
+    "help": "数据库连接字符串。该服务器以只读模式运行。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-mongodb": {
+  "name": "MongoDB",
+  "tagline": "使用 MongoDB 与 Atlas：集合、聚合、索引和模式——全程只读模式。",
+  "description": "MongoDB 官方 MCP 服务器。可连接集群或本地数据库，探索集合与文档、构建聚合，并提供索引建议。安装时使用 --readOnly 标志。",
+  "whatYouGet": [
+   "查看集合与文档",
+   "只读聚合与索引",
+   "数据模式提示"
+  ],
+  "tags": [
+   "MongoDB",
+   "数据库",
+   "NoSQL",
+   "Atlas"
+  ],
+  "fields": {
+   "MDB_MCP_CONNECTION_STRING": {
+    "label": "连接字符串",
+    "help": "MongoDB 集群或本地数据库的连接字符串。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-brave-search": {
+  "name": "Brave Search",
+  "tagline": "通过 Brave Search API 进行网页搜索、新闻、图片、视频和本地搜索。",
+  "description": "Brave Search 官方 MCP 服务器。为智能体提供网络搜索工具：带摘要的搜索结果、新闻、图片、视频，以及页面内容总结。",
+  "whatYouGet": [
+   "网页搜索与新闻",
+   "图片与视频搜索",
+   "本地搜索与内容总结"
+  ],
+  "tags": [
+   "搜索",
+   "网页",
+   "新闻",
+   "Brave"
+  ],
+  "fields": {
+   "BRAVE_API_KEY": {
+    "label": "Brave Search API 密钥",
+    "help": "api.search.brave.com → 订阅套餐（提供免费套餐），然后复制 API 密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-tavily": {
+  "name": "Tavily",
+  "tagline": "专为 AI 智能体打造的网页搜索、内容提取与研究工具。",
+  "description": "Tavily MCP 服务器。提供网页搜索、页面内容提取与深度研究工具——搜索结果针对大语言模型优化。",
+  "whatYouGet": [
+   "面向 AI 的网页搜索",
+   "提取页面内容",
+   "研究模式"
+  ],
+  "tags": [
+   "搜索",
+   "研究",
+   "网页",
+   "Tavily"
+  ],
+  "fields": {
+   "TAVILY_API_KEY": {
+    "label": "Tavily API 密钥",
+    "help": "app.tavily.com → API 密钥。提供免费套餐，但请求次数有限。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-firecrawl": {
+  "name": "Firecrawl",
+  "tagline": "抓取、爬取和搜索网站，并将页面转换为 Markdown。",
+  "description": "Firecrawl MCP 服务器。可抓取单个页面和整个网站、搜索网络并提取结构化数据，返回干净的 Markdown 或 JSON。",
+  "whatYouGet": [
+   "将页面抓取为 Markdown",
+   "爬取网站与页面映射",
+   "网页搜索与数据提取"
+  ],
+  "tags": [
+   "搜索",
+   "抓取",
+   "爬取",
+   "Firecrawl"
+  ],
+  "fields": {
+   "FIRECRAWL_API_KEY": {
+    "label": "Firecrawl API 密钥",
+    "help": "firecrawl.dev → 仪表板 → API 密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-perplexity": {
+  "name": "Perplexity",
+  "tagline": "Perplexity 网页搜索与带来源引用的回答。",
+  "description": "Perplexity 官方 MCP 服务器。为智能体提供 Perplexity 搜索与对话工具：针对问题给出附来源引用的实时回答，并支持深度研究。",
+  "whatYouGet": [
+   "附来源链接的回答",
+   "搜索时事",
+   "对话模式与研究模式"
+  ],
+  "tags": [
+   "搜索",
+   "Perplexity",
+   "研究",
+   "来源"
+  ],
+  "fields": {
+   "PERPLEXITY_API_KEY": {
+    "label": "Perplexity API 密钥",
+    "help": "perplexity.ai → 设置 → API → 生成 API 密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-exa": {
+  "name": "Exa",
+  "tagline": "基于神经网络的网页搜索与研究：语义搜索、页面、公司与人物。",
+  "description": "Exa MCP 服务器。利用 Exa 索引进行语义网页搜索：按语义查找页面、提取内容、调研公司并执行多步骤研究。",
+  "whatYouGet": [
+   "语义网页搜索",
+   "提取页面内容",
+   "调研公司与人物"
+  ],
+  "tags": [
+   "搜索",
+   "语义",
+   "研究",
+   "Exa"
+  ],
+  "fields": {
+   "EXA_API_KEY": {
+    "label": "Exa API 密钥",
+    "help": "dashboard.exa.ai → API 密钥。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-airtable": {
+  "name": "Airtable",
+  "tagline": "读写 Airtable Base：表结构、记录与筛选。",
+  "description": "Airtable MCP 服务器。让智能体探索 Base 模式、读取和创建记录、更新单元格，并使用筛选和排序。",
+  "whatYouGet": [
+   "Base 与表结构",
+   "读取与写入记录",
+   "筛选与排序"
+  ],
+  "tags": [
+   "Airtable",
+   "数据库",
+   "数据表",
+   "无代码"
+  ],
+  "fields": {
+   "AIRTABLE_API_KEY": {
+    "label": "Airtable 个人访问令牌",
+    "help": "airtable.com/create/tokens → 创建一个令牌，需包含 schema.bases:read、data.records:read、data.records:write 权限范围，并可访问所需的 Base。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-desktop-commander": {
+  "name": "Desktop Commander",
+  "tagline": "操作电脑上的终端与文件：长时间运行的命令、进程、文件编辑与截图。",
+  "description": "Desktop Commander MCP 服务器。让智能体在本地操作终端与文件：运行命令和后台进程、读取文件并进行精准编辑，以及搜索文件。",
+  "whatYouGet": [
+   "运行命令与后台进程",
+   "读取文件并进行精准编辑",
+   "文件搜索与截图"
+  ],
+  "tags": [
+   "终端",
+   "文件",
+   "进程",
+   "桌面"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-browserbase": {
+  "name": "Browserbase",
+  "tagline": "面向智能体的云端浏览器：导航、数据提取与页面操作。",
+  "description": "Browserbase MCP 服务器。在由 Stagehand 驱动的 Browserbase 云端运行浏览器会话：智能体可以打开网站、提取数据、填写表单并截取快照。",
+  "whatYouGet": [
+   "云端浏览器会话",
+   "数据提取与页面操作",
+   "截图与调试"
+  ],
+  "tags": [
+   "浏览器",
+   "自动化",
+   "云端",
+   "Browserbase"
+  ],
+  "fields": {
+   "BROWSERBASE_API_KEY": {
+    "label": "Browserbase API 密钥",
+    "help": "browserbase.com → 设置 → API 密钥。"
+   },
+   "BROWSERBASE_PROJECT_ID": {
+    "label": "项目 ID",
+    "help": "browserbase.com → 设置 → 项目 ID。"
+   },
+   "GEMINI_API_KEY": {
+    "label": "Google Gemini API 密钥",
+    "help": "可选：Stagehand 的 AI 模式需要此项。可在 Google AI Studio 获取。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Browserbase 账户"
+  ]
+ },
+ "mcp-everything": {
+  "name": "测试 MCP（Everything）",
+  "tagline": "具备全部 MCP 能力的演示服务器，可用来验证连接是否正常。",
+  "description": "Everything 参考服务器。涵盖 MCP 的全部能力：工具、资源、提示词、采样与长时间运行的任务。便于检查智能体能否正确识别 MCP 服务器。",
+  "whatYouGet": [
+   "所有 MCP 工具与资源类型",
+   "检查智能体能否识别 MCP 服务器",
+   "用于测试的沙盒"
+  ],
+  "tags": [
+   "测试",
+   "验证",
+   "MCP",
+   "Anthropic"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-linear-remote": {
+  "name": "Linear（官方 MCP）",
+  "tagline": "Linear 官方 MCP 服务器：议题、项目、周期、评论与工作区搜索。",
+  "description": "远程 Linear MCP 服务器。通过 OAuth 连接你的工作区，并为智能体提供搜索和创建议题、更新状态，以及处理项目、周期和评论的工具。",
+  "whatYouGet": [
+   "Linear 议题、项目与周期",
+   "创建与更新议题",
+   "工作区搜索"
+  ],
+  "tags": [
+   "Linear",
+   "议题",
+   "项目",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Linear 账户"
+  ]
+ },
+ "mcp-atlassian-remote": {
+  "name": "Atlassian：Jira 与 Confluence",
+  "tagline": "Atlassian 官方远程 MCP：通过 OAuth 使用 Jira、Confluence 与 Compass。",
+  "description": "远程 Atlassian MCP 服务器。让智能体访问 Jira、Confluence 和 Compass：搜索和创建议题、读取和编辑页面，以及处理团队项目与文档。",
+  "whatYouGet": [
+   "Jira 议题及其状态",
+   "Confluence 页面",
+   "Compass 组件"
+  ],
+  "tags": [
+   "Atlassian",
+   "Jira",
+   "Confluence",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Atlassian 账户（Jira / Confluence）"
+  ]
+ },
+ "mcp-stripe": {
+  "name": "Stripe（官方 MCP）",
+  "tagline": "Stripe 文档、API 与账户：支付、客户、发票及错误排查。",
+  "description": "Stripe 官方 MCP 服务器。可配合 Stripe 文档与 API 使用：帮助构建和调试支付集成，并在权限范围内管理账户中的客户、发票和订阅。",
+  "whatYouGet": [
+   "访问 Stripe 文档",
+   "处理支付与客户",
+   "全账户搜索与调试"
+  ],
+  "tags": [
+   "Stripe",
+   "支付",
+   "API",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Stripe 账户"
+  ]
+ },
+ "mcp-vercel-remote": {
+  "name": "Vercel（官方 MCP）",
+  "tagline": "通过官方远程 MCP 访问 Vercel 项目、部署、日志与文档。",
+  "description": "Vercel 官方 MCP 服务器。让智能体查看项目与部署、读取构建日志和函数日志、搜索 Vercel 文档，并执行常见的账户操作。",
+  "whatYouGet": [
+   "Vercel 项目与部署",
+   "构建与函数日志",
+   "Vercel 文档搜索"
+  ],
+  "tags": [
+   "Vercel",
+   "部署",
+   "日志",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Vercel 账户"
+  ]
+ },
+ "mcp-figma-remote": {
+  "name": "Figma（官方远程 MCP）",
+  "tagline": "面向代码的 Figma 设计上下文：设计 → 代码、代码 → 设计、截图与变量。",
+  "description": "Figma 官方远程 MCP 服务器。为智能体提供生成代码的设计上下文，支持将代码推回设计、为所选内容截图、使用变量和搜索组件，并通过 OAuth 访问你的文件。",
+  "whatYouGet": [
+   "设计转代码与代码转设计",
+   "Figma 截图与变量",
+   "组件与样式搜索"
+  ],
+  "tags": [
+   "Figma",
+   "设计",
+   "代码",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Figma 账户"
+  ]
+ },
+ "mcp-cloudflare-docs": {
+  "name": "Cloudflare 文档",
+  "tagline": "直接从智能体快速搜索最新的 Cloudflare 文档，无需授权。",
+  "description": "远程 Cloudflare 文档 MCP 服务器。智能体无需登录，即可在最新文档中查找有关 Workers、Pages、R2、D1、AI 服务及其他 Cloudflare 产品的答案。",
+  "whatYouGet": [
+   "Cloudflare 文档搜索",
+   "最新示例与 API",
+   "无需授权"
+  ],
+  "tags": [
+   "Cloudflare",
+   "文档",
+   "搜索"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-deepwiki": {
+  "name": "DeepWiki：仓库 Wiki",
+  "tagline": "基于 DeepWiki 的仓库维基，解答关于任意公开 GitHub 仓库的问题：架构、模块与关联关系。",
+  "description": "Cognition 提供的远程 DeepWiki MCP 服务器。只需提供公开 GitHub 仓库链接，智能体即可阅读生成的文档，询问有关架构和代码组织方式的问题，并获得附有源码链接的答案。",
+  "whatYouGet": [
+   "公开仓库文档",
+   "架构与模块问答",
+   "无需设置或授权"
+  ],
+  "tags": [
+   "DeepWiki",
+   "GitHub",
+   "文档",
+   "搜索"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-microsoft-learn": {
+  "name": "Microsoft Learn",
+  "tagline": "Microsoft Learn 官方知识：Azure、.NET、Microsoft 365、Copilot 等。",
+  "description": "远程 Microsoft Learn MCP 服务器。无需授权，即可搜索并引用 Microsoft 关于 Azure、.NET、Microsoft 365、Copilot、Power Platform 及其他产品的最新学习资料与文档。",
+  "whatYouGet": [
+   "Microsoft 文档与教程",
+   "Azure、.NET、Microsoft 365 与 Copilot",
+   "原始来源链接"
+  ],
+  "tags": [
+   "Microsoft",
+   "Azure",
+   "文档",
+   "搜索"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-grep-app": {
+  "name": "grep.app：代码搜索",
+  "tagline": "在数十万个开源仓库中搜索代码：支持正则表达式与真实示例。",
+  "description": "远程 grep.app MCP 服务器。让智能体用正则表达式搜索公开 GitHub 仓库中的代码片段，按语言和仓库筛选，并查找真实的 API 使用示例。",
+  "whatYouGet": [
+   "在公开仓库中搜索代码",
+   "正则表达式查询与筛选",
+   "真实 API 使用示例"
+  ],
+  "tags": [
+   "grep.app",
+   "代码搜索",
+   "GitHub",
+   "正则表达式"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-huggingface": {
+  "name": "Hugging Face：模型与数据集",
+  "tagline": "通过官方 MCP 访问 Hugging Face 模型与数据集目录、文档及生态资源。",
+  "description": "Hugging Face 官方远程 MCP 服务器。智能体可搜索模型、数据集和 Spaces，阅读文档与模型卡片；通过 OAuth 登录后，还可使用你的账户功能。",
+  "whatYouGet": [
+   "模型与数据集搜索",
+   "文档与模型卡片",
+   "Hugging Face 生态工具"
+  ],
+  "tags": [
+   "Hugging Face",
+   "模型",
+   "数据集",
+   "机器学习"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）"
+  ]
+ },
+ "mcp-netlify": {
+  "name": "Netlify",
+  "tagline": "Netlify 站点、部署、表单与函数：管理项目并查阅文档。",
+  "description": "Netlify 官方 MCP 服务器。帮助创建和部署站点、查看日志与项目状态、管理环境变量和表单，并搜索 Netlify 文档以获取答案。",
+  "whatYouGet": [
+   "创建与部署站点",
+   "项目、表单与环境变量",
+   "Netlify 文档"
+  ],
+  "tags": [
+   "Netlify",
+   "部署",
+   "托管",
+   "Web"
+  ],
+  "fields": {
+   "NETLIFY_PERSONAL_ACCESS_TOKEN": {
+    "label": "Netlify 个人访问令牌",
+    "help": "可选：未提供令牌时，可查阅文档并创建新站点；提供令牌后，可管理你的站点。创建方式：app.netlify.com → 用户设置 → 应用 → 个人访问令牌。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Netlify 账户"
+  ]
+ },
+ "mcp-browsermcp": {
+  "name": "Browser MCP",
+  "tagline": "通过浏览器扩展控制真实的 Chrome 浏览器：点击、输入、导航与读取标签页。",
+  "description": "Browser MCP 服务器。通过扩展连接 Chrome 浏览器，让智能体沿用你的会话和登录状态控制当前标签页：点击、输入、打开链接并读取页面快照。",
+  "whatYouGet": [
+   "在 Chrome 中沿用你的会话执行操作",
+   "点击、输入与导航",
+   "Chrome 扩展与本地服务器"
+  ],
+  "tags": [
+   "浏览器",
+   "Chrome",
+   "自动化",
+   "扩展"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Chrome 与 Browser MCP 扩展"
+  ]
+ },
+ "mcp-gitlab": {
+  "name": "GitLab",
+  "tagline": "通过 MCP 使用 GitLab：仓库、合并请求、议题、流水线与 Wiki。",
+  "description": "GitLab MCP 服务器。为智能体提供适用于 GitLab.com 和自托管实例的工具：读取和创建文件、合并请求、议题、评论、流水线及分支，并支持项目搜索。",
+  "whatYouGet": [
+   "合并请求、议题与分支",
+   "文件、提交与流水线",
+   "支持自托管 GitLab"
+  ],
+  "tags": [
+   "GitLab",
+   "git",
+   "CI/CD",
+   "合并请求"
+  ],
+  "fields": {
+   "GITLAB_PERSONAL_ACCESS_TOKEN": {
+    "label": "GitLab 个人访问令牌",
+    "help": "GitLab → 偏好设置 → 访问令牌。需要 api 范围（只读时使用 read_api），并拥有所需项目的访问权限。"
+   },
+   "GITLAB_API_URL": {
+    "label": "GitLab API URL",
+    "help": "对于自托管 GitLab，请指定 https://gitlab.example.com/api/v4。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "GitLab 账户与令牌"
+  ]
+ },
+ "mcp-azure-devops": {
+  "name": "Azure DevOps",
+  "tagline": "面向智能体的 Azure DevOps：工作项、仓库、流水线、测试计划与 Wiki。",
+  "description": "Microsoft 官方 Azure DevOps MCP 服务器。支持处理工作项与冲刺、搜索和阅读仓库中的代码、查看流水线与发布、测试计划及 Wiki 页面。",
+  "whatYouGet": [
+   "工作项与冲刺",
+   "仓库、PR 与流水线",
+   "测试计划与 Wiki"
+  ],
+  "tags": [
+   "Azure DevOps",
+   "Microsoft",
+   "工作项",
+   "CI/CD"
+  ],
+  "fields": {
+   "ORGANIZATION": {
+    "label": "Azure DevOps 组织",
+    "help": "组织名称，取自 https://dev.azure.com/<org>。首次请求时，服务器会要求你通过浏览器登录。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Azure DevOps 组织"
+  ]
+ },
+ "mcp-kubernetes": {
+  "name": "Kubernetes",
+  "tagline": "管理 Kubernetes 集群：Pod、Deployment、Service、日志与 Helm 发布。",
+  "description": "Kubernetes MCP 服务器。基于当前 kubectl 上下文工作：列出并描述资源、查看 Pod 日志、扩缩容工作负载、应用资源清单、删除资源以及执行 Helm 操作。",
+  "whatYouGet": [
+   "Pod、Deployment 与 Service",
+   "日志、事件与资源描述",
+   "资源清单与 Helm 发布"
+  ],
+  "tags": [
+   "Kubernetes",
+   "kubectl",
+   "DevOps",
+   "容器"
+  ],
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "kubectl 与集群访问权限"
+  ]
+ },
+ "mcp-apify": {
+  "name": "Apify：Actor 与数据抓取",
+  "tagline": "数千个现成的 Apify Actor，用于数据抓取与自动化，可通过动态工具从智能体直接调用。",
+  "description": "Apify 官方 MCP 服务器。可根据请求在 Apify Store 中查找合适的 Actor，运行并跟踪进度，返回结构化结果，涵盖网站与地图解析、社交媒体和文档处理等任务。",
+  "whatYouGet": [
+   "搜索 Apify Store 并运行 Actor",
+   "网站与服务抓取",
+   "结构化结果与数据集"
+  ],
+  "tags": [
+   "Apify",
+   "数据抓取",
+   "Actor",
+   "自动化"
+  ],
+  "fields": {
+   "APIFY_TOKEN": {
+    "label": "Apify API 令牌",
+    "help": "console.apify.com → 设置 → API 与集成 → 个人 API 令牌。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Apify 账户"
+  ]
+ },
+ "mcp-resend": {
+  "name": "Resend：邮件发送",
+  "tagline": "通过 Resend 处理事务性邮件与营销邮件：发送、模板、域名与联系人。",
+  "description": "Resend 官方 MCP 服务器。让智能体能够发送邮件，使用模板、域名、API 密钥、联系人与受众等功能，并检查投递状态。",
+  "whatYouGet": [
+   "通过 Resend 发送邮件",
+   "模板、域名与联系人",
+   "检查投递状态"
+  ],
+  "tags": [
+   "Resend",
+   "电子邮件",
+   "邮件",
+   "API"
+  ],
+  "fields": {
+   "RESEND_API_KEY": {
+    "label": "Resend API 密钥",
+    "help": "resend.com → API 密钥。使用自己的域名发送邮件前，需先验证该域名。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Resend 账户与已验证域名"
+  ]
+ },
+ "mcp-elasticsearch": {
+  "name": "Elasticsearch",
+  "tagline": "用自然语言在 Elasticsearch 集群中搜索与分析：索引、映射与查询。",
+  "description": "Elastic 官方 MCP 服务器。让智能体访问你的 Elasticsearch 集群：查看索引及其映射、执行搜索查询与聚合，无需手写 DSL 即可探索数据。",
+  "whatYouGet": [
+   "索引与映射列表",
+   "对数据进行搜索与聚合",
+   "连接你的 Elasticsearch 集群"
+  ],
+  "tags": [
+   "Elasticsearch",
+   "搜索",
+   "索引",
+   "数据"
+  ],
+  "fields": {
+   "ES_URL": {
+    "label": "Elasticsearch 集群 URL",
+    "help": "Elasticsearch 地址，可为云端或本地。使用 Elastic Cloud 时，请填写控制台中的 Elasticsearch 端点。"
+   },
+   "ES_API_KEY": {
+    "label": "Elasticsearch API 密钥",
+    "help": "在 Kibana → 堆栈管理 → API 密钥中创建密钥。如果集群未启用授权，可将此字段留空。"
+   }
+  },
+  "dependencies": [
+   "Node.js 20+（npx）",
+   "Elasticsearch 8.x 或 9.x 集群"
+  ]
+ },
+ "mcp-qdrant": {
+  "name": "Qdrant：向量搜索",
+  "tagline": "在 Qdrant 向量数据库中存储智能体记忆并进行语义搜索。",
+  "description": "Qdrant 官方 MCP 服务器。将事实与信息片段存入 Qdrant 集合，并通过语义查询检索，基于本地或云端 Qdrant 为智能体提供现成的长期记忆层。",
+  "whatYouGet": [
+   "Qdrant 中的语义记忆",
+   "保存与搜索记忆",
+   "本地 Qdrant 或 Qdrant Cloud"
+  ],
+  "tags": [
+   "Qdrant",
+   "向量搜索",
+   "记忆",
+   "RAG"
+  ],
+  "fields": {
+   "QDRANT_URL": {
+    "label": "Qdrant URL",
+    "help": "本地服务器：docker run -p 6333:6333 qdrant/qdrant。使用 Qdrant Cloud 时，请指定集群 URL。"
+   },
+   "QDRANT_API_KEY": {
+    "label": "Qdrant API 密钥",
+    "help": "Qdrant Cloud 或启用了安全保护的本地服务器需要此项。无需密钥的本地服务器可将此字段留空。"
+   },
+   "COLLECTION_NAME": {
+    "label": "集合名称",
+    "help": "可选。若不设置，可在每次工具调用时指定集合。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）",
+   "Qdrant 服务器（本地或云端）"
+  ]
+ },
+ "mcp-duckdb": {
+  "name": "DuckDB 与 MotherDuck",
+  "tagline": "在 DuckDB 与 MotherDuck 中完成 SQL 分析：查询、数据库模式和表操作均可由智能体直接执行。",
+  "description": "MotherDuck 官方 MCP 服务器。可连接本地 DuckDB 文件、内存数据库或 MotherDuck 云端，让智能体执行 SQL 查询、探索数据库模式并创建表。",
+  "whatYouGet": [
+   "对 DuckDB 与 MotherDuck 执行 SQL 查询",
+   "探索数据库模式与表",
+   "本地文件、:memory: 或 md:"
+  ],
+  "tags": [
+   "DuckDB",
+   "MotherDuck",
+   "SQL",
+   "数据分析"
+  ],
+  "fields": {
+   "DB_PATH": {
+    "label": "DuckDB 数据库",
+    "help": ".duckdb 文件的路径；:memory: 表示临时数据库；md: 表示 MotherDuck（例如 md:my_db）。"
+   },
+   "motherduck_token": {
+    "label": "MotherDuck 令牌",
+    "help": "仅云端 md: 数据库需要。可在 app.motherduck.com → 设置 → 访问令牌中获取。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-clickhouse": {
+  "name": "ClickHouse",
+  "tagline": "在 ClickHouse 集群上进行分析：列出数据库和数据表，并运行 SELECT 查询。",
+  "description": "官方 ClickHouse MCP 服务器。让智能体能够浏览数据库和数据表、查看表结构，并对 ClickHouse 集群运行分析型 SELECT 查询。",
+  "whatYouGet": [
+   "数据库、数据表与表结构列表",
+   "分析型 SELECT 查询",
+   "支持 ClickHouse Cloud 和自托管部署"
+  ],
+  "tags": [
+   "ClickHouse",
+   "SQL",
+   "分析",
+   "OLAP"
+  ],
+  "fields": {
+   "CLICKHOUSE_HOST": {
+    "label": "ClickHouse 主机",
+    "help": "ClickHouse Cloud 服务器或你的集群的地址（不含 https://）。"
+   },
+   "CLICKHOUSE_PORT": {
+    "label": "端口",
+    "help": "安全连接通常使用 8443，HTTP 通常使用 8123。"
+   },
+   "CLICKHOUSE_USER": {
+    "label": "用户",
+    "help": "ClickHouse 用户名。"
+   },
+   "CLICKHOUSE_PASSWORD": {
+    "label": "密码",
+    "help": "ClickHouse 用户的密码。某些演示集群和本地集群的密码可能为空。"
+   },
+   "CLICKHOUSE_SECURE": {
+    "label": "安全连接（true/false）",
+    "help": "true：HTTPS（通常用于 ClickHouse Cloud）；false：HTTP（用于本地服务器）。"
+   },
+   "CLICKHOUSE_VERIFY": {
+    "label": "验证 TLS 证书（true/false）",
+    "help": "生产环境请保持 true；仅在本地使用自签名证书时设为 false。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）",
+   "ClickHouse 集群"
+  ]
+ },
+ "mcp-markitdown": {
+  "name": "MarkItDown：将文件转换为 Markdown",
+  "tagline": "将 PDF、Word、Excel、PowerPoint、HTML 及其他文件转换为干净的 Markdown，供智能体使用。",
+  "description": "微软官方 MarkItDown MCP 服务器。可将各种格式的文档和文件转换为智能体可直接阅读的结构化 Markdown：PDF、Office 文档、电子表格、演示文稿、HTML 等。",
+  "whatYouGet": [
+   "PDF、Word、Excel、PowerPoint → Markdown",
+   "通过 URL 和本地路径读取文件",
+   "为智能体上下文提供干净的文本"
+  ],
+  "tags": [
+   "Markdown",
+   "PDF",
+   "文档",
+   "Microsoft"
+  ],
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-aws-docs": {
+  "name": "AWS 文档",
+  "tagline": "搜索并阅读 AWS 官方文档：服务、API、指南和建议。",
+  "description": "AWS Labs 官方文档 MCP 服务器。帮助找到合适的 AWS 文档章节、阅读完整页面，并获取针对具体服务和 API 的建议与解答。",
+  "whatYouGet": [
+   "AWS 文档搜索",
+   "阅读完整页面和章节",
+   "建议与 API 解答"
+  ],
+  "tags": [
+   "AWS",
+   "文档",
+   "搜索",
+   "云计算"
+  ],
+  "fields": {
+   "AWS_DOCUMENTATION_PARTITION": {
+    "label": "文档分区",
+    "help": "aws：AWS 商业云；aws-cn：中国区域。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-aws": {
+  "name": "AWS MCP 服务器",
+  "tagline": "托管式 AWS MCP 服务器：运行 AWS API 脚本和调用、搜索文档，并通过 CloudTrail 审计。",
+  "description": "官方托管式 AWS MCP 服务器（AWS API MCP Server 的后继者）。本地仅运行轻量级 mcp-proxy-for-aws 代理：它使用你的 AWS 凭证为请求签名，让智能体能够运行带 AWS API 调用的脚本、阅读最新文档并加载现成的操作流程。",
+  "whatYouGet": [
+   "通过智能体运行 AWS API 脚本和调用",
+   "搜索并阅读最新的 AWS 文档",
+   "在 CloudTrail 中审计调用并查看 CloudWatch 指标"
+  ],
+  "tags": [
+   "AWS",
+   "云计算",
+   "API",
+   "DevOps"
+  ],
+  "fields": {
+   "AWS_PROFILE": {
+    "label": "AWS CLI 配置文件",
+    "help": "可选：~/.aws/config 中的配置文件名称。如果未设置，将使用标准 AWS 凭证（环境变量、SSO 或 IAM 角色）。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）",
+   "AWS 账户及已配置的凭证"
+  ]
+ },
+ "mcp-excel": {
+  "name": "Excel：电子表格",
+  "tagline": "创建和编辑 Excel 工作簿：工作表、公式、格式设置、图表和数据透视表。",
+  "description": "Excel MCP 服务器。无需安装 Office，智能体即可创建和修改 Excel 工作簿：工作表与单元格区域、公式、格式设置、图表、数据透视表、数据验证和工作表保护。",
+  "whatYouGet": [
+   "创建和编辑工作表与单元格区域",
+   "公式、格式设置与图表",
+   "数据透视表与数据验证"
+  ],
+  "tags": [
+   "Excel",
+   "电子表格",
+   "xlsx",
+   "报表"
+  ],
+  "fields": {
+   "ALLOW_DIR": {
+    "label": "允许访问的文件夹",
+    "help": "可选：允许服务器处理文件的文件夹。如果未设置，则允许使用任意绝对路径以及默认的 excel_files 文件夹。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）"
+  ]
+ },
+ "mcp-obsidian": {
+  "name": "Obsidian：通过本地 REST API 访问笔记",
+  "tagline": "通过 Local REST API 插件搜索、阅读和编辑 Obsidian 笔记。",
+  "description": "Obsidian MCP 服务器。通过 Local REST API 插件连接到 Obsidian，让智能体可以阅读、搜索、创建和追加笔记、操作库中的文件并运行 Obsidian 命令。",
+  "whatYouGet": [
+   "阅读和搜索笔记",
+   "创建和追加库内文件",
+   "通过 Local REST API 执行 Obsidian 命令"
+  ],
+  "tags": [
+   "Obsidian",
+   "笔记",
+   "Local REST API",
+   "知识库"
+  ],
+  "fields": {
+   "OBSIDIAN_API_KEY": {
+    "label": "Local REST API 插件 API 密钥",
+    "help": "Obsidian → 设置 → 第三方插件 → Local REST API：复制 API 密钥并启用该插件。"
+   },
+   "OBSIDIAN_HOST": {
+    "label": "Obsidian 主机",
+    "help": "通常为 127.0.0.1，因为 Obsidian 运行在同一台计算机上。"
+   },
+   "OBSIDIAN_PORT": {
+    "label": "HTTPS 端口",
+    "help": "Local REST API 插件设置中的 HTTPS 端口（默认 27124）。"
+   }
+  },
+  "dependencies": [
+   "uv（uvx）",
+   "Obsidian 及 Local REST API 插件"
+  ]
+ },
+ "plugin-openai-codex-auth": {
+  "name": "OpenAI Codex 订阅登录",
+  "tagline": "让 OpenCode 通过 OAuth 登录 Codex，从而使用你的 ChatGPT Plus/Pro 订阅。",
+  "description": "openai-codex-auth 插件。为 OpenAI Codex 后端添加 OAuth 授权，让你无需 API 密钥，即可在 OpenCode 中使用 ChatGPT Plus/Pro 订阅访问 GPT-5 模型。",
+  "whatYouGet": [
+   "使用 ChatGPT 订阅在浏览器中登录",
+   "在 OpenCode 中使用 GPT-5 / Codex 模型",
+   "无需支付按 Token 计费的 API 费用"
+  ],
+  "tags": [
+   "OpenAI",
+   "Codex",
+   "ChatGPT",
+   "授权",
+   "OAuth"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-gemini-auth": {
+  "name": "Google Gemini 登录",
+  "tagline": "通过 OAuth 完成 Google Gemini 授权，在 OpenCode 中使用你的 Google AI Pro/Ultra 配额。",
+  "description": "opencode-gemini-auth 插件。通过你的 Google 账户连接 Gemini，无需 API 密钥即可使用 Google AI Pro/Ultra 配额或免费层级。",
+  "whatYouGet": [
+   "使用 Google 账户通过 OAuth 登录",
+   "在 OpenCode 中使用 Gemini 模型",
+   "可使用 AI Pro / Ultra 配额和免费层级"
+  ],
+  "tags": [
+   "Gemini",
+   "Google",
+   "OAuth",
+   "授权"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-antigravity-auth": {
+  "name": "适用于 Gemini 的 Antigravity OAuth",
+  "tagline": "添加 Google Antigravity OAuth，让你在 OpenCode 中使用 Gemini 模型。",
+  "description": "opencode-google-antigravity-auth 插件。为 OpenCode 中的 Gemini 模型提供 Antigravity 授权提供商。",
+  "whatYouGet": [
+   "Google Antigravity OAuth",
+   "Gemini 模型",
+   "适用于 OpenCode 的授权提供商"
+  ],
+  "tags": [
+   "Gemini",
+   "Antigravity",
+   "Google",
+   "OAuth"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-notifier": {
+  "name": "通知与提示音",
+  "tagline": "当智能体请求权限、提出问题或完成任务时，发送系统通知并播放提示音。",
+  "description": "OpenCode Notifier 插件。在请求权限、向用户提问或任务完成时发送系统通知并播放声音。",
+  "whatYouGet": [
+   "针对事件发送系统通知",
+   "声音提醒",
+   "可配置的事件类型"
+  ],
+  "tags": [
+   "通知",
+   "声音",
+   "通知"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-wakatime": {
+  "name": "WakaTime：时间追踪",
+  "tagline": "在 WakaTime 中追踪 OpenCode 活动与使用时长。",
+  "description": "opencode-wakatime 插件。将 OpenCode 心跳事件发送到 WakaTime，让你了解自己在 AI 智能体上投入的时间。",
+  "whatYouGet": [
+   "自动向 WakaTime 发送心跳",
+   "OpenCode 时间统计",
+   "按项目追踪"
+  ],
+  "tags": [
+   "WakaTime",
+   "统计",
+   "时间",
+   "指标"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-token-usage": {
+  "name": "Token 用量与费用",
+  "tagline": "在侧边栏中显示每个会话的 Token 用量：输入、输出、推理、缓存和费用。",
+  "description": "opencode-token-usage 插件。统计每个会话的 Token 用量（输入、输出、推理、缓存）并估算费用，直接在 OpenCode 界面中显示汇总信息。",
+  "whatYouGet": [
+   "按会话统计 Token",
+   "估算请求费用",
+   "侧边栏汇总"
+  ],
+  "tags": [
+   "Token",
+   "费用",
+   "支出",
+   "统计"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-supermemory": {
+  "name": "Supermemory 长期记忆",
+  "tagline": "为智能体提供持久记忆：跨会话保留项目上下文和偏好设置。",
+  "description": "opencode-supermemory 插件。连接 Supermemory，让 OpenCode 跨会话记住关于项目和用户的事实信息，并将其应用于新任务。",
+  "whatYouGet": [
+   "跨会话记忆",
+   "记住偏好设置和项目约定",
+   "通过 Supermemory 服务运行"
+  ],
+  "tags": [
+   "记忆",
+   "Supermemory",
+   "上下文"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-mem": {
+  "name": "支持向量搜索的本地记忆",
+  "tagline": "基于本地 Turso 数据库的持久记忆，支持向量搜索——无需云端。",
+  "description": "opencode-mem 插件。将智能体的记忆存储在本地 Turso 中，并通过向量搜索进行检索，为新任务召回合适的上下文。",
+  "whatYouGet": [
+   "本地记忆存储",
+   "通过向量搜索查找记忆",
+   "无需外部服务"
+  ],
+  "tags": [
+   "记忆",
+   "Turso",
+   "向量搜索",
+   "本地"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-rules": {
+  "name": "基于 Markdown 的项目规则",
+  "tagline": "查找 Markdown 规则文件，并将其融入智能体的系统提示词。",
+  "description": "opencode-rules 插件。自动查找项目 Markdown 文件中的规则，并将其注入系统提示词，让智能体遵循项目约定。",
+  "whatYouGet": [
+   "将 Markdown 规则注入提示词",
+   "统一团队约定",
+   "无需手动复制说明"
+  ],
+  "tags": [
+   "规则",
+   "提示词",
+   "约定",
+   "markdown"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-dcp": {
+  "name": "动态上下文裁剪",
+  "tagline": "通过裁剪对话历史中过时的工具输出节省 Token。",
+  "description": "Dynamic Context Pruning 插件（@tarquinen/opencode-dcp）。从上下文中移除过时和重复的工具输出，在保留重要信息的同时减少 Token 用量。",
+  "whatYouGet": [
+   "裁剪过时的工具输出",
+   "降低 Token 用量",
+   "让高效会话持续更久"
+  ],
+  "tags": [
+   "上下文",
+   "Token",
+   "裁剪",
+   "节省"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-rag": {
+  "name": "本地 RAG 代码搜索",
+  "tagline": "使用本地嵌入在代码库中进行语义搜索。",
+  "description": "opencode-rag-plugin 插件。为代码库构建本地索引，并为智能体提供语义搜索，更快找到合适的文件和代码片段。",
+  "whatYouGet": [
+   "语义化代码搜索",
+   "无需云端的本地索引",
+   "快速找到所需文件"
+  ],
+  "tags": [
+   "RAG",
+   "搜索",
+   "代码",
+   "嵌入"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-auto-resume": {
+  "name": "自动恢复会话",
+  "tagline": "当模型的流式响应中断时，自动恢复停滞的会话。",
+  "description": "opencode-auto-resume 插件。监控不再接收响应的会话，并在模型停滞时自动发送续写请求。",
+  "whatYouGet": [
+   "检测停滞的会话",
+   "自动续写",
+   "减少手动输入“继续”的次数"
+  ],
+  "tags": [
+   "会话",
+   "自动化",
+   "可靠性"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-models-discovery": {
+  "name": "自动发现兼容模型",
+  "tagline": "从提供商处发现 OpenAI 兼容模型，并将其添加到 OpenCode 配置中。",
+  "description": "opencode-models-discovery 插件。查询 OpenAI 兼容端点，并通过动态提供商配置自动添加发现的模型。",
+  "whatYouGet": [
+   "自动发现模型",
+   "动态提供商",
+   "减少手动配置模型"
+  ],
+  "tags": [
+   "模型",
+   "提供商",
+   "OpenAI 兼容"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-pty": {
+  "name": "交互式 PTY 进程",
+  "tagline": "在伪终端中运行后台进程：发送输入、读取输出并进行控制。",
+  "description": "opencode-pty 插件。为智能体提供交互式 PTY 会话：启动后台进程、发送输入并读取输出。",
+  "whatYouGet": [
+   "后台 PTY 进程",
+   "发送输入并读取输出",
+   "交互式 CLI 工具"
+  ],
+  "tags": [
+   "终端",
+   "PTY",
+   "进程"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-command-hooks": {
+  "name": "智能体事件钩子",
+  "tagline": "将 Shell 命令绑定到工具、子智能体和会话事件。",
+  "description": "opencode-command-hooks 插件。支持以声明式方式，在工具、子智能体和会话事件发生时运行 Shell 命令。",
+  "whatYouGet": [
+   "事件触发的 Shell 命令",
+   "工具与会话钩子",
+   "声明式配置"
+  ],
+  "tags": [
+   "钩子",
+   "自动化",
+   "事件",
+   "shell"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-lazy-loader": {
+  "name": "从技能中按需加载 MCP",
+  "tagline": "仅在实际需要某个技能时，才加载该技能中描述的 MCP 服务器。",
+  "description": "opencode-lazy-loader 插件。读取技能中内嵌的 MCP 服务器并按需加载，避免一开始就占用过多上下文。",
+  "whatYouGet": [
+   "按需加载技能中的 MCP 服务器",
+   "减少上下文中不必要的工具",
+   "兼容 Agent Skills"
+  ],
+  "tags": [
+   "MCP",
+   "技能",
+   "懒加载"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-plannotator": {
+  "name": "Plannotator：方案评审",
+  "tagline": "在浏览器中交互式审阅方案和代码差异：先高亮、评论并批准，再开始工作。",
+  "description": "Plannotator 插件（@plannotator/opencode）。在浏览器中打开智能体的方案进行可视化批注：块级评论、删除说明和修改会在智能体开始编写代码前返回给它。",
+  "whatYouGet": [
+   "在浏览器中可视化审阅方案",
+   "对方案块添加评论和说明",
+   "实施前就修改达成一致"
+  ],
+  "tags": [
+   "规划",
+   "评审",
+   "UI",
+   "Plannotator"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-oh-my-opencode": {
+  "name": "Oh My OpenCode：智能体编排",
+  "tagline": "开箱即用的 OpenCode 增强：多模型编排、并行后台智能体、LSP/AST 工具。",
+  "description": "oh-my-opencode 插件。为 OpenCode 扩展现成的编排能力：将任务分配给不同模型和专用智能体、并行运行后台智能体，并添加 LSP 和 AST 工具。",
+  "whatYouGet": [
+   "多模型任务编排",
+   "并行后台智能体",
+   "面向代码的 LSP 与 AST 工具"
+  ],
+  "tags": [
+   "编排",
+   "智能体",
+   "LSP",
+   "AST"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-magic-context": {
+  "name": "Magic Context：记忆与上下文",
+  "tagline": "面向长期项目的跨会话记忆与精细上下文管理。",
+  "description": "Magic Context 插件（@cortexkit/opencode-magic-context）。跨会话记住关键信息，并精细管理对话上下文，让智能体在长期项目中始终不丢失主线。",
+  "whatYouGet": [
+   "跨会话记忆",
+   "长对话的上下文管理",
+   "减少重复说明"
+  ],
+  "tags": [
+   "记忆",
+   "上下文",
+   "会话"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-gitlab-auth": {
+  "name": "GitLab 登录",
+  "tagline": "在 OpenCode 中进行 GitLab 授权：支持 OAuth 和个人令牌，适用于企业 GitLab。",
+  "description": "opencode-gitlab-auth 插件。通过 OAuth 或个人访问令牌添加 GitLab 授权提供商，让你可以在 OpenCode 中使用企业级和自托管 GitLab。",
+  "whatYouGet": [
+   "通过 OAuth 登录 GitLab",
+   "支持个人访问令牌",
+   "支持自托管 GitLab"
+  ],
+  "tags": [
+   "GitLab",
+   "OAuth",
+   "授权",
+   "企业"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-quota": {
+  "name": "提供商配额与限制",
+  "tagline": "直接在 OpenCode 中查看订阅和 API 密钥的配额、限制与支出（适用于 OpenCode 2.x）。",
+  "description": "opencode-quota 插件（@slkiser/opencode-quota）。跟踪已连接提供商（GitHub Copilot、OpenAI、Z.ai 等）的剩余配额、限额重置速率和支出，避免意外达到上限。",
+  "whatYouGet": [
+   "剩余配额与限制",
+   "支出与费用估算",
+   "接近限额时发出提醒"
+  ],
+  "tags": [
+   "配额",
+   "限制",
+   "支出",
+   "提供商"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-rate-limit-fallback": {
+  "name": "限流回退",
+  "tagline": "当提供商返回 429 或 5xx 时自动切换模型，随后再切回原模型。",
+  "description": "opencode-rate-limit-fallback 插件。遇到限流错误（429/5xx）时，临时将会话切换到配置列表中的备用模型，并在提供商恢复后还原为主模型。",
+  "whatYouGet": [
+   "自动切换到备用模型",
+   "处理 429 和 5xx 错误",
+   "恢复后切回主模型"
+  ],
+  "tags": [
+   "回退",
+   "限流",
+   "可靠性",
+   "模型"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-otel": {
+  "name": "OpenTelemetry 遥测",
+  "tagline": "将 OpenCode 的追踪、指标和日志导出到任意兼容 OTLP 的收集器。",
+  "description": "OpenTelemetry 插件（@devtheops/opencode-plugin-otel）。通过 OTLP 将 OpenCode V2 遥测数据（追踪、指标、日志）发送到你的可观测性技术栈——Grafana、Honeycomb、Datadog 或自建收集器。",
+  "whatYouGet": [
+   "通过 OTLP 传输追踪、指标和日志",
+   "兼容 OpenCode V2",
+   "适用于任意 OTLP 收集器"
+  ],
+  "tags": [
+   "OpenTelemetry",
+   "OTLP",
+   "可观测性",
+   "遥测"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-langfuse": {
+  "name": "Langfuse：会话可观测性",
+  "tagline": "将会话轮次、工具调用和 Token 用量发送到 Langfuse，用于分析与调试。",
+  "description": "Langfuse 官方插件（@langfuse/opencode-observability-plugin）。将 OpenCode 会话、智能体步骤、工具调用和 Token 用量导出到 Langfuse，以便分析智能体质量、成本和表现。",
+  "whatYouGet": [
+   "会话与智能体步骤的追踪",
+   "Token 与成本核算",
+   "在 Langfuse 中进行分析"
+  ],
+  "tags": [
+   "Langfuse",
+   "LLM 可观测性",
+   "链路追踪",
+   "分析"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-browser": {
+  "name": "面向智能体的 Playwright 浏览器",
+  "tagline": "功能齐全的 Playwright 浏览器工具：标签页、快照、点击、输入和浏览器配置文件。",
+  "description": "opencode-browser-plugin 插件。在 OpenCode 中集成 Playwright 浏览器自动化：打开标签页、捕获快照和元素引用、点击和输入，并支持无头模式或使用持久化配置文件的有界面模式。",
+  "whatYouGet": [
+   "标签页、快照与元素引用",
+   "点击、输入与页面导航",
+   "支持无头和有界面模式，可使用持久化配置文件"
+  ],
+  "tags": [
+   "浏览器",
+   "Playwright",
+   "自动化",
+   "web"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-voice-dictation": {
+  "name": "语音输入与朗读",
+  "tagline": "在 Windows、Linux 和 macOS 上为 OpenCode Desktop 与 TUI 提供离线听写和朗读回复。",
+  "description": "opencode-voice-dictation 插件。为语音输入提示词提供本地语音识别，并朗读智能体的回复——支持 Windows、Linux 和 macOS，可在 Desktop 2.6.1+ 和 TUI 中离线使用。",
+  "whatYouGet": [
+   "离线听写提示词",
+   "朗读回复",
+   "支持 Windows、Linux 和 macOS"
+  ],
+  "tags": [
+   "语音",
+   "听写",
+   "TTS",
+   "离线"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ },
+ "plugin-telegram": {
+  "name": "Telegram 通知与回复",
+  "tagline": "将会话事件发送到 Telegram，让你直接在聊天中回应权限请求。",
+  "description": "opencode-telegram 插件。将任务完成通知和权限请求发送到 Telegram 机器人，并将聊天回复转达给智能体——只需提供机器人令牌和聊天 ID。",
+  "whatYouGet": [
+   "在 Telegram 中接收事件通知",
+   "在聊天中回应权限请求",
+   "只需机器人令牌和聊天 ID"
+  ],
+  "tags": [
+   "Telegram",
+   "通知",
+   "机器人",
+   "远程"
+  ],
+  "dependencies": [
+   "OpenCode（npm 或 bun）"
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "skillport",
+  "productName": "Skillport",
+  "version": "1.0.0",
+  "description": "Настольный каталог навыков, плагинов и MCP-серверов для ИИ-агентов",
+  "main": "electron/main.cjs",
+  "author": "Skillport",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "catalog": "./cli/catalog.cjs"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n vite,electron -c cyan,green \"vite --port 5173 --strictPort\" \"wait-on http://127.0.0.1:5173 && cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5173 electron .\"",
+    "build": "tsc --noEmit && vite build && node scripts/export-catalog.mjs",
+    "start": "npm run build && electron .",
+    "catalog": "node cli/catalog.cjs",
+    "catalog:export": "node scripts/export-catalog.mjs",
+    "icon": "python scripts/make_icon.py",
+    "dist:dir": "npm run build && electron-builder --win dir",
+    "dist": "npm run build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "@fontsource/manrope": "6.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "concurrently": "10.1.0",
+    "cross-env": "10.1.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "lucide-react": "1.96.0",
+    "playwright-core": "1.66.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "wait-on": "9.5.1"
+  },
+  "build": {
+    "appId": "com.skillport.desktop",
+    "productName": "Skillport",
+    "copyright": "Copyright © 2026 Skillport",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.ico",
+      "build/icon.png",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Skillport",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "artifactName": "Skillport-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Skillport-Portable-${version}.${ext}"
+    }
+  }
+}

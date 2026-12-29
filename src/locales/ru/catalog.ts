@@ -1,0 +1,42 @@
+export const ruCatalog = {
+  'catalog.title': 'Расширения для ИИ-агентов',
+  'catalog.description':
+    'Навыки, MCP-серверы и плагины, которые добавляют агенту новые умения. Установка идёт в выбранного агента — {target}.',
+  'catalog.installedOf': 'В {target} установлено: {count}',
+  'catalog.installedInTitle': 'Установлено в {target}: {count}',
+  'catalog.installedChip.zero': '{target}: готов к установке',
+  'catalog.installedChip.one': '{target}: установлено {count}',
+  'catalog.installedChip.few': '{target}: установлено {count}',
+  'catalog.installedChip.many': '{target}: установлено {count}',
+  'catalog.installedChip.other': '{target}: установлено {count}',
+  'catalog.propose': 'Предложить расширение',
+  'catalog.proposeTitle': 'Добавить в каталог',
+  'catalog.searchAria': 'Поиск по каталогу',
+  'catalog.searchPlaceholder': 'Поиск: название, автор, тег, пакет…',
+  'catalog.filterKindAria': 'Фильтр по типу расширения',
+  'catalog.filterCategoryAria': 'Фильтр по категории',
+  'catalog.found.one': 'Найдено {n} расширение',
+  'catalog.found.few': 'Найдено {n} расширения',
+  'catalog.found.many': 'Найдено {n} расширений',
+  'catalog.found.other': 'Найдено {n} расширений',
+  'catalog.total.one': 'Всего {n} расширение',
+  'catalog.total.few': 'Всего {n} расширения',
+  'catalog.total.many': 'Всего {n} расширений',
+  'catalog.total.other': 'Всего {n} расширений',
+  'catalog.reset': 'Сбросить',
+  'catalog.emptyTitle': 'Каталог пока пуст',
+  'catalog.emptyText': 'Расширения ещё не загружены. Попробуйте перезапустить приложение.',
+  'catalog.emptyFilteredTitle': 'Ничего не найдено',
+  'catalog.emptyFilteredQuery':
+    'По запросу «{query}» ничего нет. Попробуйте изменить формулировку или сбросить фильтры.',
+  'catalog.emptyFilteredFilters':
+    'В этой подборке пока пусто. Сбросьте фильтры, чтобы увидеть весь каталог.',
+  'catalog.footnote':
+    'Показаны расширения для {target}. Сменить агента можно в левом меню или на странице «Агенты». Для MCP-серверов нужен npx или uvx — Skillport предупредит, если инструмента не хватает. MCP-серверы и плагины исполняют код на вашем ПК — проверяйте источник.',
+
+  'card.restrict.opencodeOnly': 'Только OpenCode',
+  'card.restrict.only': 'Только {list}',
+  'card.restrict.unavailable': 'Недоступно',
+  'card.installed': 'Установлено',
+  'card.more': 'Подробнее',
+} as const;
