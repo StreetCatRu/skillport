@@ -115,6 +115,7 @@ namespace SkillportLauncher
 
         public LauncherForm()
         {
+            LauncherUpdater.CleanupLeftovers();
             _settings = Storage.LoadSettings();
             _installed = Storage.LoadInstalled(_settings.InstallDir);
             _state = _installed != null ? UiState.Ready : UiState.Checking;
@@ -184,7 +185,28 @@ namespace SkillportLauncher
         protected override void OnShown(EventArgs e)
         {
             base.OnShown(e);
+            /* Так обновлённый лаунчер, перезапущенный после самообновления,
+               сразу запускает установленное приложение, не показывая лишний шаг. */
+            if ((Config.AutoStart || HasAutoStartArg()) && _installed != null && !Config.SkipLaunch)
+            {
+                LaunchAndClose();
+                return;
+            }
             StartCheck();
+        }
+
+        private static bool HasAutoStartArg()
+        {
+            try
+            {
+                string[] args = Environment.GetCommandLineArgs();
+                for (int i = 1; i < args.Length; i++)
+                {
+                    if (string.Equals(args[i], "--autostart", StringComparison.OrdinalIgnoreCase)) return true;
+                }
+            }
+            catch { }
+            return false;
         }
 
         protected override void OnFormClosing(FormClosingEventArgs e)
@@ -472,11 +494,18 @@ namespace SkillportLauncher
 
         private async void LaunchAndClose()
         {
-            if (_installed == null) return;
+            if (_installed == null || _state == UiState.Launching) return;
             _state = UiState.Launching;
             Invalidate();
             try
             {
+                /* Если в релизе есть лаунчер новее — сначала обновляем себя и
+                   перезапускаемся; новый экземпляр запустит приложение сам. */
+                if (await TrySelfUpdateAsync())
+                {
+                    if (!IsDisposed) Close();
+                    return;
+                }
                 AppInstaller.Launch(_installed);
                 await Task.Delay(900);
                 if (!IsDisposed) Close();
@@ -488,6 +517,34 @@ namespace SkillportLauncher
             catch (Exception ex)
             {
                 ShowLaunchError("Не удалось запустить Skillport.", ex.Message);
+            }
+        }
+
+        /// <summary>
+        /// Тихо обновляет exe лаунчера из последнего релиза. Возвращает true, если
+        /// новая версия подменена и запущена (текущему экземпляру остаётся закрыться).
+        /// Любая ошибка — не повод мешать запуску приложения: просто продолжаем.
+        /// </summary>
+        private async Task<bool> TrySelfUpdateAsync()
+        {
+            if (Config.SkipSelfUpdate) return false;
+            ReleaseInfo release = _latest;
+            if (!LauncherUpdater.HasUpdate(release)) return false;
+            ReleaseAsset asset = release.LauncherAsset;
+            try
+            {
+                bool applied = await Task.Run(delegate
+                {
+                    string staged = LauncherUpdater.Download(asset.DownloadUrl, asset.Size, CancellationToken.None);
+                    if (staged == null) return false;
+                    return LauncherUpdater.Apply(staged);
+                });
+                if (!applied) return false;
+                return LauncherUpdater.StartUpdated();
+            }
+            catch
+            {
+                return false;
             }
         }
 

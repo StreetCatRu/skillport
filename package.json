@@ -1,7 +1,7 @@
 {
   "name": "skillport",
   "productName": "Skillport",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Настольный каталог навыков, плагинов и MCP-серверов для ИИ-агентов",
   "main": "electron/main.cjs",
   "author": "Skillport",
@@ -16,6 +16,7 @@
     "start": "npm run build && electron .",
     "catalog": "node cli/catalog.cjs",
     "catalog:export": "node scripts/export-catalog.mjs",
+    "test": "node --test tests/remote-catalog.test.mjs",
     "icon": "python scripts/make_icon.py",
     "dist:dir": "npm run build && electron-builder --win dir",
     "dist": "npm run build && electron-builder --win"

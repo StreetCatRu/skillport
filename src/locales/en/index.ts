@@ -1,5 +1,6 @@
 import type { ru } from '../ru';
 import { enApp } from './app';
+import { enBundles } from './bundles';
 import { enCatalog } from './catalog';
 import { enCore } from './core';
 import { enDialog } from './dialog';
@@ -14,6 +15,7 @@ export const en: Record<keyof typeof ru, string> = {
   ...enCore,
   ...enOverview,
   ...enCatalog,
+  ...enBundles,
   ...enTargets,
   ...enInstalled,
   ...enSettings,

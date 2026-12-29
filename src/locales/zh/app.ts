@@ -18,6 +18,10 @@ export const zhApp: Record<keyof typeof ruApp, string> = {
   'toast.updateAll.failed': '失败：{n}（{detail}）',
   'toast.updateAll.skipped': '已跳过：{n}（需要参数）',
   'toast.rollbackDone': '回滚完成。',
+  'toast.catalogUpdated': '目录已更新：扩展 {n} 个，扩展包 {bundles} 个。',
+  'toast.catalogUpToDate': '目录已是最新。',
+  'toast.catalogUpdateFailed': '无法更新目录——正在使用已保存的版本。',
+  'toast.catalogReset': '已恢复内置目录。',
 
   'hero.chip.skills': '技能',
   'hero.chip.servers': '服务器',

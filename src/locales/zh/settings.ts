@@ -71,6 +71,21 @@ export const zhSettings: Record<keyof typeof ruSettings, string> = {
   'settings.target.recheck': '重新检查',
   'settings.target.allAgents': '所有智能体',
 
+  'settings.catalog.title': '可更新目录',
+  'settings.catalog.subtitle': '无需更新应用即可获取新扩展和扩展包',
+  'settings.catalog.source.bundled': '内置目录',
+  'settings.catalog.source.remote': '已更新于 {date}',
+  'settings.catalog.items': '扩展',
+  'settings.catalog.bundles': '扩展包',
+  'settings.catalog.check': '检查更新',
+  'settings.catalog.checking': '检查中…',
+  'settings.catalog.reset': '恢复内置目录',
+  'settings.catalog.disabled': '此版本已禁用目录更新',
+  'settings.catalog.url': '来源',
+  'settings.catalog.checkedAt': '检查于 {time}',
+  'settings.catalog.note':
+    'Skillport 在启动时检查目录更新，并在本地保存最新快照。如果网络不可用，将使用内置目录或上次成功保存的快照。',
+
   'settings.about.title': '关于',
   'settings.about.subtitle': '版本、运行时与数据',
   'settings.about.version': '版本',

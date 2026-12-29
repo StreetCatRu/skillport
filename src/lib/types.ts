@@ -1,4 +1,4 @@
-export type PageId = 'overview' | 'catalog' | 'installed' | 'targets' | 'settings';
+export type PageId = 'overview' | 'catalog' | 'bundles' | 'installed' | 'targets' | 'settings';
 
 export type Locale = 'ru' | 'en' | 'zh';
 export type ThemePreference = 'dark' | 'light' | 'system';
@@ -129,6 +129,80 @@ export interface CatalogStats {
   plugins: number;
   total: number;
   installed: number;
+}
+
+/* ------------------------- Наборы расширений ---------------------------- */
+
+export type BundleTone = 'lime' | 'aqua' | 'iris' | 'amber';
+
+export type BundleIcon =
+  | 'rocket'
+  | 'palette'
+  | 'server'
+  | 'shield'
+  | 'sparkles'
+  | 'terminal'
+  | 'file'
+  | 'search'
+  | 'layers';
+
+/** Тематический набор расширений каталога, устанавливаемый одной кнопкой. */
+export interface Bundle {
+  id: string;
+  name: string;
+  tagline: string;
+  description: string;
+  /** Идентификаторы расширений каталога, входящих в набор. */
+  items: string[];
+  tone: BundleTone;
+  icon: BundleIcon;
+  updatedAt?: string;
+}
+
+export interface BundleLocalizedEntry {
+  name: string;
+  tagline: string;
+  description: string;
+}
+
+/* -------------------------- Удалённый каталог --------------------------- */
+
+/** Перевод карточки расширения (совпадает с enCatalog.json / zhCatalog.json). */
+export interface LocalizedCatalogEntry {
+  name: string;
+  tagline: string;
+  description: string;
+  whatYouGet: string[];
+  tags: string[];
+  fields?: Record<string, { label: string; help: string }>;
+  dependencies?: string[];
+}
+
+/** Снимок каталога, опубликованный отдельно от релиза приложения. */
+export interface RemoteCatalogPayload {
+  schema: number;
+  generatedAt: string;
+  items: CatalogItem[];
+  locales: Partial<Record<'en' | 'zh', Record<string, LocalizedCatalogEntry>>>;
+  bundles: Bundle[];
+  bundleLocales: Partial<Record<'en' | 'zh', Record<string, BundleLocalizedEntry>>>;
+}
+
+export interface RemoteCatalogState {
+  /** Не отключено ли обновление каталога окружением. */
+  enabled: boolean;
+  url: string;
+  /** Последний сохранённый снимок либо null, если используется встроенный каталог. */
+  catalog: RemoteCatalogPayload | null;
+  fetchedAt: string | null;
+  checkedAt: string | null;
+}
+
+export interface RemoteCatalogRefreshResult {
+  ok: boolean;
+  updated: boolean;
+  error?: string;
+  state: RemoteCatalogState;
 }
 
 /* ------------------------------ Цели ------------------------------------ */
@@ -398,6 +472,9 @@ export interface SkillportBridge {
     rollback(payload: { id: string }): Promise<RollbackResult>;
     diagnose(): Promise<DiagnosticsReport>;
     previewSkill(spec: SkillInstallSpec): Promise<SkillPreviewResult>;
+    remoteState(): Promise<RemoteCatalogState>;
+    refreshRemote(): Promise<RemoteCatalogRefreshResult>;
+    resetRemote(): Promise<RemoteCatalogState>;
     onProgress(callback: (progress: InstallProgress) => void): () => void;
   };
   system: {

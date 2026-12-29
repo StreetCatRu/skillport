@@ -18,6 +18,11 @@ export const enApp: Record<keyof typeof ruApp, string> = {
   'toast.updateAll.failed': 'failed: {n} ({detail})',
   'toast.updateAll.skipped': 'skipped: {n} — parameters required',
   'toast.rollbackDone': 'Rollback completed.',
+  'toast.catalogUpdated': 'Catalog updated: {n} extensions, {bundles} bundles.',
+  'toast.catalogUpToDate': 'The catalog is already up to date.',
+  'toast.catalogUpdateFailed':
+    'Could not update the catalog — the saved version is still in use.',
+  'toast.catalogReset': 'Built-in catalog restored.',
 
   'hero.chip.skills': 'skills',
   'hero.chip.servers': 'servers',

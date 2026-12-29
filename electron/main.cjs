@@ -7,6 +7,7 @@ const {
   clipboard,
   ipcMain,
   nativeTheme,
+  net,
   screen,
   session,
   shell,
@@ -32,6 +33,11 @@ const {
   removeSnapshot,
   pruneSnapshots,
 } = require('./history.cjs');
+const {
+  getRemoteState,
+  refreshRemoteCatalog,
+  clearRemoteCache,
+} = require('./remoteCatalog.cjs');
 
 const ITEM_ID_RE = /^[a-z0-9][a-z0-9-]{1,80}$/;
 const CATALOG_KINDS = new Set(['skill', 'mcp', 'plugin']);
@@ -522,6 +528,19 @@ function registerIpc() {
   ipcMain.handle('catalog:state', () => loadStore().installed);
 
   ipcMain.handle('catalog:check-tools', () => checkTools());
+
+  /* Удалённый каталог: снимок публикуется отдельно от релиза приложения. */
+  ipcMain.handle('catalog:remote-state', () => getRemoteState(app.getPath('userData'), process.env));
+
+  ipcMain.handle('catalog:refresh-remote', () =>
+    refreshRemoteCatalog({
+      userDataDir: app.getPath('userData'),
+      fetchImpl: (url, init) => net.fetch(url, init),
+      env: process.env,
+    }),
+  );
+
+  ipcMain.handle('catalog:reset-remote', () => clearRemoteCache(app.getPath('userData'), process.env));
 
   ipcMain.handle('catalog:install', (event, payload) =>
     enqueueInstall(async () => {

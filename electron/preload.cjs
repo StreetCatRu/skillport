@@ -32,6 +32,9 @@ contextBridge.exposeInMainWorld('skillport', {
     rollback: (payload) => ipcRenderer.invoke('catalog:rollback', payload),
     diagnose: () => ipcRenderer.invoke('catalog:diagnose'),
     previewSkill: (spec) => ipcRenderer.invoke('catalog:preview-skill', spec),
+    remoteState: () => ipcRenderer.invoke('catalog:remote-state'),
+    refreshRemote: () => ipcRenderer.invoke('catalog:refresh-remote'),
+    resetRemote: () => ipcRenderer.invoke('catalog:reset-remote'),
     onProgress: (callback) => {
       const listener = (_event, progress) => callback(progress);
       ipcRenderer.on('catalog:progress', listener);

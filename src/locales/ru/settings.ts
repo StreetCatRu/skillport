@@ -69,6 +69,21 @@ export const ruSettings = {
   'settings.target.recheck': 'Проверить снова',
   'settings.target.allAgents': 'Все агенты',
 
+  'settings.catalog.title': 'Обновляемый каталог',
+  'settings.catalog.subtitle': 'Новые расширения и наборы приходят без обновления приложения',
+  'settings.catalog.source.bundled': 'Встроенный каталог',
+  'settings.catalog.source.remote': 'Обновлён {date}',
+  'settings.catalog.items': 'Расширений',
+  'settings.catalog.bundles': 'Наборов',
+  'settings.catalog.check': 'Проверить обновления',
+  'settings.catalog.checking': 'Проверяем…',
+  'settings.catalog.reset': 'Вернуть встроенный',
+  'settings.catalog.disabled': 'Обновление отключено в этой сборке',
+  'settings.catalog.url': 'Источник',
+  'settings.catalog.checkedAt': 'Проверено в {time}',
+  'settings.catalog.note':
+    'Skillport проверяет обновления каталога при запуске и хранит последний снимок локально. Если сеть недоступна, используется встроенный каталог или прошлый удачный снимок.',
+
   'settings.about.title': 'О приложении',
   'settings.about.subtitle': 'Версия, среда выполнения и данные',
   'settings.about.version': 'Версия',

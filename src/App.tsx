@@ -1,9 +1,17 @@
 import { CircleAlert, CircleCheck, X } from 'lucide-react';
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { ItemDialog } from './components/ItemDialog';
 import { Sidebar } from './components/Sidebar';
 import { TitleBar } from './components/TitleBar';
-import { getCatalogItems, getCatalogStats, isCompatible } from './data/catalog';
+import { getBundles } from './data/bundles';
+import {
+  applyRemoteCatalog,
+  getCatalogItems,
+  getCatalogRevision,
+  getCatalogStats,
+  isCompatible,
+  subscribeCatalog,
+} from './data/catalog';
 import { bridge } from './lib/bridge';
 import { getCompatibility, hasCatalogUpdate } from './lib/catalogDetails';
 import { I18nProvider } from './lib/i18n';
@@ -17,6 +25,7 @@ import {
 import { DEFAULT_PREFERENCES } from './lib/navigation';
 import { TARGET_VISUALS } from './lib/targetVisuals';
 import type {
+  Bundle,
   CatalogCategory,
   CatalogFilter,
   CatalogItem,
@@ -34,6 +43,8 @@ import type {
   PageId,
   Preferences,
   PreferencesPatch,
+  RemoteCatalogRefreshResult,
+  RemoteCatalogState,
   RevealResult,
   RollbackResult,
   SystemInfo,
@@ -43,6 +54,7 @@ import type {
   ToolsInfo,
   UninstallResult,
 } from './lib/types';
+import { BundlesPage } from './pages/BundlesPage';
 import { CatalogPage } from './pages/CatalogPage';
 import { InstalledPage } from './pages/InstalledPage';
 import { OverviewPage } from './pages/OverviewPage';
@@ -87,7 +99,21 @@ export function App() {
     (text: string | null | undefined) => localizeBackend(locale, text),
     [locale],
   );
-  const items = useMemo<CatalogItem[]>(() => getCatalogItems(locale), [locale]);
+  /* Удалённый каталог: ревизия меняется при применении снимка, поэтому
+     items и bundles пересчитываются без перезагрузки страницы. */
+  const catalogRevision = useSyncExternalStore(subscribeCatalog, getCatalogRevision);
+  const items = useMemo<CatalogItem[]>(
+    () => getCatalogItems(locale),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, catalogRevision],
+  );
+  const bundles = useMemo<Bundle[]>(
+    () => getBundles(locale),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, catalogRevision],
+  );
+  const [remoteCatalog, setRemoteCatalog] = useState<RemoteCatalogState | null>(null);
+  const [remoteRefreshing, setRemoteRefreshing] = useState(false);
   const [installed, setInstalled] = useState<InstalledState>({});
   const [tools, setTools] = useState<ToolsInfo | null>(null);
   const [toolsChecking, setToolsChecking] = useState(false);
@@ -115,26 +141,41 @@ export function App() {
   const mainRef = useRef<HTMLElement>(null);
   const prefsSeq = useRef(0);
   const toastSeq = useRef(0);
+  const remoteCheckedRef = useRef(false);
   const targetsRef = useRef<TargetsInfo | null>(null);
   const prefsRef = useRef(prefs);
   targetsRef.current = targets;
   prefsRef.current = prefs;
 
-  /* Первичная загрузка: настройки, среды ИИ-агентов, установленное, инструменты. */
+  /* Первичная загрузка: настройки, среды ИИ-агентов, установленное, инструменты
+     и сохранённый снимок удалённого каталога (сеть при этом не трогаем). */
   useEffect(() => {
     let cancelled = false;
 
     const load = async () => {
-      const [prefsResult, targetsResult, infoResult, maxResult, installedResult, historyResult] =
-        await Promise.allSettled([
-          bridge.settings.get(),
-          bridge.targets.detect(),
-          bridge.system.info(),
-          bridge.window.isMaximized(),
-          bridge.catalog.state(),
-          bridge.catalog.history(),
-        ]);
+      const [
+        prefsResult,
+        targetsResult,
+        infoResult,
+        maxResult,
+        installedResult,
+        historyResult,
+        remoteResult,
+      ] = await Promise.allSettled([
+        bridge.settings.get(),
+        bridge.targets.detect(),
+        bridge.system.info(),
+        bridge.window.isMaximized(),
+        bridge.catalog.state(),
+        bridge.catalog.history(),
+        bridge.catalog.remoteState(),
+      ]);
       if (cancelled) return;
+
+      if (remoteResult.status === 'fulfilled' && remoteResult.value) {
+        applyRemoteCatalog(remoteResult.value.catalog);
+        setRemoteCatalog(remoteResult.value);
+      }
 
       const initialPrefs: Preferences =
         prefsResult.status === 'fulfilled'
@@ -241,6 +282,63 @@ export function App() {
   const dismissToast = useCallback((id: number) => {
     setToasts((current) => current.filter((toast) => toast.id !== id));
   }, []);
+
+  /* Проверка обновлений каталога: тихо в фоне после первого кадра, с тостом —
+     по кнопке в настройках. При ошибке сети остаётся текущий снимок. */
+  const refreshRemote = useCallback(
+    async (options?: { silent?: boolean }): Promise<RemoteCatalogRefreshResult | null> => {
+      setRemoteRefreshing(true);
+      try {
+        const result = await bridge.catalog.refreshRemote();
+        if (result && result.state) {
+          applyRemoteCatalog(result.state.catalog);
+          setRemoteCatalog(result.state);
+          if (!options?.silent) {
+            if (result.ok) {
+              if (result.updated && result.state.catalog) {
+                pushToast(
+                  'ok',
+                  t('toast.catalogUpdated', {
+                    n: result.state.catalog.items.length,
+                    bundles: result.state.catalog.bundles.length,
+                  }),
+                );
+              } else {
+                pushToast('ok', t('toast.catalogUpToDate'));
+              }
+            } else {
+              pushToast('error', t('toast.catalogUpdateFailed'));
+            }
+          }
+        }
+        return result ?? null;
+      } catch (error) {
+        console.error('Не удалось обновить каталог:', error);
+        if (!options?.silent) pushToast('error', t('toast.catalogUpdateFailed'));
+        return null;
+      } finally {
+        setRemoteRefreshing(false);
+      }
+    },
+    [pushToast, t],
+  );
+
+  useEffect(() => {
+    if (!pageReady || remoteCheckedRef.current) return;
+    remoteCheckedRef.current = true;
+    void refreshRemote({ silent: true });
+  }, [pageReady, refreshRemote]);
+
+  const handleResetRemote = useCallback(async () => {
+    try {
+      const state = await bridge.catalog.resetRemote();
+      applyRemoteCatalog(null);
+      if (state) setRemoteCatalog(state);
+      pushToast('ok', t('toast.catalogReset'));
+    } catch (error) {
+      console.error('Не удалось вернуть встроенный каталог:', error);
+    }
+  }, [pushToast, t]);
 
   const refreshTargets = useCallback(async (options?: { silent?: boolean }) => {
     if (!options?.silent) setTargetsChecking(true);
@@ -888,6 +986,7 @@ export function App() {
           targetsChecking={targetsChecking}
           onSelectTarget={handleSelectTarget}
           catalogCount={stats.total}
+          bundlesCount={bundles.length}
           installedCount={stats.installed}
           updatesCount={updateCandidates.length}
           appVersion={version}
@@ -952,6 +1051,17 @@ export function App() {
                 focusTick={searchFocusTick}
                 onOpenItem={openItem}
               />
+            ) : page === 'bundles' ? (
+              <BundlesPage
+                bundles={bundles}
+                items={items}
+                installedForTarget={installedForTarget}
+                targetId={prefs.target}
+                target={activeTarget}
+                onInstallItem={(item) => handleInstall(item, {})}
+                onOpenItem={openItem}
+                onOpenCatalog={() => navigate('catalog')}
+              />
             ) : page === 'installed' ? (
               <InstalledPage
                 items={items}
@@ -1001,6 +1111,12 @@ export function App() {
                 tools={tools}
                 toolsChecking={toolsChecking}
                 onRefreshTools={() => void refreshTools()}
+                remoteCatalog={remoteCatalog}
+                remoteRefreshing={remoteRefreshing}
+                catalogCount={stats.total}
+                bundlesCount={bundles.length}
+                onRefreshRemote={() => void refreshRemote()}
+                onResetRemote={() => void handleResetRemote()}
               />
             )}
           </div>

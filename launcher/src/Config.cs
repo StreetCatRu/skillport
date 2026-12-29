@@ -16,6 +16,8 @@ namespace SkillportLauncher
 
         public const string ExeName = "Skillport.exe";
         public const string ShortcutName = "Skillport.lnk";
+        /// <summary>Имя ассета с свежим лаунчером в GitHub Releases.</summary>
+        public const string LauncherAssetName = "Skillport-Launcher.exe";
 
         private static string _owner;
         private static string _repo;
@@ -105,6 +107,17 @@ namespace SkillportLauncher
         public static bool SkipLaunch
         {
             get { return IsFlag("SKILLPORT_LAUNCHER_NO_LAUNCH"); }
+        }
+
+        public static bool SkipSelfUpdate
+        {
+            get { return IsFlag("SKILLPORT_LAUNCHER_NO_SELF_UPDATE"); }
+        }
+
+        /// <summary>Как аргумент --autostart, только через окружение (удобно для тестов и скриптов).</summary>
+        public static bool AutoStart
+        {
+            get { return IsFlag("SKILLPORT_LAUNCHER_AUTOSTART"); }
         }
 
         private static bool IsFlag(string name)

@@ -48,9 +48,15 @@ npm run dist    # NSIS-установщик, portable-версия и zip-арх
 powershell -ExecutionPolicy Bypass -File launcher\build.ps1
 ```
 
-Чтобы опубликовать релиз, загрузите в него два ассета: `Skillport-Launcher.exe`
-(из `launcher\bin`) и `Skillport-<версия>-win-x64.zip` (из `release`). Лаунчер ищет
-последний релиз через GitHub API и скачивает из него zip-архив для Windows x64.
+Релиз публикуется автоматически: поставьте тег вида `v1.1.0` и отправьте его в GitHub —
+workflow `.github/workflows/release.yml` соберёт приложение и лаунчер и приложит к релизу
+`Skillport-<версия>-win-x64.zip`, установщик, portable-версию и `Skillport-Launcher.exe`.
+Если в секретах репозитория заданы `SKILLPORT_SIGN_PFX_BASE64` и `SKILLPORT_SIGN_PFX_PASSWORD`,
+файлы подписываются сертификатом. Лаунчер ищет последний релиз через GitHub API, скачивает
+из него zip-архив для Windows x64 и умеет обновлять сам себя.
+
+Снимок каталога для удалённых обновлений публикуется workflow `.github/workflows/catalog.yml`
+в ветку `catalog` при изменениях каталога в `main`.
 
 ## CLI
 

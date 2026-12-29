@@ -112,10 +112,14 @@ namespace SkillportLauncher
                             (name.IndexOf("win", StringComparison.OrdinalIgnoreCase) >= 0 &&
                              name.IndexOf("x64", StringComparison.OrdinalIgnoreCase) >= 0);
 
-                        if (isZip && looksLikeWindowsBuild)
+                        if (release.Asset == null && isZip && looksLikeWindowsBuild)
                         {
                             release.Asset = new ReleaseAsset { Name = name, Size = size, DownloadUrl = url };
-                            break;
+                        }
+                        else if (release.LauncherAsset == null &&
+                                 string.Equals(name, Config.LauncherAssetName, StringComparison.OrdinalIgnoreCase))
+                        {
+                            release.LauncherAsset = new ReleaseAsset { Name = name, Size = size, DownloadUrl = url };
                         }
                     }
                 }

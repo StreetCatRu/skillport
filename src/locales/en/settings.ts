@@ -71,6 +71,21 @@ export const enSettings: Record<keyof typeof ruSettings, string> = {
   'settings.target.recheck': 'Check again',
   'settings.target.allAgents': 'All agents',
 
+  'settings.catalog.title': 'Updatable catalog',
+  'settings.catalog.subtitle': 'New extensions and bundles arrive without updating the app',
+  'settings.catalog.source.bundled': 'Built-in catalog',
+  'settings.catalog.source.remote': 'Updated {date}',
+  'settings.catalog.items': 'Extensions',
+  'settings.catalog.bundles': 'Bundles',
+  'settings.catalog.check': 'Check for updates',
+  'settings.catalog.checking': 'Checking…',
+  'settings.catalog.reset': 'Restore built-in',
+  'settings.catalog.disabled': 'Updates are disabled in this build',
+  'settings.catalog.url': 'Source',
+  'settings.catalog.checkedAt': 'Checked at {time}',
+  'settings.catalog.note':
+    'Skillport checks for catalog updates at startup and keeps the latest snapshot locally. If the network is unavailable, the built-in catalog or the last successful snapshot is used.',
+
   'settings.about.title': 'About',
   'settings.about.subtitle': 'Version, runtime and data',
   'settings.about.version': 'Version',

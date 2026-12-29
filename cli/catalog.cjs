@@ -66,6 +66,38 @@ function formatTable(headers, rows) {
 /*  Каталог и состояние                                                       */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * Снимок удалённого каталога, сохранённый приложением (или `catalog refresh`).
+ * Проверяется тем же валидатором, что и в приложении; при любой проблеме
+ * возвращается null — CLI работает со встроенным каталогом.
+ */
+function loadRemoteCatalogSnapshot() {
+  const disabled = String(process.env.SKILLPORT_CATALOG_DISABLED || '')
+    .trim()
+    .toLowerCase();
+  if (disabled === '1' || disabled === 'true' || disabled === 'yes') return null;
+  const cacheFile = path.join(path.dirname(resolveStoreFile()), 'catalog-cache.json');
+  let text;
+  try {
+    text = fs.readFileSync(cacheFile, 'utf8');
+  } catch {
+    return null;
+  }
+  try {
+    const stored = JSON.parse(text);
+    if (!stored || typeof stored !== 'object' || !stored.catalog) return null;
+    const { validateRemoteCatalog } = require(path.join(projectDir, 'electron', 'remoteCatalog.cjs'));
+    const checked = validateRemoteCatalog(stored.catalog);
+    if (!checked.ok) return null;
+    return {
+      generatedAt: checked.catalog.generatedAt,
+      items: checked.catalog.items,
+    };
+  } catch {
+    return null;
+  }
+}
+
 function loadCatalog() {
   const candidates = [
     process.env.SKILLPORT_CATALOG,
@@ -81,12 +113,28 @@ function loadCatalog() {
       if (error && error.code === 'ENOENT') continue;
       throw new Error(`Не удалось прочитать каталог ${file}: ${error.message}`);
     }
+    let data;
     try {
-      const data = JSON.parse(text);
-      if (data && Array.isArray(data.items)) return data;
+      data = JSON.parse(text);
     } catch (error) {
       throw new Error(`Файл каталога ${file} повреждён: ${error.message}`);
     }
+    if (!data || !Array.isArray(data.items)) continue;
+
+    /* Явный SKILLPORT_CATALOG — это подмена каталога для тестов, удалённый
+       снимок в этом случае не подмешиваем. */
+    if (!process.env.SKILLPORT_CATALOG) {
+      const remote = loadRemoteCatalogSnapshot();
+      if (remote) {
+        return {
+          ...data,
+          generatedAt: remote.generatedAt,
+          count: remote.items.length,
+          items: remote.items,
+        };
+      }
+    }
+    return data;
   }
   throw new Error(
     'Не найден catalog.json. Запустите «npm run catalog:export» (или «npm run build») в папке Skillport.',

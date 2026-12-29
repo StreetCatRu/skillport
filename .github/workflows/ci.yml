@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check, build and export catalog
+        run: npm run build
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Build launcher (unsigned)
+        shell: pwsh
+        run: |
+          .\launcher\build.ps1 -Version 0.0.0 -SkipSign -OutputDir "$env:RUNNER_TEMP\launcher-bin"
+          $exe = Join-Path $env:RUNNER_TEMP 'launcher-bin\Skillport-Launcher.exe'
+          if (-not (Test-Path $exe)) { throw 'Лаунчер не собрался.' }
+          $info = (Get-Item $exe).VersionInfo
+          Write-Host "Launcher version: $($info.FileVersion)"
+          if ($info.FileVersion -notlike '0.0.0*') { throw "Версия лаунчера не проштампована: $($info.FileVersion)" }
+
+      - name: CLI smoke test
+        shell: pwsh
+        run: |
+          $env:SKILLPORT_USER_DATA_DIR = Join-Path $env:RUNNER_TEMP 'skillport-ci-data'
+          node cli/catalog.cjs list --json > $null
+          if ($LASTEXITCODE -ne 0) { throw 'CLI завершился с ошибкой.' }

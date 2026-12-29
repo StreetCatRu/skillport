@@ -1,4 +1,5 @@
 import { ruApp } from './app';
+import { ruBundles } from './bundles';
 import { ruCatalog } from './catalog';
 import { ruCore } from './core';
 import { ruDialog } from './dialog';
@@ -13,6 +14,7 @@ export const ru = {
   ...ruCore,
   ...ruOverview,
   ...ruCatalog,
+  ...ruBundles,
   ...ruTargets,
   ...ruInstalled,
   ...ruSettings,

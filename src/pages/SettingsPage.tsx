@@ -2,6 +2,7 @@ import {
   ArrowRight,
   Check,
   CircleAlert,
+  CloudDownload,
   Copy,
   FolderOpen,
   Info,
@@ -29,6 +30,7 @@ import type {
   PageId,
   Preferences,
   PreferencesPatch,
+  RemoteCatalogState,
   StartPage,
   SystemInfo,
   TargetId,
@@ -53,6 +55,12 @@ interface SettingsPageProps {
   tools: ToolsInfo | null;
   toolsChecking: boolean;
   onRefreshTools: () => void;
+  remoteCatalog: RemoteCatalogState | null;
+  remoteRefreshing: boolean;
+  catalogCount: number;
+  bundlesCount: number;
+  onRefreshRemote: () => void;
+  onResetRemote: () => void;
 }
 
 interface ThemeOption {
@@ -134,8 +142,14 @@ export function SettingsPage({
   tools,
   toolsChecking,
   onRefreshTools,
+  remoteCatalog,
+  remoteRefreshing,
+  catalogCount,
+  bundlesCount,
+  onRefreshRemote,
+  onResetRemote,
 }: SettingsPageProps) {
-  const { t, fmtCheckedAgo, fmtTime } = useI18n();
+  const { t, fmtCheckedAgo, fmtTime, fmtUpdatedAt } = useI18n();
   const [copiedField, setCopiedField] = useState<string | null>(null);
   const [resetArmed, setResetArmed] = useState(false);
   const [folderError, setFolderError] = useState(false);
@@ -457,6 +471,104 @@ export function SettingsPage({
                   {t('settings.tools.checkedAt', { time: fmtTime(tools.checkedAt) })}
                 </span>
               ) : null}
+            </div>
+          </section>
+
+          <section className="panel settings-card" aria-labelledby="settings-catalog-title">
+            <div className="card-heading">
+              <span className="card-heading__icon tone-aqua">
+                <CloudDownload size={17} strokeWidth={2} />
+              </span>
+              <div className="card-heading__text">
+                <h2 id="settings-catalog-title">{t('settings.catalog.title')}</h2>
+                <p>{t('settings.catalog.subtitle')}</p>
+              </div>
+            </div>
+
+            <div className="settings-catalog__state">
+              <span
+                className={`status-dot ${
+                  remoteCatalog?.catalog
+                    ? 'is-ok'
+                    : remoteCatalog?.enabled === false
+                      ? 'is-off'
+                      : 'is-pending'
+                }`}
+              />
+              <span className="settings-catalog__title">
+                {remoteCatalog?.catalog
+                  ? t('settings.catalog.source.remote', {
+                      date: fmtUpdatedAt(remoteCatalog.fetchedAt ?? undefined),
+                    })
+                  : t('settings.catalog.source.bundled')}
+              </span>
+              {remoteCatalog?.checkedAt ? (
+                <span className="settings-catalog__time">
+                  {t('settings.catalog.checkedAt', { time: fmtTime(remoteCatalog.checkedAt) })}
+                </span>
+              ) : null}
+            </div>
+
+            <dl className="about-list">
+              <div className="about-row">
+                <dt>{t('settings.catalog.items')}</dt>
+                <dd>{catalogCount}</dd>
+              </div>
+              <div className="about-row">
+                <dt>{t('settings.catalog.bundles')}</dt>
+                <dd>{bundlesCount}</dd>
+              </div>
+              {remoteCatalog?.url ? (
+                <div className="about-row">
+                  <dt>{t('settings.catalog.url')}</dt>
+                  <dd>
+                    <code className="settings-catalog__url" title={remoteCatalog.url}>
+                      {remoteCatalog.url}
+                    </code>
+                  </dd>
+                </div>
+              ) : null}
+            </dl>
+
+            {remoteCatalog?.enabled === false ? (
+              <p className="settings-card__note settings-catalog__note">
+                {t('settings.catalog.disabled')}
+              </p>
+            ) : (
+              <p className="settings-card__note settings-catalog__note">
+                {t('settings.catalog.note')}
+              </p>
+            )}
+
+            <div className="settings-card__actions">
+              <div className="settings-card__actions-main">
+                <button
+                  type="button"
+                  className="btn btn--secondary btn--sm"
+                  onClick={onRefreshRemote}
+                  disabled={remoteRefreshing || remoteCatalog?.enabled === false}
+                >
+                  <RefreshCw
+                    size={14}
+                    strokeWidth={2.2}
+                    className={remoteRefreshing ? 'is-spinning' : undefined}
+                  />
+                  {remoteRefreshing
+                    ? t('settings.catalog.checking')
+                    : t('settings.catalog.check')}
+                </button>
+                {remoteCatalog?.catalog ? (
+                  <button
+                    type="button"
+                    className="btn btn--ghost btn--sm"
+                    onClick={onResetRemote}
+                    disabled={remoteRefreshing}
+                  >
+                    <RotateCcw size={14} strokeWidth={2.2} />
+                    {t('settings.catalog.reset')}
+                  </button>
+                ) : null}
+              </div>
             </div>
           </section>
         </div>

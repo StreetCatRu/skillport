@@ -16,6 +16,11 @@ export const ruApp = {
   'toast.updateAll.failed': 'не удалось: {n} ({detail})',
   'toast.updateAll.skipped': 'пропущено: {n} — нужно ввести параметры',
   'toast.rollbackDone': 'Откат выполнен.',
+  'toast.catalogUpdated': 'Каталог обновлён: расширений — {n}, наборов — {bundles}.',
+  'toast.catalogUpToDate': 'Каталог уже актуален.',
+  'toast.catalogUpdateFailed':
+    'Не удалось обновить каталог — используется сохранённая версия.',
+  'toast.catalogReset': 'Возвращён встроенный каталог.',
 
   'hero.chip.skills': 'навыки',
   'hero.chip.servers': 'серверы',

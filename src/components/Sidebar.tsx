@@ -4,6 +4,7 @@ import {
   Check,
   ChevronDown,
   CircleArrowUp,
+  Layers,
   LayoutDashboard,
   LayoutGrid,
   PackageCheck,
@@ -32,6 +33,7 @@ interface SidebarProps {
   targetsChecking: boolean;
   onSelectTarget: (target: TargetId) => void;
   catalogCount: number;
+  bundlesCount: number;
   installedCount: number;
   /** Сколько установленных расширений можно обновить до версии из каталога. */
   updatesCount: number;
@@ -339,6 +341,7 @@ export function Sidebar({
   targetsChecking,
   onSelectTarget,
   catalogCount,
+  bundlesCount,
   installedCount,
   updatesCount,
   appVersion,
@@ -370,6 +373,13 @@ export function Sidebar({
           icon={LayoutGrid}
           count={catalogCount}
           onClick={() => onNavigate('catalog')}
+        />
+        <NavButton
+          active={page === 'bundles'}
+          label={t('page.bundles')}
+          icon={Layers}
+          count={bundlesCount}
+          onClick={() => onNavigate('bundles')}
         />
         <NavButton
           active={page === 'installed'}

@@ -16,7 +16,10 @@ namespace SkillportLauncher
         public string Title;
         public string PageUrl;
         public string PublishedAt;
+        /// <summary>Архив приложения Skillport-…-win-x64.zip.</summary>
         public ReleaseAsset Asset;
+        /// <summary>Свежий exe лаунчера для самообновления (может отсутствовать).</summary>
+        public ReleaseAsset LauncherAsset;
     }
 
     internal sealed class LauncherSettings

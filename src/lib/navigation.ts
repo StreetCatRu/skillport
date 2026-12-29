@@ -9,6 +9,7 @@ export interface PageMeta {
 export const PAGE_META: Record<PageId, PageMeta> = {
   overview: { labelKey: 'page.overview', groupKey: 'nav.group.workspace' },
   catalog: { labelKey: 'page.catalog', groupKey: 'nav.group.workspace' },
+  bundles: { labelKey: 'page.bundles', groupKey: 'nav.group.workspace' },
   installed: { labelKey: 'page.installed', groupKey: 'nav.group.workspace' },
   targets: { labelKey: 'page.targets', groupKey: 'nav.group.workspace' },
   settings: { labelKey: 'page.settings', groupKey: 'nav.group.app' },

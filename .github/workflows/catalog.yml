@@ -1,0 +1,66 @@
+name: Catalog
+
+# Публикует свежий снимок каталога (расширения + наборы) в ветку `catalog`,
+# откуда его забирают приложение и CLI без выпуска новой версии приложения.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/data/catalog.ts'
+      - 'src/data/bundles.ts'
+      - 'src/locales/*/catalog.ts'
+      - 'src/locales/*/bundles.ts'
+      - 'src/lib/types.ts'
+      - 'scripts/export-catalog.mjs'
+      - 'electron/remoteCatalog.cjs'
+      - '.github/workflows/catalog.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-publish
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build catalog snapshot
+        run: npm run build
+
+      - name: Validate snapshot
+        run: npm test
+
+      - name: Publish to catalog branch
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -s dist/catalog-remote.json
+          publish_dir="$RUNNER_TEMP/catalog-publish"
+          rm -rf "$publish_dir"
+          mkdir -p "$publish_dir"
+          cp dist/catalog-remote.json "$publish_dir/catalog.json"
+          cd "$publish_dir"
+          git init -q
+          git checkout -q -b catalog
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -q -m "catalog: snapshot ${GITHUB_SHA::7}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" catalog

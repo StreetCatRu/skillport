@@ -9,8 +9,11 @@ import type {
   CatalogStats,
   InstalledMap,
   Locale,
+  LocalizedCatalogEntry,
+  RemoteCatalogPayload,
   TargetId,
 } from '../lib/types';
+import { setRemoteBundles } from './bundles';
 import { getCatalogMeta } from './catalogMeta';
 import enCatalogJson from './enCatalog.json';
 import zhCatalogJson from './zhCatalog.json';
@@ -73,38 +76,75 @@ const KIND_INFO: Record<CatalogKind, KindInfo> = Object.fromEntries(
   catalogKinds.map((entry) => [entry.kind, entry]),
 ) as Record<CatalogKind, KindInfo>;
 
-/** Базовый (русский) каталог Skillport: навыки, MCP-серверы и плагины OpenCode. */
-const baseCatalogItems: CatalogItem[] = [...skillItems, ...mcpItems, ...pluginItems].map(
+/** Базовый (русский) встроенный каталог Skillport: навыки, MCP-серверы и плагины OpenCode. */
+const BUILTIN_CATALOG_ITEMS: CatalogItem[] = [...skillItems, ...mcpItems, ...pluginItems].map(
   (item) => ({ ...item, ...getCatalogMeta(item) }),
 );
 
-export const catalogItems: CatalogItem[] = baseCatalogItems;
+/** Встроенный каталог без учёта удалённого снимка (для экспорта и сборки). */
+export const catalogItems: CatalogItem[] = BUILTIN_CATALOG_ITEMS;
 
 /* --------------------- Локализованный контент каталога --------------------- */
 
-export interface LocalizedCatalogEntry {
-  name: string;
-  tagline: string;
-  description: string;
-  whatYouGet: string[];
-  tags: string[];
-  fields?: Record<string, { label: string; help: string }>;
-  dependencies?: string[];
-}
-
 type LocalizedLocale = Exclude<Locale, 'ru'>;
 
-const CATALOG_CONTENT: Record<LocalizedLocale, Record<string, LocalizedCatalogEntry>> = {
+const BUILTIN_LOCALIZED: Record<LocalizedLocale, Record<string, LocalizedCatalogEntry>> = {
   en: enCatalogJson as unknown as Record<string, LocalizedCatalogEntry>,
   zh: zhCatalogJson as unknown as Record<string, LocalizedCatalogEntry>,
 };
 
-const baseById = new Map(baseCatalogItems.map((item) => [item.id, item]));
+/* ---------------------- Удалённый каталог без релиза ----------------------- */
+
+let remoteCatalog: RemoteCatalogPayload | null = null;
+let activeBaseItems: CatalogItem[] = BUILTIN_CATALOG_ITEMS;
+let baseById = new Map(activeBaseItems.map((item) => [item.id, item]));
+let localizedCache: Partial<Record<LocalizedLocale, CatalogItem[]>> = {};
+let catalogRevision = 0;
+const catalogListeners = new Set<() => void>();
+
+/** Подписка React на смену удалённого каталога (useSyncExternalStore). */
+export function subscribeCatalog(listener: () => void): () => void {
+  catalogListeners.add(listener);
+  return () => {
+    catalogListeners.delete(listener);
+  };
+}
+
+export function getCatalogRevision(): number {
+  return catalogRevision;
+}
+
+export function hasRemoteCatalog(): boolean {
+  return remoteCatalog !== null;
+}
+
+/**
+ * Применяет проверенный снимок удалённого каталога: расширения и переводы
+ * заменяют встроенные, наборы — список из снимка. null возвращает встроенный
+ * каталог. Подписчики (App) получают уведомление и перерисовываются.
+ */
+export function applyRemoteCatalog(remote: RemoteCatalogPayload | null): void {
+  const next = remote && Array.isArray(remote.items) && remote.items.length > 0 ? remote : null;
+  if (!next && !remoteCatalog) return;
+  remoteCatalog = next;
+  activeBaseItems = next ? next.items : BUILTIN_CATALOG_ITEMS;
+  baseById = new Map(activeBaseItems.map((item) => [item.id, item]));
+  localizedCache = {};
+  setRemoteBundles(next ? next.bundles ?? [] : null, next ? next.bundleLocales ?? null : null);
+  catalogRevision += 1;
+  for (const listener of catalogListeners) listener();
+}
+
+function localizedContentFor(locale: LocalizedLocale): Record<string, LocalizedCatalogEntry> {
+  const remote = remoteCatalog?.locales?.[locale];
+  if (!remote) return BUILTIN_LOCALIZED[locale];
+  return { ...BUILTIN_LOCALIZED[locale], ...remote };
+}
 
 /** Названия записей на языке локали — нужны для подписей зависимостей-расширений. */
 function buildLocalizedNames(content: Record<string, LocalizedCatalogEntry>): Map<string, string> {
   const names = new Map<string, string>();
-  for (const item of baseCatalogItems) {
+  for (const item of activeBaseItems) {
     const entry = content[item.id];
     if (entry) names.set(item.id, entry.name);
   }
@@ -157,16 +197,13 @@ function localizeItem(
   };
 }
 
-const localizedCache: Partial<Record<LocalizedLocale, CatalogItem[]>> = {};
-
-/** Каталог на выбранном языке. Для русского возвращается исходный массив. */
+/** Каталог на выбранном языке (с учётом удалённого снимка, если он применён). */
 export function getCatalogItems(locale: Locale = 'ru'): CatalogItem[] {
-  if (locale === 'ru') return baseCatalogItems;
-  const content = CATALOG_CONTENT[locale];
-  if (!content) return baseCatalogItems;
+  if (locale === 'ru') return activeBaseItems;
+  const content = localizedContentFor(locale);
   if (!localizedCache[locale]) {
     const names = buildLocalizedNames(content);
-    localizedCache[locale] = baseCatalogItems.map((item) => localizeItem(item, content, names));
+    localizedCache[locale] = activeBaseItems.map((item) => localizeItem(item, content, names));
   }
   return localizedCache[locale] as CatalogItem[];
 }

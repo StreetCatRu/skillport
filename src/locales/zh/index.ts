@@ -1,5 +1,6 @@
 import type { ru } from '../ru';
 import { zhApp } from './app';
+import { zhBundles } from './bundles';
 import { zhCatalog } from './catalog';
 import { zhCore } from './core';
 import { zhDialog } from './dialog';
@@ -14,6 +15,7 @@ export const zh: Record<keyof typeof ru, string> = {
   ...zhCore,
   ...zhOverview,
   ...zhCatalog,
+  ...zhBundles,
   ...zhTargets,
   ...zhInstalled,
   ...zhSettings,
