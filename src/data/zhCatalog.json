@@ -3910,6 +3910,26 @@
    "Node.js 20+（npx）"
   ]
  },
+ "mcp-linnex-remote": {
+  "name": "Linnex MCP",
+  "tagline": "搜索公司文档、Wiki 和项目记忆。",
+  "description": "查找文档中的需求，并与团队记录的决策进行比较。工具列表公开可见。读取工作区数据需要通过 OAuth 授权并拥有相应的 Linnex 权限。",
+  "whatYouGet": [
+   "通过 RAG 检索文档片段",
+   "查看项目决策及其来源",
+   "查看任务和库存数量"
+  ],
+  "tags": [
+   "Linnex",
+   "RAG",
+   "Wiki",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "具有工作区访问权限的 Linnex 账号"
+  ]
+ },
  "mcp-linear-remote": {
   "name": "Linear（官方 MCP）",
   "tagline": "Linear 官方 MCP 服务器：议题、项目、周期、评论与工作区搜索。",
