@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:49:17.529Z",
+  "generatedAt": "2027-01-01T10:40:24.123Z",
   "categories": [
     {
       "id": "design",
@@ -66,7 +66,7 @@
       "description": "Расширения OpenCode на TypeScript: авторизация, память, уведомления и автоматизация. Добавляются в массив plugins в opencode.json."
     }
   ],
-  "count": 264,
+  "count": 265,
   "items": [
     {
       "id": "anthropic-frontend-design",
@@ -9292,6 +9292,53 @@
         {
           "kind": "runtime",
           "label": "Node.js 20+ (npx)"
+        }
+      ]
+    },
+    {
+      "id": "mcp-linnex-remote",
+      "kind": "mcp",
+      "category": "productivity",
+      "name": "Linnex MCP",
+      "tagline": "Поиск по документам компании, Wiki и памяти проекта.",
+      "description": "Находит требование в документации и сверяет его с решением команды. Список инструментов открыт. Для чтения данных нужны OAuth и права пользователя в Linnex.",
+      "author": "Linnex",
+      "version": "1.0.3",
+      "tags": [
+        "Linnex",
+        "RAG",
+        "Wiki",
+        "OAuth"
+      ],
+      "compatibility": null,
+      "homepage": "https://linnex.io/documentation/mcp/",
+      "source": {
+        "type": "url",
+        "url": "https://linnex.io/documentation/mcp/"
+      },
+      "install": {
+        "kind": "mcp",
+        "slug": "linnex",
+        "runner": "npx",
+        "package": "mcp-remote",
+        "args": [
+          "https://linnex.io/mcp"
+        ],
+        "fields": []
+      },
+      "requires": [],
+      "verified": false,
+      "license": "Условия сервиса Linnex",
+      "updatedAt": "2027-01-01",
+      "popularity": 0,
+      "dependencies": [
+        {
+          "kind": "runtime",
+          "label": "Node.js 20+ (npx)"
+        },
+        {
+          "kind": "runtime",
+          "label": "Аккаунт Linnex с доступом к данным компании"
         }
       ]
     },

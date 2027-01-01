@@ -3910,6 +3910,26 @@
    "Node.js 20+ (npx)"
   ]
  },
+ "mcp-linnex-remote": {
+  "name": "Linnex MCP",
+  "tagline": "Search company documents, Wiki and project memory.",
+  "description": "Find a requirement and compare it with a recorded team decision. Tool discovery is public. Reading workspace data requires OAuth and appropriate permissions in Linnex.",
+  "whatYouGet": [
+   "RAG search across document passages",
+   "Project decisions with source references",
+   "Tasks and stock levels"
+  ],
+  "tags": [
+   "Linnex",
+   "RAG",
+   "Wiki",
+   "OAuth"
+  ],
+  "dependencies": [
+   "Node.js 20+ (npx)",
+   "Linnex account with workspace access"
+  ]
+ },
  "mcp-linear-remote": {
   "name": "Linear (official MCP)",
   "tagline": "Official Linear MCP server: issues, projects, cycles, comments, and workspace search.",

@@ -55,6 +55,7 @@ const VERIFIED_SKILL_OWNERS = new Set([
 
 /** MCP-серверы сообщества, которые не отмечены как официальные. */
 const UNVERIFIED_MCP_IDS = new Set([
+  'mcp-linnex-remote',
   'mcp-figma',
   'mcp-airtable',
   'mcp-desktop-commander',
@@ -132,6 +133,7 @@ const LICENSE_OVERRIDES: Record<string, string> = {
   'mcp-aws': 'Apache-2.0',
   'mcp-excel': 'MIT',
   'mcp-obsidian': 'MIT',
+  'mcp-linnex-remote': 'Условия сервиса Linnex',
   'mcp-linear-remote': 'Условия сервиса Linear',
   'mcp-atlassian-remote': 'Условия сервиса Atlassian',
   'mcp-stripe': 'Условия сервиса Stripe',
@@ -184,6 +186,7 @@ const UPDATED_OVERRIDES: Record<string, string> = {
   'plugin-plannotator': '2026-12-24',
   'emil-emil-design-eng': '2026-12-22',
   'blader-humanizer': '2026-12-21',
+  'mcp-linnex-remote': '2027-01-01',
   'mcp-linear-remote': '2026-12-20',
   'mcp-stripe': '2026-12-18',
   'addyosmani-performance-optimization': '2026-12-16',
@@ -245,6 +248,7 @@ const POPULARITY_OVERRIDES: Record<string, number> = {
   'i-have-adhd': 7500,
   'expo-router': 7300,
   'emil-improve-animations': 7100,
+  'mcp-linnex-remote': 0,
   'mcp-linear-remote': 7000,
   'mcp-figma-remote': 6700,
   'diagram-design': 6800,
@@ -320,7 +324,7 @@ const POPULARITY_OVERRIDES: Record<string, number> = {
 
 function resolvePopularity(item: CatalogItem): number {
   const override = POPULARITY_OVERRIDES[item.id];
-  if (override) return override;
+  if (override !== undefined) return override;
   return 420 + (hashString(`${item.id}:pop`) % 9600);
 }
 
@@ -420,6 +424,7 @@ const EXTRA_DEPENDENCIES: Record<string, CatalogDependency[]> = {
   'cloudflare-cf-cli': [runtime('Cloudflare CLI (cf) и аккаунт Cloudflare')],
   'cloudflare-email-service': [runtime('Аккаунт Cloudflare и домен')],
   /* MCP: удалённые серверы и локальные зависимости */
+  'mcp-linnex-remote': [runtime('Аккаунт Linnex с доступом к данным компании')],
   'mcp-linear-remote': [runtime('Аккаунт Linear')],
   'mcp-atlassian-remote': [runtime('Аккаунт Atlassian (Jira / Confluence)')],
   'mcp-stripe': [runtime('Аккаунт Stripe')],

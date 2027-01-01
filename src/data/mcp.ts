@@ -760,6 +760,25 @@ export const mcpItems: CatalogItem[] = defineMcp([
     tags: ['тест', 'проверка', 'MCP', 'Anthropic'],
   },
   {
+    id: 'mcp-linnex-remote',
+    slug: 'linnex',
+    category: 'productivity',
+    name: 'Linnex MCP',
+    author: 'Linnex',
+    version: '1.0.3',
+    ...remote('https://linnex.io/mcp'),
+    homepage: 'https://linnex.io/documentation/mcp/',
+    tagline: 'Поиск по документам компании, Wiki и памяти проекта.',
+    description:
+      'Находит требование в документации и сверяет его с решением команды. Список инструментов открыт. Для чтения данных нужны OAuth и права пользователя в Linnex.',
+    whatYouGet: [
+      'Поиск фрагментов в документах через RAG',
+      'Решения из памяти проекта со ссылками на источники',
+      'Просмотр задач и складских остатков',
+    ],
+    tags: ['Linnex', 'RAG', 'Wiki', 'OAuth'],
+  },
+  {
     id: 'mcp-linear-remote',
     slug: 'linear',
     category: 'productivity',
